@@ -1,6 +1,6 @@
 # AGENTS.md — Aurelune 维护约定（Windows + Git）
 
-本文件适用于 Windows 工作区 `D:\Data\MC Modpacks` 及其子目录中的 Minecraft 整合包工作。旧 Linux 环境的 `/mnt/CoreData/...`、`/home/...`、`/tmp/...` 路径已失效，只作历史说明，不得作为操作路径。
+本文件适用于 Windows 工作区 `D:\Project\Talyra42\aurelune` 及其子目录中的 Minecraft 整合包工作。旧 Linux 环境的 `/mnt/CoreData/...`、`/home/...`、`/tmp/...` 路径已失效，只作历史说明，不得作为操作路径。
 
 > 给未来的维护者/代理：  
 > 先读本文件，再读根目录 `README.md`、对应整合包目录的 `README.md`、当前版本的 `manifest.json`。  
@@ -24,14 +24,14 @@
 
 | 用途 | 路径 / 位置 |
 |---|---|
-| 本地 Git 仓库、整合包库（当前工作区） | `D:\Data\MC Modpacks`（分支 `main`） |
+| 本地 Git 仓库、整合包库（当前工作区） | `D:\Project\Talyra42\aurelune`（分支 `main`） |
 | GitHub 仓库（**Public**） | <https://github.com/Talyra42/aurelune> · SSH `git@github.com:Talyra42/aurelune.git` |
-| 管理规范 | `D:\Data\MC Modpacks\README.md`、本文件 |
-| 当前整合包 | `D:\Data\MC Modpacks\Aurelune` |
-| **唯一保留的版本快照** | `D:\Data\MC Modpacks\Aurelune\0.11.0` |
+| 管理规范 | `D:\Project\Talyra42\aurelune\README.md`、本文件 |
+| 当前整合包 | `D:\Project\Talyra42\aurelune\Aurelune` |
+| **唯一保留的版本快照** | `D:\Project\Talyra42\aurelune\Aurelune\0.11.0` |
 | 随仓库分发的第三方大文件 | `0.11.0\mods\*.jar`（80 个）、`0.11.0\shaderpacks\*.zip`（1 个）、`0.11.0\tlm_custom_pack\`；已全部纳入 Git |
 | 库外临时调试目录 | `%TEMP%\aurelune-mc-debug\<YYYY-MM-DD>-<主题>\` |
-| HMCL 实例、世界、存档 | **必须在库外**；截至 2026-12-16 本机未发现已安装的 HMCL 或 Windows 游玩实例，工作区没有世界 |
+| HMCL 与库外实例 | HMCL 3.17.3 安装在 `D:\Game\HMCL`（库外）；截至 2026-12-16 迁移时，其游戏目录 `C:\Users\Talyra42\AppData\Roaming\.minecraft` 尚未导入本整合包，工作区没有世界 |
 | 旧历史版本 / 旧归档 | 已按用户要求删除（0.1.0–0.10.0、旧好友包、旧维护备份、YSM 运行缓存、上一轮库外归档）；**不要再留存或恢复** |
 
 **事实源优先级：**
@@ -52,7 +52,7 @@
 
 ## 3. Git 仓库规范
 
-- 本地仓库在 `D:\Data\MC Modpacks`，分支 `main`；远程 `origin` 为 `git@github.com:Talyra42/aurelune.git`，对应 GitHub 仓库 **<https://github.com/Talyra42/aurelune>（Public）**。基线和完整公开内容已推送。
+- 本地仓库在 `D:\Project\Talyra42\aurelune`，分支 `main`；远程 `origin` 为 `git@github.com:Talyra42/aurelune.git`，对应 GitHub 仓库 **<https://github.com/Talyra42/aurelune>（Public）**。基线和完整公开内容已推送。
 - 日常维护直接 `git add` → `git commit` → `git push origin main`。不要修改已经推送的历史；远程地址可用 `git remote set-url origin git@github.com:Talyra42/aurelune.git` 确认。
 - Git **跟踪全部当前工作区文件**：`AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、整合包 README、`Aurelune\cover.jpg`、`Aurelune\social-preview.jpg`、版本说明/metadata、`icon.jpg`、`config\`（不含 YSM 生成缓存）、`tlm_custom_pack\`、**`0.11.0\mods\*.jar`（80 个，约 303 MB）和 `0.11.0\shaderpacks\*.zip`** 等，共约 1,504 个文件、342 MB。
 - Git **只忽略**：YSM 的 `config\yes_steve_model\builtin\` 与 `cache\`（运行生成/缓存）、运行日志/临时/缓存/世界残留，以及 `Aurelune\releases\` 发布包目录。不要把 `*.jar` 或 `*.zip` 重新加回 `.gitignore` 的忽略范围（发布包目录 `releases\` 除外）。
@@ -111,6 +111,7 @@
 - 光影：**Oculus + Embeddium + Complementary Reimagined r5.10.1**
 - 封面：`Aurelune\cover.jpg`（1600×900）；HMCL 图标：`Aurelune\0.11.0\icon.jpg`（1024×1024）
 - 世界：不预置；当前 Windows 工作区不含世界或活动实例（玩家原有世界不在本 Windows 工作区里）
+- 2026-12-16 仓库由 `D:\Data\MC Modpacks` 迁至 `D:\Project\Talyra42\aurelune`，旧路径停用；只更新路径与本机环境说明，版本内容未变
 - 2026-12-16 做了 Windows 文件整理、旧版本精简、更名换封面与 Git 初始化：未改模组、玩法配置或版本号；删除了 0.1.0–0.10.0、旧好友包、旧维护备份、YSM 运行缓存与旧归档。Paxi 默认数据包同步改名为 `aurelune_defaults`（命名空间 `aurelune`），游戏规则内容不变。
 
 设计原则：
@@ -222,8 +223,9 @@
 - 如果 Forge 报 `Failed to initialize graphics window` 或“trouble handing off the window”，检查 `config/fml.toml`。0.11.0 快照沿用 `earlyWindowControl = false`；这是旧 Linux/NVIDIA 环境的实测设置，Windows 上遇到问题先看实际日志再调整。
 - 修复隔离的常见方式：在 HMCL 版本设置里把运行目录设为“版本文件夹/版本隔离”，或参照旧实例的实例级游戏设置复制到新实例（以当前 HMCL 界面与实际配置位置为准）。
 - **不要把模组放到 `.minecraft/mods` 根目录**，会污染其他实例。
-- **不要把 HMCL 或 `.hmcl` 的当前目录设成 `D:\Data\MC Modpacks`**；发现库根目录出现 `.hmcl\` 或 `logs\`，先关闭启动器，再按第 4 节清理并修正启动目录。
-- 当前工作区没有 HMCL 安装；旧 Linux HMCL 的缓存与配置已在 2026-12-16 删除。若以后在 Windows 安装，Java 需求仍为 21，要使用本机实际安装的 Windows Java，不要照抄 Linux 的 `/home/...` 路径。
+- **不要把 HMCL 或 `.hmcl` 的当前目录设成 `D:\Project\Talyra42\aurelune`**；发现库根目录出现 `.hmcl\` 或 `logs\`，先关闭启动器，再按第 4 节清理并修正启动目录。
+- 2026-12-16 用户安装了 HMCL 3.17.3（`D:\Game\HMCL`，库外），并表示会自行导入 0.11.0；导入前工作区仍只有快照，没有可玩实例或世界。其默认游戏目录为 `C:\Users\Talyra42\AppData\Roaming\.minecraft`，导入和游玩应保持版本隔离。
+- Java 需求为 21；2026-12-16 迁移时 HMCL 只缓存了 Oracle JDK 17.0.12，本机未发现 Java 21。启动前需要让 HMCL 使用 Java 21，不要照抄旧 Linux 的 `/home/...` 路径。
 
 ---
 

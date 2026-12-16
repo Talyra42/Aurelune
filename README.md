@@ -5,15 +5,15 @@
 > 名字取自 **Aure（金）** 与 **Lune（月）**：金月升起，远征无尽。  
 > 维护约定见 [AGENTS.md](AGENTS.md)；整合包详情见 [Aurelune/README.md](Aurelune/README.md) 和 [0.11.0/README.md](Aurelune/0.11.0/README.md)。
 
-- **本地 Git 仓库 / 整合包库**：`D:\Data\MC Modpacks`，分支 `main`
+- **本地 Git 仓库 / 整合包库**：`D:\Project\Talyra42\aurelune`，分支 `main`
 - **GitHub 仓库（Public）**：[Talyra42/aurelune](https://github.com/Talyra42/aurelune) · SSH `git@github.com:Talyra42/aurelune.git`
 - 当前整合包：**Aurelune 0.11.0 — Endless Odyssey** — Minecraft 1.20.1 / Forge 47.4.29 / Java 21 / 80 个模组
 - 工作区只保留最新版本快照：`Aurelune\0.11.0\`
 - 封面：`Aurelune\cover.jpg`（1600×900）；GitHub 社交预览：`Aurelune\social-preview.jpg`（1280×640）；HMCL 图标：`Aurelune\0.11.0\icon.jpg`（1024×1024）
 - 当前工作区约 1,500 个文件、342 MB：其中 80 个模组 jar 占约 303 MB，光影包约 0.5 MB，女仆模型包 `tlm_custom_pack` 约 37 MB，其余是配置、文档与封面
-- 当前 Windows 工作区没有 HMCL 实例和玩家世界；0.11.0 的历史验证来自旧 Linux 环境，**没有在 Windows 上实测启动**
+- 本机已安装 HMCL 3.17.3（`D:\Game\HMCL`，库外），但本仓库只是整合包库，不含 HMCL 实例和玩家世界；0.11.0 的历史验证来自旧 Linux 环境，**没有在 Windows 上实测启动**
 
-2026-12-16 已按用户要求精简：**0.1.0–0.10.0 历史版本、旧 0.1.0 好友包、旧维护备份、YSM 运行缓存、上一轮的旧归档全部删除**。以后只保留最新版本，不再积压旧版本目录；每次改动交给 Git 记录。
+2026-12-16 已按用户要求精简：**0.1.0–0.10.0 历史版本、旧 0.1.0 好友包、旧维护备份、YSM 运行缓存、上一轮的旧归档全部删除**。以后只保留最新版本，不再积压旧版本目录；每次改动交给 Git 记录。同日仓库由 `D:\Data\MC Modpacks` 迁至 `D:\Project\Talyra42\aurelune`，旧路径停用；版本内容未变。
 
 ## Git 仓库
 
@@ -66,7 +66,7 @@ git push
 ## 目录结构
 
 ```text
-D:\Data\MC Modpacks\
+D:\Project\Talyra42\aurelune\
 ├── .git\                     # 本地 Git 仓库元数据（不上传为文件）
 ├── .gitattributes
 ├── .gitignore
