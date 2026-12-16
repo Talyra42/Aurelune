@@ -18,7 +18,7 @@
 
 > **Windows 工作区状态（2026-12-16）**：这里只保存整合包库，没有可玩的 HMCL 实例和玩家世界。0.11.0 的启动与游玩验证来自旧 Linux 环境，Windows 上尚未实测；旧 `/mnt/...` 路径已失效。目录整洁与库外调试规则见 [AGENTS.md](../AGENTS.md)。
 >
-> **Git**：本地仓库位于工作区根目录，GitHub 仓库名为 `aurelune`（建议 Private）。工作区只保留 `0.11.0` 这一份最新快照；旧版本、旧好友包和手工备份已删除，之后的改动由 Git 记录。模组 jar 与光影 zip 只留在本地，不进入 Git。
+> **Git**：本地仓库位于工作区根目录，GitHub 仓库为 [Talyra42/aurelune](https://github.com/Talyra42/aurelune)（**Public**）。工作区只保留 `0.11.0` 这一份最新快照；旧版本、旧好友包和手工备份已删除，之后的改动由 Git 记录。当前快照已完整纳入 Git（含模组 jar、光影 zip 与女仆模型包）；第三方版权与许可见 [NOTICE.md](../NOTICE.md)。
 
 ## 版本目录
 
@@ -177,6 +177,16 @@
 
 - 仅限朋友私下游玩，不要公开上传或收费；公开前检查模组与模型授权
 - 不得包含世界、Xaero 路径点、个人数据或玩家女仆自定义模型
+
+## 第三方内容与许可
+
+本仓库是公开的非官方整合包库，与 Mojang/Microsoft、Forge 或任何模组作者无隶属关系；Minecraft 及相关商标归各自所有者。
+
+- 仓库包含的 `mods/*.jar`、光影 zip、`tlm_custom_pack` 模型包以及模组配置等第三方内容，版权归各原作者所有，适用各自许可证。YSM、Favorite Items、AvaritiaNeo、Blue Skies、精妙存储系列等为 All Rights Reserved。
+- 文件出现在本仓库不代表它已转为开源，也不代表作者认可或赞助本整合包；本仓库不主张拥有这些文件，也不对其授予超出原许可证的权利。
+- 用于商业用途、再次分发或公开分支前，请向对应作者/项目确认授权。权利人如对收录或署名有异议，请通过 [Issues](https://github.com/Talyra42/aurelune/issues) 或 [@Talyra42](https://github.com/Talyra42) 联系，我们会更正或移除相关文件。
+
+完整中英文声明：[NOTICE.md](../NOTICE.md)。
 
 ## 安装要点
 

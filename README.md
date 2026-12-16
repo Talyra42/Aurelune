@@ -6,10 +6,10 @@
 > 维护约定见 [AGENTS.md](AGENTS.md)；整合包详情见 [Aurelune/README.md](Aurelune/README.md) 和 [0.11.0/README.md](Aurelune/0.11.0/README.md)。
 
 - **本地 Git 仓库 / 整合包库**：`D:\Data\MC Modpacks`，分支 `main`
-- **GitHub 仓库名：`aurelune`**（建议先建 **Private**，原因见下）
+- **GitHub 仓库（Public）**：[Talyra42/aurelune](https://github.com/Talyra42/aurelune) · SSH `git@github.com:Talyra42/aurelune.git`
 - 当前整合包：**Aurelune 0.11.0 — Endless Odyssey** — Minecraft 1.20.1 / Forge 47.4.29 / Java 21 / 80 个模组
 - 工作区只保留最新版本快照：`Aurelune\0.11.0\`
-- 封面：`Aurelune\cover.jpg`（1600×900）；HMCL 图标：`Aurelune\0.11.0\icon.jpg`（1024×1024）
+- 封面：`Aurelune\cover.jpg`（1600×900）；GitHub 社交预览：`Aurelune\social-preview.jpg`（1280×640）；HMCL 图标：`Aurelune\0.11.0\icon.jpg`（1024×1024）
 - 当前工作区约 1,500 个文件、342 MB：其中 80 个模组 jar 占约 303 MB，光影包约 0.5 MB，女仆模型包 `tlm_custom_pack` 约 37 MB，其余是配置、文档与封面
 - 当前 Windows 工作区没有 HMCL 实例和玩家世界；0.11.0 的历史验证来自旧 Linux 环境，**没有在 Windows 上实测启动**
 
@@ -17,17 +17,11 @@
 
 ## Git 仓库
 
-### 首次上传到 GitHub
+### 仓库与推送
 
-1. 在 GitHub 新建空仓库，名称填 **`aurelune`**，可见性选 **Private**；不要勾选添加 README、.gitignore 或 license（本地已有完整基线）。
-2. 在本目录执行：
-
-```powershell
-git remote add origin https://github.com/<你的GitHub用户名>/aurelune.git
-git push -u origin main
-```
-
-之后每次修改：
+- 远程 `origin`：`git@github.com:Talyra42/aurelune.git`
+- 公开页面：<https://github.com/Talyra42/aurelune>（Public，默认分支 `main`）
+- 本地 `main` 与远程同步；以后每次修改：
 
 ```powershell
 git status --short                 # 看改了什么、有没有不该出现的文件
@@ -41,19 +35,26 @@ git push
 
 | 内容 | 是否进 Git | 说明 |
 |---|---|---|
-| `AGENTS.md`、`README.md`、`.gitignore`、`.gitattributes` | 跟踪 | 规范与仓库配置 |
-| `Aurelune\cover.jpg` | 跟踪 | 1600×900 封面 |
+| `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes` | 跟踪 | 规范、第三方声明与仓库配置 |
+| `Aurelune\cover.jpg`、`Aurelune\social-preview.jpg` | 跟踪 | 1600×900 封面与 1280×640 GitHub 社交预览 |
 | `0.11.0\README.md`、`manifest.json`、`CHANGELOG.md`、`EMC定价说明.md`、`MODLIST.txt`、`SHA256SUMS.txt`、`options.txt`、`icon.jpg` | 跟踪 | 版本说明、机器信息、模组清单与校验、1024×1024 HMCL 图标 |
 | `0.11.0\config\`（不含 YSM 运行缓存）、`defaultconfigs\` 的实际文件 | 跟踪 | 配置；空目录 Git 不跟踪 |
 | `0.11.0\tlm_custom_pack\` | 跟踪 | 37 MB 女仆模型包（资源本体） |
-| `0.11.0\mods\*.jar`（80 个）、`0.11.0\shaderpacks\*.zip`（1 个） | **忽略，仅本地保留** | 约 304 MB；第三方模组/光影授权不一，不能公开分发 |
-| `releases\*.zip` | 忽略 | 发布包体积大，不提交 |
+| `0.11.0\mods\*.jar`（80 个，约 303 MB）、`0.11.0\shaderpacks\*.zip`（1 个） | **跟踪** | 公开仓库完整收录，版权与许可见 [NOTICE.md](NOTICE.md) |
+| `Aurelune\releases\` | 忽略 | 发布时通过 GitHub Releases 或单独附件发布，不重复放进 Git |
 | YSM 的 `config\yes_steve_model\builtin\`、`cache\` | 忽略 | 启动时生成/清空的运行缓存，已从快照删除 |
 | `.hmcl\`、`.minecraft\`、`logs\`、`saves\`、`screenshots\`、`*.log`、`*.tmp`、`*.bak`、`config\spark\tmp\` 等 | 忽略 | 运行/调试残留，不能留在工作区，更不能提交 |
 
-- Git 跟踪约 1,421 个文件、约 40 MB（主要是女仆模型包 + 文本配置/文档 + 封面/图标）。
+- Git 跟踪全部约 1,504 个工作区文件、约 342 MB（含 80 个模组 jar、光影包、女仆模型包、配置、文档及封面/图标）；当前仅有运行残留类型仍被忽略。
 - `.gitattributes` 使用 `* -text`，避免 Windows/Linux 之间自动改行尾。
-- 仓库内含第三方模组配置与女仆模型资源。**保持 Private**；要公开前按 [AGENTS.md](AGENTS.md) 第 3、10 节检查 All Rights Reserved 模组和模型/资源包授权，且不要上传模组 jar、光影 zip 或发布包。
+- 仓库为 Public。第三方模组、光影和模型资源归原作者所有，适用各自许可证；本仓库不主张拥有或再授权它们。详见 [NOTICE.md](NOTICE.md) 与下方声明。
+
+### 使用与第三方内容声明（摘要）
+
+- 本仓库是非官方玩家整合包库，与 Mojang/Microsoft、Forge 或任何模组作者无隶属关系；Minecraft 及相关商标归各自所有者。
+- 为便于直接获取与复现，仓库收录了当前 `0.11.0` 的完整内容，包括 `mods\*.jar`、`shaderpacks\*.zip`、`tlm_custom_pack\` 和配置。这些第三方文件的版权属于各自作者，并受各自许可证约束；其中 YSM、Favorite Items、AvaritiaNeo、Blue Skies、精妙存储系列等为 All Rights Reserved。文件在仓库中不代表已转为开源，也不代表作者认可本整合包。
+- 本仓库不声称拥有第三方文件，也不对其授予超出原许可证的权利。用于商业用途、再次分发或公开分支前，请向对应作者/项目确认授权。
+- 权利人如对收录或署名有异议，请通过 [GitHub Issues](https://github.com/Talyra42/aurelune/issues) 或 [@Talyra42](https://github.com/Talyra42) 联系，写明文件路径和诉求；我们会更正或移除相关文件。完整中英文声明见 [NOTICE.md](NOTICE.md)。
 
 ### 提交约定
 
@@ -70,16 +71,18 @@ D:\Data\MC Modpacks\
 ├── .gitattributes
 ├── .gitignore
 ├── AGENTS.md
+├── NOTICE.md
 ├── README.md
 └── Aurelune\
     ├── cover.jpg              # 1600×900 封面（Git 跟踪）
+    ├── social-preview.jpg     # 1280×640 GitHub 社交预览
     ├── README.md
     └── 0.11.0\               # 唯一保留的版本快照
         ├── config\
         ├── defaultconfigs\
-        ├── mods\             # 80 个模组 jar（Git 忽略，保留本地）
+        ├── mods\             # 80 个模组 jar（已纳入 Git，第三方许可见 NOTICE）
         ├── resourcepacks\
-        ├── shaderpacks\      # 光影 zip（Git 忽略，保留本地）
+        ├── shaderpacks\      # 光影 zip（已纳入 Git）
         ├── tlm_custom_pack\  # 女仆模型包（Git 跟踪）
         ├── CHANGELOG.md
         ├── EMC定价说明.md
@@ -95,7 +98,7 @@ D:\Data\MC Modpacks\
 
 完整规则见 [AGENTS.md](AGENTS.md) 第 4 节：
 
-- 工作区根目录只允许 `AGENTS.md`、`README.md`、`.gitignore`、`.gitattributes`、`.git\` 和整合包目录；整合包目录只留 README 和最新版本目录。
+- 工作区根目录只允许 `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.git\` 和整合包目录；整合包目录只留 `README.md`、`cover.jpg` 和最新版本目录。
 - 运行日志、`.hmcl\`、`.minecraft\`、`saves\`、`logs\`、`crash-reports\`、`screenshots\`、`config\spark\tmp\`、YSM 的 `builtin\`/`cache\` 等都不属于整合包，不得留在工作区或提交。
 - 需要调试时：把 `0.11.0` 复制到库外临时目录 `%TEMP%\aurelune-mc-debug\<日期>-<主题>\instance\`，用**新建的一次性世界**测试；不要从工作区根目录启动 HMCL / Java，不要把版本快照目录当 gameDir；结束必须删除临时目录。
 - 当前没有正式玩家世界；世界、存档、HMCL 实例始终放库外，导入/删除世界前必须让用户确认。
@@ -117,7 +120,7 @@ D:\Data\MC Modpacks\
 
 - 版本号使用 `MAJOR.MINOR.PATCH`：`MINOR` 加模组/改玩法，`PATCH` 修 bug/配置/键位，`MAJOR` 不兼容大改。
 - 每次版本变更同步更新 `manifest.json`、`CHANGELOG.md`、版本目录 `README.md`、`MODLIST.txt`、`SHA256SUMS.txt` 和版本目录名；只整理文件不升版本号。
-- 发布包放 `Aurelune\releases\`（需要时再创建），不要替代版本目录，也不要提交进 Git；公开网络发布前先检查模组和资源授权。
+- 发布包放 `Aurelune\releases\`（需要时再创建），不要替代版本目录；该目录被 Git 忽略，发布时用 GitHub Releases 或单独附件。每次公开更新前确认 [NOTICE.md](NOTICE.md) 和第三方署名仍准确。
 
 ---
 

@@ -109,7 +109,7 @@
     "Git history replaces local rollback copies. Keep only the newest version directory in the working tree.",
     "Runtime-generated Yes Steve Model folders config/yes_steve_model/builtin and cache were removed from this snapshot and are ignored by Git; the mod recreates them when needed.",
     "The Paxi default datapack is now config/paxi/datapacks/aurelune_defaults with namespace aurelune; it still sets allowGlobalBlueprints=true and allowNBTDataCopy=true. This rename has not yet been re-tested in a Windows world.",
-    "Mod jars, shaderpack zips and release zips are local-only and excluded from Git by .gitignore. Keep the repository private until third-party redistribution permissions are checked.",
+    "The repository is public and includes the complete 0.11.0 snapshot (80 mod jars, the shaderpack zip and the maid model pack). Third-party files remain the property of their authors and are governed by their own licenses; see NOTICE.md. Only runtime debris/caches and Aurelune/releases are ignored by Git.",
     "This Windows workspace contains the pack library only: no HMCL instance or player world. The validation records above come from the earlier Linux environment, not from a Windows run.",
     "Cover: cover.jpg (1600x900). HMCL icon: icon.jpg (1024x1024)."
   ]
