@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "description": "Everything in the game, vanilla and modded.",
+  "entries": [
+    "*"
+  ],
+  "exclude": []
+}

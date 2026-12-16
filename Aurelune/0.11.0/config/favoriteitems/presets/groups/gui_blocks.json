@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "description": "Blocks that open a screen when right-clicked, from any mod ($gui_blocks), plus the vanilla ones.",
+  "entries": [
+    "$gui_blocks",
+    "#minecraft:all_signs",
+    "#minecraft:anvil",
+    "#minecraft:copper_chests",
+    "#minecraft:shulker_boxes",
+    "minecraft:barrel",
+    "minecraft:beacon",
+    "minecraft:blast_furnace",
+    "minecraft:brewing_stand",
+    "minecraft:cartography_table",
+    "minecraft:chest",
+    "minecraft:crafter",
+    "minecraft:crafting_table",
+    "minecraft:dispenser",
+    "minecraft:dropper",
+    "minecraft:enchanting_table",
+    "minecraft:ender_chest",
+    "minecraft:furnace",
+    "minecraft:grindstone",
+    "minecraft:hopper",
+    "minecraft:lectern",
+    "minecraft:loom",
+    "minecraft:smithing_table",
+    "minecraft:smoker",
+    "minecraft:stonecutter",
+    "minecraft:trapped_chest"
+  ],
+  "exclude": []
+}

@@ -1,0 +1,1461 @@
+{
+  "entries": [
+    {
+      "item": "blue_skies:alchemy_table",
+      "emc": 16384
+    },
+    {
+      "item": "blue_skies:aquatic_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:aquatic_stairs",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:aquatic_stone",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:aquatic_wall",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:aquite",
+      "emc": 128
+    },
+    {
+      "item": "blue_skies:blinding_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:blinding_stone",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:bluebright_vine",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:brewberry_bush",
+      "emc": 32
+    },
+    {
+      "item": "blue_skies:brittlebush",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:brumble",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:brumble_slab",
+      "emc": 144
+    },
+    {
+      "item": "blue_skies:brumble_stairs",
+      "emc": 144
+    },
+    {
+      "item": "blue_skies:brumble_vine_top",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:brumble_wall",
+      "emc": 144
+    },
+    {
+      "item": "blue_skies:charoite",
+      "emc": 128
+    },
+    {
+      "item": "blue_skies:chilled_lily_pad",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:cinderstone_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:coarse_turquoise_dirt",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:comet_berries",
+      "emc": 32
+    },
+    {
+      "item": "blue_skies:comet_berry_pie",
+      "emc": 128
+    },
+    {
+      "item": "blue_skies:cracked_lunar_stonebrick_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:cracked_turquoise_stonebrick_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:cryo_root",
+      "emc": 32
+    },
+    {
+      "item": "blue_skies:crystal_glass_pane",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:crystal_sand",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:crystallized_grass",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:dawn_blinding_keystone",
+      "emc": 64
+    },
+    {
+      "item": "blue_skies:dusk_vine",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:fiery_bean_seeds",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:fiery_beans",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:frostbright_vine",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:glimmer_reed",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:glowing_aquatic_slab",
+      "emc": 385
+    },
+    {
+      "item": "blue_skies:glowing_aquatic_stairs",
+      "emc": 385
+    },
+    {
+      "item": "blue_skies:glowing_aquatic_stone",
+      "emc": 385
+    },
+    {
+      "item": "blue_skies:glowing_aquatic_wall",
+      "emc": 385
+    },
+    {
+      "item": "blue_skies:glowing_life_slab",
+      "emc": 385
+    },
+    {
+      "item": "blue_skies:glowing_life_stairs",
+      "emc": 385
+    },
+    {
+      "item": "blue_skies:glowing_life_stone",
+      "emc": 385
+    },
+    {
+      "item": "blue_skies:glowing_life_wall",
+      "emc": 385
+    },
+    {
+      "item": "blue_skies:glowing_nature_stone_wall",
+      "emc": 385
+    },
+    {
+      "item": "blue_skies:igneous_root",
+      "emc": 32
+    },
+    {
+      "item": "blue_skies:life_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:life_stairs",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:life_stone",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:life_wall",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:lunar_cobblestone_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:lunar_dirt",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:lunar_grass",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:lunar_mud",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:lunar_stone_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:lunar_stonebrick_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:lunar_vine",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:midnight_glass_pane",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:midnight_sand",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:moonstone_crystal",
+      "emc": 512
+    },
+    {
+      "item": "blue_skies:moonstone_lantern",
+      "emc": 768
+    },
+    {
+      "item": "blue_skies:moonstone_shield",
+      "emc": 2570
+    },
+    {
+      "item": "blue_skies:mossy_turquoise_cobblestone",
+      "emc": 8
+    },
+    {
+      "item": "blue_skies:mossy_turquoise_cobblestone_slab",
+      "emc": 8
+    },
+    {
+      "item": "blue_skies:mossy_turquoise_cobblestone_stairs",
+      "emc": 8
+    },
+    {
+      "item": "blue_skies:mossy_turquoise_cobblestone_wall",
+      "emc": 8
+    },
+    {
+      "item": "blue_skies:muckweed",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:nature_stone",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:nature_stone_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:nature_stonebrick_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:pine_fruit",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:pine_fruit_seeds",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:poison_stone_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:poison_stonebrick_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:polished_cinderstone_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:polished_rimestone_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:polished_taratite_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:polished_umber_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:prepared_food",
+      "emc": 64
+    },
+    {
+      "item": "blue_skies:raw_aquite",
+      "emc": 128
+    },
+    {
+      "item": "blue_skies:raw_charoite",
+      "emc": 128
+    },
+    {
+      "item": "blue_skies:raw_falsite",
+      "emc": 405
+    },
+    {
+      "item": "blue_skies:raw_horizonite",
+      "emc": 1791
+    },
+    {
+      "item": "blue_skies:raw_ventium",
+      "emc": 252
+    },
+    {
+      "item": "blue_skies:rimestone",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:rimestone_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:rough_poison_stonebrick_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:scalefruit",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:scalefruit_seeds",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:sea_moss",
+      "emc": 8
+    },
+    {
+      "item": "blue_skies:sea_moss_block",
+      "emc": 32
+    },
+    {
+      "item": "blue_skies:sea_moss_carpet",
+      "emc": 2
+    },
+    {
+      "item": "blue_skies:snowcap_mushroom_stem",
+      "emc": 32
+    },
+    {
+      "item": "blue_skies:snowcap_oven",
+      "emc": 32
+    },
+    {
+      "item": "blue_skies:solnut",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:star_emitter",
+      "emc": 64
+    },
+    {
+      "item": "blue_skies:star_flare",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:starlit_vine",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:summoning_table",
+      "emc": 16384
+    },
+    {
+      "item": "blue_skies:sunstone_crystal",
+      "emc": 1024
+    },
+    {
+      "item": "blue_skies:tall_lunar_grass",
+      "emc": 8
+    },
+    {
+      "item": "blue_skies:tall_turquoise_grass",
+      "emc": 8
+    },
+    {
+      "item": "blue_skies:taratite",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:turquoise_cobblestone",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:turquoise_cobblestone_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:turquoise_cobblestone_stairs",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:turquoise_cobblestone_wall",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:turquoise_comet_grass_block",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:turquoise_dirt",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:turquoise_dripstone",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:turquoise_grass",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:turquoise_stone",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:turquoise_stone_axe",
+      "emc": 5
+    },
+    {
+      "item": "blue_skies:turquoise_stone_hoe",
+      "emc": 8
+    },
+    {
+      "item": "blue_skies:turquoise_stone_pickaxe",
+      "emc": 5
+    },
+    {
+      "item": "blue_skies:turquoise_stone_shovel",
+      "emc": 5
+    },
+    {
+      "item": "blue_skies:turquoise_stone_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:turquoise_stone_sword",
+      "emc": 5
+    },
+    {
+      "item": "blue_skies:turquoise_stonebrick_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:umber",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:umber_slab",
+      "emc": 1
+    },
+    {
+      "item": "blue_skies:venom_sac",
+      "emc": 64
+    },
+    {
+      "item": "blue_skies:ventium_charscale_moki_bucket",
+      "emc": 832
+    },
+    {
+      "item": "blue_skies:ventium_drifter_bucket",
+      "emc": 832
+    },
+    {
+      "item": "blue_skies:ventium_grittle_flatfish_bucket",
+      "emc": 832
+    },
+    {
+      "item": "blue_skies:ventium_horizofin_tunid_bucket",
+      "emc": 832
+    },
+    {
+      "item": "blue_skies:ventium_lava_bucket",
+      "emc": 832
+    },
+    {
+      "item": "blue_skies:ventium_milk_bucket",
+      "emc": 784
+    },
+    {
+      "item": "blue_skies:ventium_municipal_monkfish_bucket",
+      "emc": 832
+    },
+    {
+      "item": "blue_skies:ventium_water_bucket",
+      "emc": 768
+    },
+    {
+      "item": "blue_skies:vitreous_moonstone",
+      "emc": 512
+    },
+    {
+      "item": "blue_skies:winter_leaf_seeds",
+      "emc": 16
+    },
+    {
+      "item": "blue_skies:winter_leaves",
+      "emc": 1
+    },
+    {
+      "item": "easy_villagers:villager",
+      "emc": 2048
+    },
+    {
+      "item": "minecraft:elytra",
+      "emc": 131072
+    },
+    {
+      "item": "minecraft:glass_pane",
+      "emc": 1
+    },
+    {
+      "item": "minecraft:raw_copper",
+      "emc": 128
+    },
+    {
+      "item": "minecraft:raw_gold",
+      "emc": 2048
+    },
+    {
+      "item": "minecraft:raw_iron",
+      "emc": 256
+    },
+    {
+      "item": "minecraft:wither_skeleton_skull",
+      "emc": 16384
+    },
+    {
+      "item": "touhou_little_maid:smart_slab",
+      "emc": 8192
+    },
+    {
+      "item": "twilightforest:alpha_yeti_fur",
+      "emc": 1024
+    },
+    {
+      "item": "twilightforest:arctic_fur",
+      "emc": 128
+    },
+    {
+      "item": "twilightforest:armor_shard",
+      "emc": 256
+    },
+    {
+      "item": "twilightforest:armor_shard_cluster",
+      "emc": 2304
+    },
+    {
+      "item": "twilightforest:aurora_block",
+      "emc": 8192
+    },
+    {
+      "item": "twilightforest:aurora_pillar",
+      "emc": 8192
+    },
+    {
+      "item": "twilightforest:aurora_slab",
+      "emc": 4096
+    },
+    {
+      "item": "twilightforest:auroralized_glass",
+      "emc": 8192
+    },
+    {
+      "item": "twilightforest:blue_castle_door",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:blue_castle_rune_brick",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:bold_castle_brick_pillar",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:bold_castle_brick_stairs",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:bold_castle_brick_tile",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:borer_essence",
+      "emc": 512
+    },
+    {
+      "item": "twilightforest:candelabra",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:carminite",
+      "emc": 8192
+    },
+    {
+      "item": "twilightforest:castle_brick",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:castle_brick_stairs",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:castle_roof_tile",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:cicada",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:cicada_jar",
+      "emc": 128
+    },
+    {
+      "item": "twilightforest:cinder_furnace",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:cinder_log",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:cinder_wood",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:clover_patch",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:cooked_meef",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:cooked_venison",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:cracked_castle_brick",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:cracked_castle_brick_stairs",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:cracked_deadrock",
+      "emc": 1
+    },
+    {
+      "item": "twilightforest:cracked_etched_nagastone",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:cracked_nagastone_pillar",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:cracked_nagastone_stairs_left",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:cracked_nagastone_stairs_right",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:cracked_underbrick",
+      "emc": 4
+    },
+    {
+      "item": "twilightforest:deadrock",
+      "emc": 1
+    },
+    {
+      "item": "twilightforest:encased_castle_brick_pillar",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:encased_castle_brick_stairs",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:encased_castle_brick_tile",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:etched_nagastone",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:fallen_leaves",
+      "emc": 1
+    },
+    {
+      "item": "twilightforest:fiddlehead",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:fiery_blood",
+      "emc": 256
+    },
+    {
+      "item": "twilightforest:fiery_ingot",
+      "emc": 4096
+    },
+    {
+      "item": "twilightforest:fiery_tears",
+      "emc": 1024
+    },
+    {
+      "item": "twilightforest:firefly",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:firefly_jar",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:fluffy_cloud",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:giant_cobblestone",
+      "emc": 1
+    },
+    {
+      "item": "twilightforest:giant_leaves",
+      "emc": 1
+    },
+    {
+      "item": "twilightforest:giant_log",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:giant_obsidian",
+      "emc": 128
+    },
+    {
+      "item": "twilightforest:hedge",
+      "emc": 1
+    },
+    {
+      "item": "twilightforest:huge_lily_pad",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:huge_mushgloom",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:huge_mushgloom_stem",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:huge_stalk",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:huge_water_lily",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:hydra_chop",
+      "emc": 512
+    },
+    {
+      "item": "twilightforest:ironwood_axe",
+      "emc": 776
+    },
+    {
+      "item": "twilightforest:ironwood_boots",
+      "emc": 1024
+    },
+    {
+      "item": "twilightforest:ironwood_chestplate",
+      "emc": 2048
+    },
+    {
+      "item": "twilightforest:ironwood_helmet",
+      "emc": 1280
+    },
+    {
+      "item": "twilightforest:ironwood_hoe",
+      "emc": 520
+    },
+    {
+      "item": "twilightforest:ironwood_leggings",
+      "emc": 1792
+    },
+    {
+      "item": "twilightforest:ironwood_pickaxe",
+      "emc": 776
+    },
+    {
+      "item": "twilightforest:ironwood_shovel",
+      "emc": 264
+    },
+    {
+      "item": "twilightforest:ironwood_sword",
+      "emc": 516
+    },
+    {
+      "item": "twilightforest:knightmetal_axe",
+      "emc": 6920
+    },
+    {
+      "item": "twilightforest:knightmetal_boots",
+      "emc": 9216
+    },
+    {
+      "item": "twilightforest:knightmetal_chestplate",
+      "emc": 18432
+    },
+    {
+      "item": "twilightforest:knightmetal_helmet",
+      "emc": 11520
+    },
+    {
+      "item": "twilightforest:knightmetal_ingot",
+      "emc": 2304
+    },
+    {
+      "item": "twilightforest:knightmetal_leggings",
+      "emc": 16128
+    },
+    {
+      "item": "twilightforest:knightmetal_pickaxe",
+      "emc": 6920
+    },
+    {
+      "item": "twilightforest:knightmetal_ring",
+      "emc": 9216
+    },
+    {
+      "item": "twilightforest:knightmetal_shield",
+      "emc": 13832
+    },
+    {
+      "item": "twilightforest:knightmetal_sword",
+      "emc": 4612
+    },
+    {
+      "item": "twilightforest:liveroot",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:liveroot_block",
+      "emc": 288
+    },
+    {
+      "item": "twilightforest:mangrove_root",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:mayapple",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:maze_wafer",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:mazestone",
+      "emc": 1
+    },
+    {
+      "item": "twilightforest:meef_stroganoff",
+      "emc": 128
+    },
+    {
+      "item": "twilightforest:moonworm",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:moonworm_queen",
+      "emc": 512
+    },
+    {
+      "item": "twilightforest:moss_patch",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:mossy_castle_brick",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:mossy_castle_brick_stairs",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:mossy_etched_nagastone",
+      "emc": 24
+    },
+    {
+      "item": "twilightforest:mossy_nagastone_pillar",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:mossy_nagastone_stairs_left",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:mossy_nagastone_stairs_right",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:mossy_underbrick",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:mushgloom",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:naga_chestplate",
+      "emc": 4096
+    },
+    {
+      "item": "twilightforest:naga_leggings",
+      "emc": 3584
+    },
+    {
+      "item": "twilightforest:naga_scale",
+      "emc": 512
+    },
+    {
+      "item": "twilightforest:nagastone",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:nagastone_head",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:nagastone_pillar",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:nagastone_stairs_left",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:nagastone_stairs_right",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:pink_castle_door",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:pink_castle_rune_brick",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:rainy_cloud",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:raven_feather",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:raw_ironwood",
+      "emc": 256
+    },
+    {
+      "item": "twilightforest:raw_meef",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:raw_venison",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:red_thread",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:root",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:root_strand",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:smoker",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:snowy_cloud",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:spiral_bricks",
+      "emc": 32
+    },
+    {
+      "item": "twilightforest:steeleaf_axe",
+      "emc": 776
+    },
+    {
+      "item": "twilightforest:steeleaf_boots",
+      "emc": 1024
+    },
+    {
+      "item": "twilightforest:steeleaf_chestplate",
+      "emc": 2048
+    },
+    {
+      "item": "twilightforest:steeleaf_helmet",
+      "emc": 1280
+    },
+    {
+      "item": "twilightforest:steeleaf_hoe",
+      "emc": 520
+    },
+    {
+      "item": "twilightforest:steeleaf_ingot",
+      "emc": 256
+    },
+    {
+      "item": "twilightforest:steeleaf_leggings",
+      "emc": 1792
+    },
+    {
+      "item": "twilightforest:steeleaf_pickaxe",
+      "emc": 776
+    },
+    {
+      "item": "twilightforest:steeleaf_shovel",
+      "emc": 264
+    },
+    {
+      "item": "twilightforest:steeleaf_sword",
+      "emc": 516
+    },
+    {
+      "item": "twilightforest:thick_castle_brick",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:torchberries",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:torchberry_plant",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:trollber",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:trollsteinn",
+      "emc": 1
+    },
+    {
+      "item": "twilightforest:trollvidr",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:trophy_pedestal",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:uberous_soil",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:uncrafting_table",
+      "emc": 16384
+    },
+    {
+      "item": "twilightforest:underbrick",
+      "emc": 4
+    },
+    {
+      "item": "twilightforest:unripe_trollber",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:violet_castle_door",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:violet_castle_rune_brick",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:weathered_deadrock",
+      "emc": 1
+    },
+    {
+      "item": "twilightforest:wispy_cloud",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:worn_castle_brick",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:worn_castle_brick_stairs",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:wrought_iron_fence",
+      "emc": 8
+    },
+    {
+      "item": "twilightforest:yellow_castle_door",
+      "emc": 16
+    },
+    {
+      "item": "twilightforest:yellow_castle_rune_brick",
+      "emc": 64
+    },
+    {
+      "item": "twilightforest:yeti_boots",
+      "emc": 4096
+    },
+    {
+      "item": "twilightforest:yeti_chestplate",
+      "emc": 8192
+    },
+    {
+      "item": "twilightforest:yeti_helmet",
+      "emc": 5120
+    },
+    {
+      "item": "twilightforest:yeti_leggings",
+      "emc": 7168
+    },
+    {
+      "item": "undergarden:ashen_deepturf",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:ashen_deepturf_block",
+      "emc": 32
+    },
+    {
+      "item": "undergarden:blisterberry",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:blisterbomb",
+      "emc": 64
+    },
+    {
+      "item": "undergarden:blood_globule",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:blood_mushroom_cap",
+      "emc": 8
+    },
+    {
+      "item": "undergarden:blood_mushroom_stem",
+      "emc": 8
+    },
+    {
+      "item": "undergarden:blue_mogmoss",
+      "emc": 8
+    },
+    {
+      "item": "undergarden:boomgourd",
+      "emc": 32
+    },
+    {
+      "item": "undergarden:brute_tusk",
+      "emc": 256
+    },
+    {
+      "item": "undergarden:carved_gloomgourd",
+      "emc": 32
+    },
+    {
+      "item": "undergarden:cloggrum_battleaxe",
+      "emc": 1020
+    },
+    {
+      "item": "undergarden:coarse_deepsoil",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:cooked_gwibling",
+      "emc": 64
+    },
+    {
+      "item": "undergarden:deepsoil",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:deepsoil_farmland",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:deepturf",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:deepturf_block",
+      "emc": 32
+    },
+    {
+      "item": "undergarden:depthrock",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:depthrock_brick_slab",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:depthrock_pebble",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:depthrock_pebbles",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:depthrock_slab",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:depthrock_tile_slab",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:ditchbulb",
+      "emc": 32
+    },
+    {
+      "item": "undergarden:ditchbulb_plant",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:droopvine_item",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:dweller_steak",
+      "emc": 64
+    },
+    {
+      "item": "undergarden:forgotten_battleaxe",
+      "emc": 8192
+    },
+    {
+      "item": "undergarden:forgotten_ingot",
+      "emc": 4096
+    },
+    {
+      "item": "undergarden:frozen_deepturf",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:frozen_deepturf_block",
+      "emc": 32
+    },
+    {
+      "item": "undergarden:glitterkelp",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:gloom_o_lantern",
+      "emc": 64
+    },
+    {
+      "item": "undergarden:gloomgourd",
+      "emc": 32
+    },
+    {
+      "item": "undergarden:gloomgourd_seeds",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:gloomper_leg",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:goo",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:goo_ball",
+      "emc": 32
+    },
+    {
+      "item": "undergarden:gronglet",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:gwibling_bucket",
+      "emc": 384
+    },
+    {
+      "item": "undergarden:hanging_grongle_leaves",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:indigo_mushroom_cap",
+      "emc": 8
+    },
+    {
+      "item": "undergarden:indigo_mushroom_stem",
+      "emc": 8
+    },
+    {
+      "item": "undergarden:ink_mushroom_cap",
+      "emc": 8
+    },
+    {
+      "item": "undergarden:ink_mushroom_stem",
+      "emc": 8
+    },
+    {
+      "item": "undergarden:masticator_scales",
+      "emc": 512
+    },
+    {
+      "item": "undergarden:mogmoss",
+      "emc": 8
+    },
+    {
+      "item": "undergarden:mushroom_veil",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:polished_depthrock_slab",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:raw_cloggrum",
+      "emc": 256
+    },
+    {
+      "item": "undergarden:raw_dweller_meat",
+      "emc": 64
+    },
+    {
+      "item": "undergarden:raw_froststeel",
+      "emc": 512
+    },
+    {
+      "item": "undergarden:raw_gloomper_leg",
+      "emc": 64
+    },
+    {
+      "item": "undergarden:raw_gwibling",
+      "emc": 64
+    },
+    {
+      "item": "undergarden:regalium_crystal",
+      "emc": 8192
+    },
+    {
+      "item": "undergarden:rotten_blisterberry",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:sediment",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:sediment_glass_pane",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:seeping_ink",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:shard_o_lantern",
+      "emc": 128
+    },
+    {
+      "item": "undergarden:shiverstone",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:shiverstone_brick_slab",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:shiverstone_slab",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:smog_vent",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:tall_deepturf",
+      "emc": 8
+    },
+    {
+      "item": "undergarden:tremblecrust",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:tremblecrust_brick_slab",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:tremblecrust_slab",
+      "emc": 1
+    },
+    {
+      "item": "undergarden:underbeans",
+      "emc": 16
+    },
+    {
+      "item": "undergarden:utheric_shard",
+      "emc": 128
+    },
+    {
+      "item": "undergarden:veil_mushroom_cap",
+      "emc": 8
+    },
+    {
+      "item": "undergarden:veil_mushroom_stem",
+      "emc": 8
+    },
+    {
+      "item": "undergarden:virulent_mix_bucket",
+      "emc": 128
+    }
+  ],
+  "__comment": "Use the in-game commands to edit this file"
+}

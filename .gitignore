@@ -1,0 +1,48 @@
+# ===== 只留在本地的大型第三方文件 / 运行生成物（不提交 GitHub）=====
+# 模组 jar 与备份里改名的 jar：仅本地保留，用于游玩和校验
+*.jar
+*.disabled
+
+# 光影包、旧发布包等压缩包：仅本地保留
+*.zip
+
+# YSM（Yes Steve Model）运行生成数据：builtin 每次启动会清空并重建，cache 为模型缓存
+**/config/yes_steve_model/builtin/
+**/config/yes_steve_model/cache/
+
+# ===== 运行/调试残留（永远不进仓库；工作区也不应留存）=====
+.hmcl/
+.minecraft/
+/logs/
+/crash-reports/
+/saves/
+/worlds/
+/screenshots/
+/schematics/
+/natives/
+/xaero/
+Aurelune/*/logs/
+Aurelune/*/crash-reports/
+Aurelune/*/saves/
+Aurelune/*/worlds/
+Aurelune/*/screenshots/
+Aurelune/*/schematics/
+Aurelune/*/natives/
+Aurelune/*/xaero/
+**/config/spark/tmp/
+*.log
+*.log.gz
+*.log.xz
+*.tmp
+*.bak
+*.lock
+*.lck
+hs_err_pid*
+
+# ===== 操作系统与编辑器噪声 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.code-workspace

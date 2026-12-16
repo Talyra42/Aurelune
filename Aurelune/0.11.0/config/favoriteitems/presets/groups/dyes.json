@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "description": "Every dye from any mod ($dyes), plus ink sac and glow ink sac.",
+  "entries": [
+    "$dyes",
+    "minecraft:ink_sac",
+    "minecraft:glow_ink_sac"
+  ],
+  "exclude": []
+}

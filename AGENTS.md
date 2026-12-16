@@ -1,0 +1,276 @@
+# AGENTS.md — Aurelune 维护约定（Windows + Git）
+
+本文件适用于 Windows 工作区 `D:\Data\MC Modpacks` 及其子目录中的 Minecraft 整合包工作。旧 Linux 环境的 `/mnt/CoreData/...`、`/home/...`、`/tmp/...` 路径已失效，只作历史说明，不得作为操作路径。
+
+> 给未来的维护者/代理：  
+> 先读本文件，再读根目录 `README.md`、对应整合包目录的 `README.md`、当前版本的 `manifest.json`。  
+> 用户是玩家，不是整合包开发者；默认用中文、给结论、直接动手，不要反复让用户做技术选择。
+
+---
+
+## 1. 角色与沟通方式
+
+- 用户希望以**玩家**身份体验整合包，不喜欢被要求做大量技术决策。
+- 用户说“你来决定”时，直接选一个合理方案并执行，不要反复确认。
+- 用户要求安装/修改时，优先完成，再汇报改了什么。
+- 涉及删除世界、删除旧版本、公开发布、覆盖存档等不可逆操作，**必须明确确认**。
+- 回答用中文；模组名可以保留英文，但要带中文解释。
+- 用户偏好：自由探索、逐步变强、不要任务书、不要 Create、不要 AE2、不要魔法模组；喜欢 ProjectE/Avaritia、光影、YSM、女仆、维度探索。
+- 用户已明确：**不保留历史版本目录，只保留最新版本**；历史由 Git 记录，用户不需要靠旧版本目录回滚。整理时可以大胆删除没用的旧版本和运行垃圾。
+
+---
+
+## 2. 目录与事实源
+
+| 用途 | 路径 / 位置 |
+|---|---|
+| 本地 Git 仓库、整合包库（当前工作区） | `D:\Data\MC Modpacks`（分支 `main`） |
+| GitHub 仓库名（建议 Private） | `aurelune` |
+| 管理规范 | `D:\Data\MC Modpacks\README.md`、本文件 |
+| 当前整合包 | `D:\Data\MC Modpacks\Aurelune` |
+| **唯一保留的版本快照** | `D:\Data\MC Modpacks\Aurelune\0.11.0` |
+| 大型本地文件（Git 忽略） | `0.11.0\mods\*.jar`（80 个）、`0.11.0\shaderpacks\*.zip`（1 个） |
+| 库外临时调试目录 | `%TEMP%\aurelune-mc-debug\<YYYY-MM-DD>-<主题>\` |
+| HMCL 实例、世界、存档 | **必须在库外**；截至 2026-12-16 本机未发现已安装的 HMCL 或 Windows 游玩实例，工作区没有世界 |
+| 旧历史版本 / 旧归档 | 已按用户要求删除（0.1.0–0.10.0、旧好友包、旧维护备份、YSM 运行缓存、上一轮库外归档）；**不要再留存或恢复** |
+
+**事实源优先级：**
+
+1. 若以后存在正在玩的库外 HMCL 实例，它是**游玩事实源**；整合包库的当前快照是**发布事实源**。
+2. 当前工作区只有最新快照，没有可玩实例和玩家世界；不能把快照目录当游戏运行目录，不能把旧 Linux 验证记录当作 Windows 实测。
+3. 有活动实例时：先改库外实例，测试通过后同步到最新快照并提交 Git；不要只改版本目录却让活动实例停在旧状态。没有活动实例时：只改最新快照，并明确说明“未在 Windows 实测”。
+4. 只保留最新版本快照，**不要**再按旧流程保留多份历史版本目录、旧 `backups\` 或旧 `releases\` 包。版本升级时先准备好新版并验证，再把旧版目录从工作区移除并提交，让 Git 记录变化。
+
+**世界规则：**
+
+- 世界、世界备份、存档、Xaero 世界数据都不放进工作区或 Git。
+- 不要复制 `saves/` 到版本目录、库根目录或任何发布包。
+- 2026-12-16 清理时，根目录的 AdvancedBackups `新的世界` 备份被确认为旧 Linux 临时验证环境的测试备份（不是正式玩家存档），已随旧归档删除；当前工作区没有世界。
+- 不要删除或覆盖玩家当前世界，除非用户明确要求并确认备份。不要把测试世界的自动备份当整合包内容。
+
+---
+
+## 3. Git 仓库规范
+
+- 本地仓库在 `D:\Data\MC Modpacks`，分支 `main`，已有基线提交；GitHub 端由用户新建并推送，仓库名用 **`aurelune`**，**建议 Private**。
+- 推送前在 GitHub 建空仓库（不要初始化 README / .gitignore / license），然后执行：
+  ```powershell
+  git remote add origin https://github.com/<你的GitHub用户名>/aurelune.git
+  git push -u origin main
+  ```
+- Git **跟踪**：`AGENTS.md`、`README.md`、`.gitignore`、`.gitattributes`、整合包 README、`Aurelune\cover.jpg`、版本说明/`manifest.json`/`CHANGELOG.md`/`MODLIST.txt`/`SHA256SUMS.txt`/`EMC定价说明.md`/`options.txt`/`icon.jpg`、`config\`（不含 YSM 生成缓存）、`tlm_custom_pack\`（37 MB 女仆模型包）等。
+- Git **忽略**（只保留本地、不上传 GitHub）：`*.jar`、`*.zip`、`*.disabled`、YSM 的 `config\yes_steve_model\builtin\` 与 `cache\`、运行日志/缓存/临时文件。当前约 80 个模组 jar（约 303 MB）和 1 个光影 zip（约 0.5 MB）只在本地，Git 跟踪部分约 38 MB。
+- 这些忽略项通常受第三方授权限制（YSM、Favorite Items、AvaritiaNeo、Blue Skies、精妙存储等为 All Rights Reserved）。**不要把 jar/zip 强制加回仓库，也不要公开分发**；仅朋友私下游玩。公开仓库前先检查授权与模型/资源包条款；不确定就保持 Private。
+- 不把运行日志、`.hmcl\`、`.minecraft\`、`logs\`、`saves\`、`screenshots\`、测试世界、临时脚本、下载文件提交进库；`.gitignore` 只是防误提交，工作区本身也要干净。
+- 正常改动流程：`git status --short` → 只改必要文件 → 验证 → `git add <明确的路径>` → `git commit -m "<中文或 conventional 描述>"`。一次提交只做一件逻辑事情；提交前看 `git diff --stat` 和待提交清单。
+- 不要修改已经推送的历史，不要用 `git add -A` 把未确认的内容一起提交。文件很多时先 `git status --short --untracked-files=all` 检查。
+- `.gitattributes` 设置 `* -text` 禁止行尾转换，仓库内文件按原始字节保存；不要把文本改成 CRLF 后再提交，制造无意义全文件 diff。
+- 用户只在本地维护时也要先提交，确保任何时刻最新工作树 = 最新快照；外部世界实例的同步按第 2 节优先级处理。
+
+---
+
+## 4. 目录整洁与调试规范（强制）
+
+### 4.1 工作区只放什么
+
+- **根目录只允许** `AGENTS.md`、`README.md`、`.gitignore`、`.gitattributes`、`.git\`（仓库元数据）和整合包目录 `Aurelune\`。不得再有 `.hmcl\`、`config\`、`logs\`、`backups\`、`patchouli_books\`、`tlm_custom_pack\`（根目录级）、`patchouli_data.json`、安装日志、压缩包或临时文件。
+- **整合包目录只放** `README.md`、`cover.jpg` 和**最新一个版本目录**。旧版快照不再保留，旧 `backups\`、`releases\` 旧包已删除；将来如需生成发布包临时放 `releases\`，zip 已被忽略，是否留存由用户决定，不要长期积压旧包。
+- **版本快照只放整合包本体**：`mods\`、`config\`、`defaultconfigs\`、`resourcepacks\`、`shaderpacks\`、`tlm_custom_pack\`、`options.txt`、`icon.jpg`、`README.md`、`manifest.json`、`CHANGELOG.md`、`EMC定价说明.md`、`MODLIST.txt`、`SHA256SUMS.txt`。结构要求的空目录可保留（Git 不跟踪空目录）。
+
+### 4.2 不得混进工作区或快照的运行残留
+
+- 启动器与游戏运行数据：`.hmcl\`、`.minecraft\`、`libraries\`、`assets\`、`versions\`、`natives\`、`logs\`、`crash-reports\`、`saves\`、`xaero\`、`screenshots\`、`schematics\`、`patchouli_books\`（运行生成）、`backups\`（mod 自动备份）等。
+- 临时/缓存/日志：`*.log`、`*.log.gz`、`*.log.xz`、`*.tmp`、`*.bak`、`*.lock`、`*.lck`、`hs_err_pid*`、`config\spark\tmp\`、安装器日志等。
+- **YSM（Yes Steve Model）生成目录**：`config\yes_steve_model\builtin\` 每次启动会被清空重建，`cache\` 是模型缓存；两者都已在 2026-12-16 从 0.11.0 删除，不要从运行实例拷回快照。`config\yes_steve_model\blacklist.txt` 等真正配置保留。
+- `.gitignore` 已覆盖常见残留，但**不要因此放行**：工作区里出现就用库外临时目录流程处理，不提交。
+
+### 4.3 调试、验证只在库外进行
+
+- **统一调试目录**：`%TEMP%\aurelune-mc-debug\<YYYY-MM-DD>-<主题>\`（PowerShell 用 `$env:TEMP`；本机即 `C:\Users\Talyra42\AppData\Local\Temp\`）。空间不足用库外同级临时目录，并记录位置，完成后删除。
+- 调试/验证实例放在调试目录内的独立 `instance\`，从 `0.11.0` 快照复制再启动；**不得直接以 `Aurelune\0.11.0` 或工作区根目录作为 gameDir**。不要在工作区内创建临时实例或世界。
+- **不要从工作区根目录启动 HMCL / Java**。HMCL 当前目录、本地用户目录 `.hmcl`、gameDir、assets/libraries 都必须在库外；否则 `.hmcl\`、`logs\` 会再次落进整合包库（2026-12-16 清理出的 `.hmcl` 就是这样产生的）。
+- 测试只用新建的一次性世界；禁止为了自动验证打开玩家正式世界。测试日志、崩溃报告、截图、备份、spark 临时文件等只留在库外临时目录。
+- **调试结束（成功或失败）必须收尾**：停止进程 → 只把必要结论或关键日志片段写入正式文档/回复 → 删除本次 `%TEMP%\aurelune-mc-debug\<日期>-<主题>\` 整个目录。需要长期留存的证据放库外，不要留在工作区或提交 Git。
+- 交付前必须复查：`git status --short --untracked-files=all` 只显示本次应改的文档/配置；没有日志、临时目录、测试世界、下载文件或 YSM 缓存。
+
+### 4.4 删除与清理
+
+- 用户已授权“只留最新、删除没用的历史”，所以**可以直删**旧版本快照、过期发布包、旧维护备份和运行垃圾；删前核对绝对路径，确认不涉及当前 0.11.0 快照的必要内容、玩家世界或库外正式实例。
+- 任何涉及**玩家世界/正式存档**的删除或覆盖，仍需用户明确确认并先备份。
+- 清理时保留有用本体：`tlm_custom_pack\`（女仆模型包）和 `config\yes_steve_model\blacklist.txt` 等真正配置不是缓存，不要误删。
+- 不再建立长期库外归档；确需临时留档的放 `%TEMP%`，完成后清理。旧归档已在 2026-12-16 删除。
+
+---
+
+## 5. 当前整合包状态
+
+- 名称：**Aurelune — Endless Odyssey**（Aure = 金，Lune = 月；2026-12-16 启用英文名与全新封面）
+- 版本：**0.11.0**（工作区唯一版本快照）
+- Minecraft：**1.20.1**
+- 加载器：**Forge 47.4.29**
+- Java：21
+- 模组数：**80 个独立 jar**
+- 光影：**Oculus + Embeddium + Complementary Reimagined r5.10.1**
+- 封面：`Aurelune\cover.jpg`（1600×900）；HMCL 图标：`Aurelune\0.11.0\icon.jpg`（1024×1024）
+- 世界：不预置；当前 Windows 工作区不含世界或活动实例（玩家原有世界不在本 Windows 工作区里）
+- 2026-12-16 做了 Windows 文件整理、旧版本精简、更名换封面与 Git 初始化：未改模组、玩法配置或版本号；删除了 0.1.0–0.10.0、旧好友包、旧维护备份、YSM 运行缓存与旧归档。Paxi 默认数据包同步改名为 `aurelune_defaults`（命名空间 `aurelune`），游戏规则内容不变。
+
+设计原则：
+
+- ProjectE + Avaritia 长期成长
+- 村民 EMC：Easy Villagers 的村民物品统一定价 2,048 EMC，所有职业、等级和交易都同价；可买入新村民，也可出售专业村民
+- 物品 EMC：常见原材料、食物、建筑块、装备和设施按实际扫描补价；矿石方块、首领奖励、随机奖励袋和动态 NBT 不固定定价，避免倍产和套利
+- 普通玻璃板按 1 EMC 明确补价；自动计算会因小数向零取整而丢失价格
+- 自由探索，无任务书
+- 物品收藏：Favorite Items 的标记跟随物品移动，减少误丢、误快速转移和误使用
+- 中键整理：Client Sort 使用 Favorite Items 的已加载兼容层，收藏物品在整理时保持原位
+- 鼠标批量操作：Mouse Tweaks 负责滚轮转移、同类物品批量和拖拽分配；不再保留 Inventory Essentials
+- 鞘翅 EMC：`minecraft:elytra` 定价 131,072，可购买和出售
+- 无 Create、无 AE2、无魔法模组
+- 存储：精妙存储 + 汤姆的简易存储
+- 自动合成：Crafting Automat
+- 物品物流：Pretty Pipes（模块化物品管道，适合随蓝图保存）
+- 建筑蓝图：Portable Blueprints（跨存档导出/导入，按材料消耗）
+- 世界默认规则：Paxi 自动加载数据包，启用跨存档蓝图与 NBT 方块数据复制
+- 世界：Terralith + Incendium + Nullscape
+- 维度：Blue Skies、暮色森林、地下花园
+- 视觉：YSM、3D Skin Layers、女仆、光影
+
+---
+
+## 6. 模组/加载器规则
+
+- 只使用 **Forge 1.20.1** 兼容模组。
+- 添加模组前检查：
+  - `META-INF/mods.toml` 存在（Forge）
+  - 不是 Fabric-only；多加载器 jar 可以，但要有 Forge 元数据
+  - 依赖齐全（Balm、Titanium、Sophisticated Core、YUNG's API 等）
+- 不要把 Fabric/NeoForge 专用 jar 放进 Forge 实例。
+- 新增模组后必须：
+  1. 启动到主菜单（用库外临时实例）
+  2. 检查验证实例的 `logs/latest.log` 无致命错误，检查完不要把日志留在快照里
+  3. 确认模组数量变化
+  4. 最好进一次新建的一次性世界；不打开玩家世界
+  5. 同步更新 `MODLIST.txt`、`SHA256SUMS.txt`、`manifest.json`（必要时）
+- 不随意加回 Create、AE2、Ars Nouveau、Botania、Blood Magic、EvilCraft、ElementalCraft、Draconic Evolution、Blue Skies 以外的旧魔法模组；用户明确不需要。
+
+### 已确认的替代选择
+
+- **Zoomify 没有 Forge 1.20.1**；用 **Just Zoom**，缩放键 `C`。
+- **AE2 不喜欢**；用 **精妙存储 + 汤姆的简易存储 + Crafting Automat**。
+- **Create 不喜欢**；不要重新加入，除非用户明确要求。
+
+---
+
+## 7. 当前键位
+
+| 功能 | 按键 |
+|---|---|
+| 缩放 | `C` |
+| Favorite Items 收藏 / 取消收藏 | `左 Alt + 左键` |
+| 中键整理 | 鼠标中键 |
+| 精妙背包 | `B` |
+| 汤姆存储终端 | `Ctrl+B` |
+| 背包交互 | `I` |
+| Easy Villagers 抱起村民 | `H` |
+| Easy Villagers 刷新交易 | `J` |
+| Oculus 切换光影 | `K` |
+| 区块加载器 | `O` |
+| JEI 查看用途 | `U` |
+| Xaero 路径点列表 | `Ctrl+U` |
+| Xaero 地图 | `M` |
+| Xaero 小地图设置 | `Y` |
+| Xaero 世界地图设置 | `Ctrl+Y` |
+| 新建路径点 | `N` |
+| ProjectE 额外功能 | `Z` |
+| ProjectE 靴子切换 | `X` |
+| ProjectE 头盔切换 | `Shift+X` |
+| ProjectE 充能 | `V` |
+| 女仆下坐骑 | `;` |
+| Open Parties 主菜单 | `'` |
+| Open Parties 队伍 | `G` |
+| 连锁挖矿 | 按住 `` ` `` |
+
+上下文冲突：
+
+- `R`：JEI 查看配方 / ProjectE 发射
+- `X`：ProjectE 靴子 / 女仆聊天
+- 鼠标左右键、Shift、A 等与 JEI/背包的重复是界面上下文按键，通常不用改。
+
+---
+
+## 8. HUD 配置
+
+- Xaero 小地图：**右上角**
+- YSM 模型：**左上角**
+- Jade 方块说明：**顶部中间**
+- The One Probe：**关闭**（避免和 Jade 重复）
+
+相关文件：
+
+- `config/xaerohud.txt`
+- `config/jade/jade.json`
+- `config/theoneprobe-client.toml`
+- `config/oculus.properties`
+
+---
+
+## 9. HMCL 与 Windows 注意事项
+
+- 必须使用**版本隔离**，运行目录指向版本文件夹；运行目录、HMCL 本地目录和存档都在整合包库之外。
+- 如果启动后看不到模组，先检查 HMCL 日志里的：
+  - `--gameDir` 是否错误指向 `.minecraft` 根目录或整合包库目录
+  - `Filesystem structure of: .minecraft/mods` 是否为空
+- 如果 Forge 报 `Failed to initialize graphics window` 或“trouble handing off the window”，检查 `config/fml.toml`。0.11.0 快照沿用 `earlyWindowControl = false`；这是旧 Linux/NVIDIA 环境的实测设置，Windows 上遇到问题先看实际日志再调整。
+- 修复隔离的常见方式：在 HMCL 版本设置里把运行目录设为“版本文件夹/版本隔离”，或参照旧实例的实例级游戏设置复制到新实例（以当前 HMCL 界面与实际配置位置为准）。
+- **不要把模组放到 `.minecraft/mods` 根目录**，会污染其他实例。
+- **不要把 HMCL 或 `.hmcl` 的当前目录设成 `D:\Data\MC Modpacks`**；发现库根目录出现 `.hmcl\` 或 `logs\`，先关闭启动器，再按第 4 节清理并修正启动目录。
+- 当前工作区没有 HMCL 安装；旧 Linux HMCL 的缓存与配置已在 2026-12-16 删除。若以后在 Windows 安装，Java 需求仍为 21，要使用本机实际安装的 Windows Java，不要照抄 Linux 的 `/home/...` 路径。
+
+---
+
+## 10. 版本与发布
+
+- 版本号：`MAJOR.MINOR.PATCH`
+- 当前 `0.11.0`；加模组/改玩法应升 `MINOR`；只修配置/键位升 `PATCH`。
+- **只保留最新版本目录**：升级时创建/改名到新版本目录并确保内容完整，验证通过后移除旧版本目录，只留新版本；Git 记录变化，不再保留旧版本目录作为本地回退。
+- 每次版本变更同步更新：
+  - `manifest.json`
+  - `CHANGELOG.md`
+  - 版本目录 `README.md`
+  - `MODLIST.txt`、`SHA256SUMS.txt`（按实际 `mods\` 重新生成，不能沿用旧版）
+  - 版本目录名（以及以后存在的库外实例名）
+- 只做文件整理、不改发布内容的维护不升版本号，用一次明确的 Git 提交记录即可；不要保留多余说明文件或归档。
+- 发布包放 `Aurelune\releases\`（如有需要再创建），不要替代版本目录。`*.zip` 被 Git 忽略，不提交大型发布包。
+- 旧 0.1.0 好友包已随旧版本删除，不再保留。以后如需好友包，从当前版本快照重新生成。
+- 公开网络发布前：
+  - 检查 All Rights Reserved 模组与资源模型授权
+  - 优先发布官方下载清单/manifest，不直接分发 jar
+  - YSM、Favorite Items、AvaritiaNeo、Blue Skies、精妙存储以及女仆模型包等尤其注意；不确定就保持 Private。
+
+---
+
+## 11. 已知无害警告
+
+启动日志可能出现，不等于崩溃：
+
+- MrCrayfish 更新 JSON 解析失败
+- Oculus / Embeddium mixin taint
+- Avaritia 朝向模型变体
+- Ore Excavation 中文语言文件格式
+- Traveler's Titles 声音注册 ID 顺序
+- Complementary 对 Terralith 新群系的未知 uniform
+- Open Parties 可选 party/permission 系统未注册
+
+---
+
+## 12. 推荐工作流
+
+1. 读 `README.md`、本文件和最新版本文档；先看 `git status --short` 确认工作树干净。
+2. 确认用户要改的是库外活动实例还是当前快照；当前没有活动实例时不要声称做过 Windows 实测。
+3. 修改直接针对最新快照（`0.11.0`）或先在库外临时实例验证；需要启动测试时复制到 `%TEMP%\aurelune-mc-debug\YYYY-MM-DD-主题\instance\`，只用新建一次性世界。
+4. 做最小必要改动，不做无关格式化；不改 jar 二进制；不把第三方 jar/zip 加进 Git。
+5. 同步更新相关文档和元数据：版本号变化时更新 `manifest.json`、`CHANGELOG.md`、版本 README、`MODLIST.txt`、`SHA256SUMS.txt` 等；只做整理则无需升版本。
+6. 验证：重新计算并比对 `mods\` 的 SHA-256、MODLIST、`manifest.json`；检查没有任何运行残留/缓存；清理临时调试目录。
+7. `git diff --stat` / `git status --short --untracked-files=all` 复核；`git add` 只暂存应改文件，提交清晰说明。若升级版本，确保旧版本目录已从工作区移除。
+8. 需要推送时再推送到 GitHub（`aurelune`，建议 Private）；发布包另行确认授权。

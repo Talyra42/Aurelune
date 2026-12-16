@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "name": "Soft Protect",
+  "actions": {
+    "throw": {
+      "keep": 1,
+      "include": [
+        "minecraft:snowball",
+        "minecraft:egg",
+        "minecraft:ender_pearl",
+        "minecraft:experience_bottle",
+        "minecraft:ender_eye",
+        "minecraft:wind_charge"
+      ],
+      "exclude": []
+    },
+    "eat": {
+      "keep": 1,
+      "include": [
+        "@edible"
+      ],
+      "exclude": []
+    },
+    "firework": {
+      "keep": 1,
+      "include": [
+        "minecraft:firework_rocket"
+      ],
+      "exclude": []
+    },
+    "shoot_arrow": {
+      "keep": 1,
+      "include": [
+        "#minecraft:arrows",
+        "minecraft:firework_rocket"
+      ],
+      "exclude": []
+    },
+    "feed_animal": {
+      "whole": true,
+      "include": [
+        "@animals"
+      ],
+      "exclude": []
+    }
+  }
+}

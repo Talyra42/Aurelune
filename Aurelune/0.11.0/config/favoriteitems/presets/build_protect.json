@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "name": "Build Protect",
+  "actions": {
+    "place_block": {
+      "keep": 1,
+      "include": [
+        "@placeables"
+      ],
+      "exclude": []
+    }
+  }
+}

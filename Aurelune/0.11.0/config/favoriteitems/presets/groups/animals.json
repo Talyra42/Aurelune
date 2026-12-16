@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "description": "Every breedable or tameable mob from any mod ($animals).",
+  "entries": [
+    "$animals"
+  ],
+  "exclude": []
+}

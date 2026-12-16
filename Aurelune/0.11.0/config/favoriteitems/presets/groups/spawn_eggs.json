@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "description": "Every spawn egg from any mod ($spawn_eggs).",
+  "entries": [
+    "$spawn_eggs"
+  ],
+  "exclude": []
+}
