@@ -17,7 +17,7 @@
 
 ## 下载与安装（推荐）
 
-正式安装包由 GitHub Actions 自动打包，发布在 [GitHub Releases](https://github.com/Talyra42/aurelune/releases)。
+正式安装包在维护者推送版本标签后由 GitHub Actions 打包，发布在 [GitHub Releases](https://github.com/Talyra42/aurelune/releases)。
 
 1. 在最新 Release 的 **Assets** 中下载 `Aurelune-0.11.0.zip`；不要下载 GitHub 自动生成的 Source code 压缩包。需要校验时可同时下载 `Aurelune-0.11.0.zip.sha256`。
 2. **不用解压**。打开 HMCL，把 zip 直接拖进启动器窗口；也可以在「安装整合包 → 导入本地整合包文件」中选择它。
@@ -105,6 +105,7 @@ Easy Villagers 抱起的村民物品 `easy_villagers:villager` 定价为 **2,048
 - Inventory Essentials 和 Inventory Sorter 均不在实例中；Mouse Tweaks 的拖拽、滚轮和批量转移模块保持开启
 - **2026-12-15 玩家在 Live World 实测通过**：重新收藏物品后使用鼠标中键整理，收藏标记仍留在原物品上
 - 自动维护验证阶段没有打开 Live World；上述结果来自随后由玩家完成的实际游玩验证
+- **2026-12-17 Windows 打包验证**：与 GitHub Release 附件 SHA-256 相同的 zip 在库外隔离的 HMCL 3.17.3 中实际导入安装成功（默认实例 `Aurelune 0.11.0`）；80 个模组、147 个配置文件、光影、女仆模型和 `options.txt` 等与快照逐字节一致，安装日志无致命错误。只验证了安装，没有启动游戏；临时实例、启动器数据和下载缓存已清理，未触碰原 HMCL 配置或任何存档
 
 ## 继承自 0.7.1 的验证
 

@@ -33,14 +33,14 @@
 | **唯一保留的版本快照** | `D:\Project\Talyra42\aurelune\Aurelune\0.11.0` |
 | 随仓库分发的第三方大文件 | `0.11.0\mods\*.jar`（80 个）、`0.11.0\shaderpacks\*.zip`（1 个）、`0.11.0\tlm_custom_pack\`；已全部纳入 Git |
 | 库外临时调试目录 | `%TEMP%\aurelune-mc-debug\<YYYY-MM-DD>-<主题>\` |
-| HMCL 与库外实例 | HMCL 3.17.3 安装在 `D:\Game\HMCL`（库外）；截至 2026-12-16 迁移时，其游戏目录 `C:\Users\Talyra42\AppData\Roaming\.minecraft` 尚未导入本整合包，工作区没有世界 |
+| HMCL 与库外实例 | HMCL 3.17.3 安装在 `D:\Game\HMCL`（库外）；截至 2026-12-17 复查，其游戏目录 `C:\Users\Talyra42\AppData\Roaming\.minecraft` 尚未导入本整合包，工作区没有世界。zip 的导入验证只在库外隔离的临时 HMCL 中进行并已清理，不是用户的正式实例 |
 | 旧历史版本 / 旧归档 | 已按用户要求删除（0.1.0–0.10.0、旧好友包、旧维护备份、YSM 运行缓存、上一轮库外归档）；**不要再留存或恢复** |
 
 **事实源优先级：**
 
 1. 若以后存在正在玩的库外 HMCL 实例，它是**游玩事实源**；整合包库的当前快照是**发布事实源**。
-2. 当前工作区只有最新快照，没有可玩实例和玩家世界；不能把快照目录当游戏运行目录，不能把旧 Linux 验证记录当作 Windows 实测。
-3. 有活动实例时：先改库外实例，测试通过后同步到最新快照并提交 Git；不要只改版本目录却让活动实例停在旧状态。没有活动实例时：只改最新快照，并明确说明“未在 Windows 实测”。
+2. 当前工作区只有最新快照，没有可玩实例和玩家世界；不能把快照目录当游戏运行目录。旧 Linux 的启动/游玩验证不是 Windows 游戏实测；2026-12-17 的 Windows 验证只覆盖库外临时 HMCL 3.17.3 的 zip 导入安装（见第 5 节）。
+3. 有活动实例时：先改库外实例，测试通过后同步到最新快照并提交 Git；不要只改版本目录却让活动实例停在旧状态。没有活动实例时：只改最新快照，并明确说明本次实际验证了什么、没有验证什么，不要把过去或其它系统的验证说成本次 Windows 实测。
 4. 只保留最新版本快照，**不要**再按旧流程保留多份历史版本目录、旧 `backups\` 或旧 `releases\` 包。版本升级时先准备好新版并验证，再把旧版目录从工作区移除并提交，让 Git 记录变化。
 
 **世界规则：**
@@ -56,7 +56,7 @@
 
 - 本地仓库在 `D:\Project\Talyra42\aurelune`，分支 `main`；远程 `origin` 为 `git@github.com:Talyra42/aurelune.git`，对应 GitHub 仓库 **<https://github.com/Talyra42/aurelune>（Public）**。基线和完整公开内容已推送。
 - 日常维护直接 `git add` → `git commit` → `git push origin main`。不要修改已经推送的历史；远程地址可用 `git remote set-url origin git@github.com:Talyra42/aurelune.git` 确认。
-- Git **跟踪全部当前工作区文件**：`AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、整合包 README、`Aurelune\cover.jpg`、`Aurelune\social-preview.jpg`、版本说明/metadata、`icon.jpg`、`config\`（不含 YSM 生成缓存）、`tlm_custom_pack\`、**`0.11.0\mods\*.jar`（80 个，约 303 MB）和 `0.11.0\shaderpacks\*.zip`** 等，共约 1,504 个文件、342 MB。
+- Git **跟踪全部当前工作区文件**：`AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.github\`、`.dsh\skills\aurelune-release\SKILL.md`、整合包 README、`Aurelune\cover.jpg`、`Aurelune\social-preview.jpg`、版本说明/metadata、`icon.jpg`、`config\`（不含 YSM 生成缓存）、`tlm_custom_pack\`、**`0.11.0\mods\*.jar`（80 个，约 303 MB）和 `0.11.0\shaderpacks\*.zip`** 等，共约 342 MB。
 - Git **只忽略**：YSM 的 `config\yes_steve_model\builtin\` 与 `cache\`（运行生成/缓存）、运行日志/临时/缓存/世界残留，以及 `Aurelune\releases\`、`dist\`、Python 打包缓存等本地发布产物。不要把 `*.jar` 或 `*.zip` 重新加回 `.gitignore` 的忽略范围（发布产物目录 `releases\`、`dist\` 除外）。
 - **公开与第三方内容政策（用户 2026-12-16 明确选择）**：仓库为 **Public**，并把当前 0.11.0 的完整内容（包括模组 jar、光影 zip、女仆模型包）纳入 Git；不再以“保持 Private”或“jar 只在本地”为前提。
   - 必须在 `README.md` 和 `NOTICE.md` 保留第三方权利声明：第三方文件归原作者所有、适用各自许可证（含 All Rights Reserved 的项目）；本仓库不主张拥有或再授权它们；是非官方整合包，与 Mojang/Microsoft、Forge、模组作者无隶属关系；商业使用或再次公开分发前需查上游授权；权利人可通过 GitHub Issues 或 @Talyra42 联系更正/移除。
@@ -230,7 +230,7 @@
 - 修复隔离的常见方式：在 HMCL 版本设置里把运行目录设为“版本文件夹/版本隔离”，或参照旧实例的实例级游戏设置复制到新实例（以当前 HMCL 界面与实际配置位置为准）。
 - **不要把模组放到 `.minecraft/mods` 根目录**，会污染其他实例。
 - **不要把 HMCL 或 `.hmcl` 的当前目录设成 `D:\Project\Talyra42\aurelune`**；发现库根目录出现 `.hmcl\` 或 `logs\`，先关闭启动器，再按第 4 节清理并修正启动目录。
-- 2026-12-16 用户安装了 HMCL 3.17.3（`D:\Game\HMCL`，库外），并表示会自行导入 0.11.0；导入前工作区仍只有快照，没有可玩实例或世界。其默认游戏目录为 `C:\Users\Talyra42\AppData\Roaming\.minecraft`，导入和游玩应保持版本隔离。
+- 2026-12-16 用户安装了 HMCL 3.17.3（`D:\Game\HMCL`，库外），并表示会自行导入 0.11.0。截至 2026-12-17 复查：其默认游戏目录 `C:\Users\Talyra42\AppData\Roaming\.minecraft` 仍没有本整合包实例，工作区仍只有快照、没有活动实例或世界。发布 zip 的导入安装验证是在库外隔离的临时 HMCL 3.17.3 中完成的，原 HMCL 配置未改动，测试目录已清理；导入和游玩应保持版本隔离。
 - Java 需求为 21；2026-12-16 迁移时 HMCL 只缓存了 Oracle JDK 17.0.12，本机未发现 Java 21。启动前需要让 HMCL 使用 Java 21，不要照抄旧 Linux 的 `/home/...` 路径。
 
 ---
@@ -275,7 +275,7 @@
 ## 12. 推荐工作流
 
 1. 读 `README.md`、本文件和最新版本文档；先看 `git status --short` 确认工作树干净。
-2. 确认用户要改的是库外活动实例还是当前快照；当前没有活动实例时不要声称做过 Windows 实测。
+2. 确认用户要改的是库外活动实例还是当前快照；当前没有活动实例时只改快照，不要声称做过实际没做的 Windows 游戏实测（已确认的验证范围见第 5 节）。
 3. 修改直接针对最新快照（`0.11.0`）或先在库外临时实例验证；需要启动测试时复制到 `%TEMP%\aurelune-mc-debug\YYYY-MM-DD-主题\instance\`，只用新建一次性世界。
 4. 做最小必要改动，不做无关格式化；不改 jar 二进制。当前快照的模组 jar、光影 zip、女仆模型包已按 Public 仓库政策纳入 Git；新增/替换第三方内容时同步更新清单、校验与 NOTICE 说明。
 5. 同步更新与本次修复有关的文档和元数据（新增/替换模组时含 `manifest.json.mod_count`、`MODLIST.txt`、`SHA256SUMS.txt`、`NOTICE.md` 等）；**日常先不改最终版本号、快照目录名，不发版**；这些统一在用户明确发版时由 `aurelune-release` 技能处理。

@@ -10,8 +10,8 @@
 - 当前整合包：**Aurelune 0.11.0 — Endless Odyssey** — Minecraft 1.20.1 / Forge 47.4.29 / Java 21 / 80 个模组
 - 工作区只保留最新版本快照：`Aurelune\0.11.0\`
 - 封面：`Aurelune\cover.jpg`（1600×900）；GitHub 社交预览：`Aurelune\social-preview.jpg`（1280×640）；HMCL 图标：`Aurelune\0.11.0\icon.jpg`（1024×1024）
-- 当前工作区约 1,500 个文件、342 MB：其中 80 个模组 jar 占约 303 MB，光影包约 0.5 MB，女仆模型包 `tlm_custom_pack` 约 37 MB，其余是配置、文档与封面
-- 本机已安装 HMCL 3.17.3（`D:\Game\HMCL`，库外），但本仓库只是整合包库，不含 HMCL 实例和玩家世界；0.11.0 的历史验证来自旧 Linux 环境，**没有在 Windows 上实测启动**
+- 当前工作区约 342 MB：其中 80 个模组 jar 占约 303 MB，光影包约 0.5 MB，女仆模型包 `tlm_custom_pack` 约 37 MB，其余是配置、脚本、文档与封面
+- 本机已安装 HMCL 3.17.3（`D:\Game\HMCL`，库外），但本仓库只是整合包库，不含可玩实例和玩家世界；0.11.0 的启动与游玩验证来自旧 Linux 环境，**没有在 Windows 上实测启动游戏**（2026-12-17 只做了库外隔离环境的 zip 导入安装验证）
 
 ## 下载与安装
 
@@ -61,7 +61,7 @@ git push
 | YSM 的 `config\yes_steve_model\builtin\`、`cache\` | 忽略 | 启动时生成/清空的运行缓存，已从快照删除 |
 | `.hmcl\`、`.minecraft\`、`logs\`、`saves\`、`screenshots\`、`*.log`、`*.tmp`、`*.bak`、`config\spark\tmp\` 等 | 忽略 | 运行/调试残留，不能留在工作区，更不能提交 |
 
-- Git 跟踪全部约 1,504 个工作区文件、约 342 MB（含 80 个模组 jar、光影包、女仆模型包、配置、文档及封面/图标）；当前仅有运行残留类型仍被忽略。
+- Git 跟踪全部当前工作区文件（约 342 MB，含 80 个模组 jar、光影包、女仆模型包、配置、脚本、文档及封面/图标）；只忽略运行残留、打包临时产物和缓存。
 - `.gitattributes` 使用 `* -text`，避免 Windows/Linux 之间自动改行尾。
 - 仓库为 Public。第三方模组、光影和模型资源归原作者所有，适用各自许可证；本仓库不主张拥有或再授权它们。详见 [NOTICE.md](NOTICE.md) 与下方声明。
 
