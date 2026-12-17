@@ -1,5 +1,7 @@
 name: Build release package
 
+# 发布是手动决定、由标签触发的：普通推送到 main 不会运行本工作流。
+# workflow_dispatch 只用于试构建并上传 artifact，不创建或修改 GitHub Release。
 on:
   push:
     tags:

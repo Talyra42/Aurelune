@@ -22,6 +22,13 @@
 
 2026-12-16 已按用户要求精简：**0.1.0–0.10.0 历史版本、旧 0.1.0 好友包、旧维护备份、YSM 运行缓存、上一轮的旧归档全部删除**。以后只保留最新版本，不再积压旧版本目录；每次改动交给 Git 记录。同日仓库由 `D:\Data\MC Modpacks` 迁至 `D:\Project\Talyra42\aurelune`，旧路径停用；版本内容未变。
 
+## 维护与发版节奏
+
+- **日常维护只由问题驱动**：玩家游玩中反馈问题后，只做针对性的最小必要修复并提交到 `main`，不主动优化整个整合包，也不会因为修完一批问题就自动发版。
+- **只有用户明确表示“可以发布新版本了 / 发个 Release”时才发版**。此时维护者/代理会读取并执行 DSH 项目技能 [aurelune-release](.dsh/skills/aurelune-release/SKILL.md)：按上次 Release 以来的整批改动定版本（默认修复升 `PATCH`，加模组/玩法升 `MINOR`，不兼容大改升 `MAJOR`；用户指定版本号时以用户为准），同步 `manifest.json`、快照目录名、CHANGELOG 与安装文档，做打包预检并推送 `main` 与 `v<version>` 标签；GitHub Actions 随后构建 zip、发布 Release，最后核对下载附件与 SHA-256。
+- **日常修复期间保持上次发布时的版本号和快照目录名**，暂不改版本号是正常的分批发布状态；是否发版只由用户决定。只在仓库文档/技能/CI 模板有变化、快照内容没变时，也不需要为此新发一个 Release。
+- 底层仍是可重复的脚本和 CI：`.github/scripts/build_release.py` 负责校验与生成 zip，`.github/workflows/release.yml` 由 `v*` 标签触发发布（在 Actions 页面手动运行只做试构建 artifact，不创建 Release）。未明确授权发布时，不要推版本标签或手工创建 Release。
+
 ## Git 仓库
 
 ### 仓库与推送
@@ -44,6 +51,7 @@ git push
 |---|---|---|
 | `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes` | 跟踪 | 规范、第三方声明与仓库配置 |
 | `.github\` | 跟踪 | CI 发布工作流、打包脚本与 Release 说明模板（不进入整合包快照） |
+| `.dsh\skills\aurelune-release\SKILL.md` | 跟踪 | DSH 项目技能：只在用户明确要求发版时使用（不进入整合包快照） |
 | `Aurelune\cover.jpg`、`Aurelune\social-preview.jpg` | 跟踪 | 1600×900 封面与 1280×640 GitHub 社交预览 |
 | `0.11.0\README.md`、`manifest.json`、`CHANGELOG.md`、`EMC定价说明.md`、`MODLIST.txt`、`SHA256SUMS.txt`、`options.txt`、`icon.jpg` | 跟踪 | 版本说明、机器信息、模组清单与校验、1024×1024 HMCL 图标 |
 | `0.11.0\config\`（不含 YSM 运行缓存）、`defaultconfigs\` 的实际文件 | 跟踪 | 配置；空目录 Git 不跟踪 |
@@ -80,6 +88,7 @@ D:\Project\Talyra42\aurelune\
 │   ├── release-notes.md       # Release 页面说明模板
 │   ├── scripts\build_release.py  # 从快照生成并校验可拖入 HMCL 的 zip
 │   └── workflows\release.yml  # 推送 v* 标签时打包并发布 Release
+├── .dsh\skills\aurelune-release\SKILL.md  # DSH 项目技能：用户明确要求发版时使用
 ├── .gitattributes
 ├── .gitignore
 ├── AGENTS.md
@@ -110,7 +119,7 @@ D:\Project\Talyra42\aurelune\
 
 完整规则见 [AGENTS.md](AGENTS.md) 第 4 节：
 
-- 工作区根目录只允许 `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.git\`、仅用于 CI 的 `.github\` 和整合包目录；整合包目录只留 `README.md`、`cover.jpg`、`social-preview.jpg` 和最新版本目录。
+- 工作区根目录只允许 `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.git\`、仅用于 CI 的 `.github\`、DSH 项目技能 `.dsh\skills\aurelune-release\SKILL.md` 和整合包目录；整合包目录只留 `README.md`、`cover.jpg`、`social-preview.jpg` 和最新版本目录。
 - 运行日志、`.hmcl\`、`.minecraft\`、`saves\`、`logs\`、`crash-reports\`、`screenshots\`、`config\spark\tmp\`、YSM 的 `builtin\`/`cache\` 等都不属于整合包，不得留在工作区或提交。
 - 需要调试时：把 `0.11.0` 复制到库外临时目录 `%TEMP%\aurelune-mc-debug\<日期>-<主题>\instance\`，用**新建的一次性世界**测试；不要从工作区根目录启动 HMCL / Java，不要把版本快照目录当 gameDir；结束必须删除临时目录。
 - 当前没有正式玩家世界；世界、存档、HMCL 实例始终放库外，导入/删除世界前必须让用户确认。
@@ -130,9 +139,9 @@ D:\Project\Talyra42\aurelune\
 
 ## 版本号与文档
 
-- 版本号使用 `MAJOR.MINOR.PATCH`：`MINOR` 加模组/改玩法，`PATCH` 修 bug/配置/键位，`MAJOR` 不兼容大改。
-- 每次版本变更同步更新 `manifest.json`、`CHANGELOG.md`、版本目录 `README.md`、`MODLIST.txt`、`SHA256SUMS.txt` 和版本目录名；只整理文件不升版本号。
-- 正式发布由 CI 生成：更新并推送 `main` 后，推送与 `manifest.json` 中 `version` 一致的标签 `vX.Y.Z`（当前为 `v0.11.0`）。工作流会重新校验模组清单与哈希、生成 `Aurelune-X.Y.Z.zip` 和 `.zip.sha256`，并发布到 GitHub Releases。`Aurelune\releases\` 和 `dist\` 被 Git 忽略，只放临时产物，不再作为正式发布渠道。每次公开更新前确认 [NOTICE.md](NOTICE.md) 和第三方署名仍准确。
+- 版本号使用 `MAJOR.MINOR.PATCH`：`MINOR` 加模组/改玩法，`PATCH` 修 bug/配置/键位/文档，`MAJOR` 不兼容大改。
+- 日常修复不改版本号；只有用户明确要求发布时，才由 `aurelune-release` 技能按这一批改动定级并同步更新 `manifest.json`、`CHANGELOG.md`、版本目录 `README.md`、版本目录名以及当前版本相关引用。`MODLIST.txt`、`SHA256SUMS.txt` 随实际模组改动及时更新，打包脚本每次都会核对；只整理文件不另升版本号。
+- 正式发布固定由 CI 生成：发版技能推送 `main` 和与 `manifest.json` 中 `version` 一致的标签 `vX.Y.Z`（当前已发布 `v0.11.0`）。工作流重新校验模组清单与哈希、生成 `Aurelune-X.Y.Z.zip` 和 `.zip.sha256`，并发布到 GitHub Releases。`Aurelune\releases\` 和 `dist\` 被 Git 忽略，只放临时产物，不再作为正式发布渠道。每次公开更新前确认 [NOTICE.md](NOTICE.md) 和第三方署名仍准确。
 
 ---
 

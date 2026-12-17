@@ -17,6 +17,8 @@
 - 回答用中文；模组名可以保留英文，但要带中文解释。
 - 用户偏好：自由探索、逐步变强、不要任务书、不要 Create、不要 AE2、不要魔法模组；喜欢 ProjectE/Avaritia、光影、YSM、女仆、维度探索。
 - 用户已明确：**不保留历史版本目录，只保留最新版本**；历史由 Git 记录，用户不需要靠旧版本目录回滚。整理时可以大胆删除没用的旧版本和运行垃圾。
+- **日常节奏（用户 2026-12-17 明确）**：日常维护只由玩家游玩时遇到的问题驱动。只做用户报告的那项修复，给最小必要改动和验证；不要主动优化整合包、主动列改进清单或催促发版。
+- **发布节奏（用户 2026-12-17 明确）**：只有用户明确说“发布 / 发版 / Release”时才进入发布流程。收到明确指令后，读取并执行 DSH 项目技能 [`aurelune-release`](.dsh/skills/aurelune-release/SKILL.md)。日常修复与推送 `main` 不是发布：不提前改版本号或快照目录名、不推 `v*` 标签、不创建/修改 GitHub Release、不为了发版手动运行工作流。
 
 ---
 
@@ -71,7 +73,7 @@
 
 ### 4.1 工作区只放什么
 
-- **根目录只允许** `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.git\`（仓库元数据）、仅用于 CI 发布的 `.github\`（`workflows\`、`scripts\` 与 Release 说明模板）和整合包目录 `Aurelune\`。不得再有 `.hmcl\`、`config\`、`logs\`、`backups\`、`patchouli_books\`、`tlm_custom_pack\`（根目录级）、`patchouli_data.json`、安装日志、压缩包或临时文件。
+- **根目录只允许** `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.git\`（仓库元数据）、仅用于 CI 发布的 `.github\`（`workflows\`、`scripts\` 与 Release 说明模板）、DSH 项目技能 `.dsh\skills\aurelune-release\SKILL.md` 和整合包目录 `Aurelune\`。不得再有 `.hmcl\`、`config\`、`logs\`、`backups\`、`patchouli_books\`、`tlm_custom_pack\`（根目录级）、`patchouli_data.json`、安装日志、压缩包或临时文件；`.dsh\` 里也不要放会话日志、缓存或临时文件。
 - **整合包目录只放** `README.md`、`cover.jpg`、`social-preview.jpg` 和**最新一个版本目录**。旧版快照不再保留，旧 `backups\`、`releases\` 旧包已删除；正式发布走 GitHub Releases，由 CI 生成 zip。`releases\` 与 `dist\` 都被 Git 忽略，只放临时产物，不要长期积压旧包。
 - **版本快照只放整合包本体**：`mods\`、`config\`、`defaultconfigs\`、`resourcepacks\`、`shaderpacks\`、`tlm_custom_pack\`、`options.txt`、`icon.jpg`、`README.md`、`manifest.json`、`CHANGELOG.md`、`EMC定价说明.md`、`MODLIST.txt`、`SHA256SUMS.txt`。结构要求的空目录可保留（Git 不跟踪空目录）。
 
@@ -106,6 +108,7 @@
 - 名称：**Aurelune — Endless Odyssey**（Aure = 金，Lune = 月；2026-12-16 启用英文名与全新封面）
 - 版本：**0.11.0**（工作区唯一版本快照）
 - 发布：GitHub Release `v0.11.0`；CI 生成并附加 `Aurelune-0.11.0.zip` 与 `Aurelune-0.11.0.zip.sha256`。zip 采用自包含 CurseForge 格式（根目录 `manifest.json` + `overrides/`），可拖入 HMCL 3.17.3 直接安装。
+- 维护模式（2026-12-17 起）：玩家问题驱动日常修复；只有用户明确要求发布时才执行项目技能 `aurelune-release`（`.dsh\skills\aurelune-release\SKILL.md`）。日常修复先累积在 `main`，不自动升版本或发 Release。
 - Minecraft：**1.20.1**
 - 加载器：**Forge 47.4.29**
 - Java：21
@@ -235,15 +238,17 @@
 ## 10. 版本与发布
 
 - 版本号：`MAJOR.MINOR.PATCH`
-- 当前 `0.11.0`；加模组/改玩法应升 `MINOR`；只修配置/键位升 `PATCH`。
-- **只保留最新版本目录**：升级时创建/改名到新版本目录并确保内容完整，验证通过后移除旧版本目录，只留新版本；Git 记录变化，不再保留旧版本目录作为本地回退。
-- 每次版本变更同步更新：
+- 当前已发布 `0.11.0`；加模组/改玩法应升 `MINOR`；只修配置/键位/文档等升 `PATCH`；不兼容大改才升 `MAJOR`。
+- **分批发布、用户决定节奏**：日常只修玩家报告的问题，修复先累积到 `main`；**日常阶段不改版本号、不重命名快照目录、不打标签、不创建/更新 Release、不运行发布用途的工作流**。未发布的 `main` 暂时沿用上次已发布版本号和目录名（如 `0.11.0`）是正常状态。`main` 普通提交不会触发 Release。
+- **收到用户明确的发布指令后**，先读取并执行 DSH 项目技能 [`aurelune-release`](.dsh/skills/aurelune-release/SKILL.md)。由它按“上次 Release 标签以来的整批改动”统一定版本（用户指定版本号时以用户为准，仍须高于已发布版本），更新 `manifest.json` 的 `version`、把唯一快照目录重命名为新版本、同步 CHANGELOG/README/AGENTS 等现行文档并提交，再推送 `main` 与 `v<version>` 标签、等待 CI 并验收 Release 附件。不要在用户没有明确发版时自动执行这些步骤。
+- **只保留最新版本目录**：发版时用重命名（不复制旧目录）到新版本目录并确保内容完整，验证通过后工作区只留新版；Git 记录变化，不再保留旧版本目录作为本地回退。
+- 发版时版本变更同步更新：
   - `manifest.json`
   - `CHANGELOG.md`
   - 版本目录 `README.md`
-  - `MODLIST.txt`、`SHA256SUMS.txt`（按实际 `mods\` 重新生成，不能沿用旧版）
+  - `MODLIST.txt`、`SHA256SUMS.txt`（有增删或替换模组时按实际 `mods\` 重新生成，不能沿用旧版；发版脚本每次校验）
   - 版本目录名（以及以后存在的库外实例名）
-- 只做文件整理、不改发布内容的维护不升版本号，用一次明确的 Git 提交记录即可；不要保留多余说明文件或归档。
+- 根 `README.md`、本文件等里的当前版本路径、状态与链接；`.github/release-notes.md` 里的事实（模组数量等由脚本占位符自动填充）如已过时也一并更新。只改历史记录里旧版本字样时不要误改。只做文件整理、不改发布内容的维护不额外升版本号；不要保留多余说明文件或归档。
 - 正式发布统一走 GitHub Releases：先把最终发布提交推送到 `main`，再推送版本标签 `vX.Y.Z`（必须与 `manifest.json` 的 `version` 完全一致）。`.github/workflows/release.yml` 会执行 `.github/scripts/build_release.py`，校验快照版本、模组数量、`MODLIST.txt`、`SHA256SUMS.txt` 和产物内容后，生成 `Aurelune-X.Y.Z.zip` 与 `Aurelune-X.Y.Z.zip.sha256` 并自动发布。在 Actions 页面手动运行（`workflow_dispatch`）只上传试用的 workflow artifact，不创建 Release。
 - 整合包 zip 使用 CurseForge 清单格式：根目录 `manifest.json` 指定 Minecraft 版本、`forge-<版本>` 加载器和 `overrides/`，`files` 为空，所有模组、光影、女仆模型、配置与键位都在 `overrides/` 内，不依赖启动器联网下载模组。**不要把仓库快照的 `manifest.json`、`SHA256SUMS.txt` 或运行残留放进 `overrides/`**：HMCL 会在实例根目录写入自己的 CurseForge `manifest.json`。玩家侧的安装说明要以实际 Release 验证为准；目前只实测了 HMCL 3.17.3，其他启动器和系统未验证。
 - 发布后从 Releases 页面核对附件名称、大小和 SHA-256；必要时用库外临时 HMCL 导入验证，结束清理。已发布版本的 zip 与 tag 不原地替换：内容或打包格式有变就升版本并推送新 tag。`Aurelune\releases\` 与 `dist\` 只放临时产物，不提交进 Git，不长期保留旧包。
@@ -273,7 +278,7 @@
 2. 确认用户要改的是库外活动实例还是当前快照；当前没有活动实例时不要声称做过 Windows 实测。
 3. 修改直接针对最新快照（`0.11.0`）或先在库外临时实例验证；需要启动测试时复制到 `%TEMP%\aurelune-mc-debug\YYYY-MM-DD-主题\instance\`，只用新建一次性世界。
 4. 做最小必要改动，不做无关格式化；不改 jar 二进制。当前快照的模组 jar、光影 zip、女仆模型包已按 Public 仓库政策纳入 Git；新增/替换第三方内容时同步更新清单、校验与 NOTICE 说明。
-5. 同步更新相关文档和元数据：版本号变化时更新 `manifest.json`、`CHANGELOG.md`、版本 README、`MODLIST.txt`、`SHA256SUMS.txt` 等；只做整理则无需升版本。
+5. 同步更新与本次修复有关的文档和元数据（新增/替换模组时含 `manifest.json.mod_count`、`MODLIST.txt`、`SHA256SUMS.txt`、`NOTICE.md` 等）；**日常先不改最终版本号、快照目录名，不发版**；这些统一在用户明确发版时由 `aurelune-release` 技能处理。
 6. 验证：重新计算并比对 `mods\` 的 SHA-256、MODLIST、`manifest.json`；检查没有任何运行残留/缓存；清理临时调试目录。
 7. `git diff --stat` / `git status --short --untracked-files=all` 复核；`git add` 只暂存应改文件，提交清晰说明。若升级版本，确保旧版本目录已从工作区移除。
-8. 提交后推送到 GitHub（`origin main`，仓库 `aurelune` 为 Public）。需要发布时推送 `vX.Y.Z` 标签，等待 Actions 成功并核对 GitHub Release 附件；不提交 `Aurelune/releases/`、`dist/` 或本地测试 zip。
+8. 提交后推送到 GitHub（`origin main`，仓库 `aurelune` 为 Public）。日常修复到此为止，不自动发版。**只有用户明确说发布时**才读取并执行 `.dsh\skills\aurelune-release\SKILL.md`：它负责版本定级与快照/文档同步、推 `vX.Y.Z` 标签、等待 Actions 成功并核对 GitHub Release 附件。不提交 `Aurelune/releases/`、`dist/` 或本地测试 zip。
