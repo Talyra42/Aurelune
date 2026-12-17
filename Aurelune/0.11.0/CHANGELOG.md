@@ -1,5 +1,7 @@
 # Changelog
 
+> 2026-12-17：发布方式改为 GitHub Release + CI 打包。推送 `v0.11.0` 标签后，GitHub Actions 会校验快照并生成 `Aurelune-0.11.0.zip`（自包含 CurseForge 格式，可直接拖入 HMCL 安装）和 `.zip.sha256` 校验文件。模组、玩法配置、版本号均未改变；同时清理了 Inventory Essentials 移除后遗留的空配置目录，并修正 Favorite Items 的许可说明。安装步骤见 README。
+
 > 2026-12-16：整合包更名为 **Aurelune — Endless Odyssey**，启用全新封面与 HMCL 图标；Paxi 默认数据包同步更名为 `aurelune_defaults`（命名空间 `aurelune`，规则内容不变）。版本号仍为 0.11.0，模组与玩法配置未改；旧的 0.1.0–0.10.0 版本目录、旧好友包与旧维护备份已删除。
 
 ## 0.11.0 — 2026-12-15

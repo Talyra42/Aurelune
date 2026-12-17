@@ -16,7 +16,7 @@
 - 模组：**80 个独立 jar**
 - 光影：**Oculus + Embeddium + Complementary Reimagined r5.10.1**
 
-> **Windows 工作区状态（2026-12-16）**：这里只保存整合包库，没有可玩的 HMCL 实例和玩家世界。0.11.0 的启动与游玩验证来自旧 Linux 环境，Windows 上尚未实测；旧 `/mnt/...` 路径已失效。目录整洁与库外调试规则见 [AGENTS.md](../AGENTS.md)。
+> **Windows 工作区状态（2026-12-17）**：这里只保存整合包库，没有可玩的 HMCL 实例和玩家世界。0.11.0 的启动与游玩验证来自旧 Linux 环境，Windows 上尚未实测启动游戏；2026-12-17 已在库外隔离的 HMCL 3.17.3 中实测导入发布脚本生成的整合包 zip，安装成功且模组/配置与快照一致。旧 `/mnt/...` 路径已失效。目录整洁与库外调试规则见 [AGENTS.md](../AGENTS.md)。
 >
 > **Git**：本地仓库位于工作区根目录，GitHub 仓库为 [Talyra42/aurelune](https://github.com/Talyra42/aurelune)（**Public**）。工作区只保留 `0.11.0` 这一份最新快照；旧版本、旧好友包和手工备份已删除，之后的改动由 Git 记录。当前快照已完整纳入 Git（含模组 jar、光影 zip 与女仆模型包）；第三方版权与许可见 [NOTICE.md](../NOTICE.md)。
 
@@ -171,12 +171,12 @@
 - Traveler's Titles 的声音注册 ID 顺序警告
 - Complementary 对 Terralith 新群系的未知 uniform 警告
 
-## 好友包
+## 下载与安装
 
-旧的 0.1.0 好友包已随旧版本删除。以后需要时从当前 `0.11.0` 快照重新生成，放到 `releases\`（需时再创建）；发布包 zip 被 Git 忽略，不要提交。
+旧的 0.1.0 好友包和单独的好友包流程已停用并删除。现在统一从 [GitHub Releases](https://github.com/Talyra42/aurelune/releases) 下载 CI 打包好的 `Aurelune-0.11.0.zip`：不用解压，直接拖进 HMCL 即可按包内清单创建实例。步骤见根目录 [README](../README.md) 和版本说明 [0.11.0/README.md](0.11.0/README.md#下载与安装推荐)。
 
-- 仅限朋友私下游玩，不要公开上传或收费；公开前检查模组与模型授权
-- 不得包含世界、Xaero 路径点、个人数据或玩家女仆自定义模型
+- 正式包由 CI 从当前快照生成，只含整合包本体，不含世界、Xaero 路径点、个人数据或玩家自定义模型。
+- 发布包 ZIP 不提交进 Git；第三方内容随包分发时仍适用各自的许可证，不能因为放进 Release 就视为开源或已获作者授权。
 
 ## 第三方内容与许可
 
@@ -190,7 +190,7 @@
 
 ## 安装要点
 
-- HMCL、游戏本体、libraries、assets 和存档都放在整合包库之外；当前 Windows 工作区没有可直接游玩的 HMCL 实例。
+- HMCL、游戏本体、libraries、assets 和存档都放在整合包库之外；当前 Windows 工作区没有可直接游玩的 HMCL 实例。玩家可以直接把 Release zip 拖入自己的 HMCL 安装；维护者手动同步才按下面步骤。
 - HMCL 实例名：`Aurelune 0.11.0`；Minecraft 1.20.1、Forge 47.4.29、Windows 版 Java 21。
 - **必须开启版本隔离**，运行目录（gameDir）指向库外实例版本文件夹；不要指向 `.minecraft` 根目录、整合包库根目录或任何版本快照目录。
 - 不要把 `mods/` 放到 `.minecraft/mods` 根目录。

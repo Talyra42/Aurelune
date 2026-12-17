@@ -111,6 +111,10 @@
     "The Paxi default datapack is now config/paxi/datapacks/aurelune_defaults with namespace aurelune; it still sets allowGlobalBlueprints=true and allowNBTDataCopy=true. This rename has not yet been re-tested in a Windows world.",
     "The repository is public and includes the complete 0.11.0 snapshot (80 mod jars, the shaderpack zip and the maid model pack). Third-party files remain the property of their authors and are governed by their own licenses; see NOTICE.md. Only runtime debris/caches and Aurelune/releases are ignored by Git.",
     "This Windows workspace contains the pack library only: no HMCL instance or player world. The validation records above come from the earlier Linux environment, not from a Windows run.",
-    "Cover: cover.jpg (1600x900). HMCL icon: icon.jpg (1024x1024)."
+    "Cover: cover.jpg (1600x900). HMCL icon: icon.jpg (1024x1024).",
+    "GitHub Releases are built by .github/workflows/release.yml. Pushing a tag vX.Y.Z that matches this manifest version builds Aurelune-X.Y.Z.zip with .github/scripts/build_release.py, verifies its contents and publishes the zip plus its .sha256 checksum.",
+    "The release zip is a self-contained CurseForge-format modpack: manifest.json at the archive root references overrides/, files is empty, and all mods, shaders, maid models, configs and key bindings travel inside overrides/. No CurseForge mod downloads are needed.",
+    "The snapshot's manifest.json and SHA256SUMS.txt are intentionally not copied into overrides/: HMCL writes its own CurseForge instance manifest.json at the instance root. The packager validates mod_count, MODLIST.txt and SHA256SUMS.txt before building and rejects runtime leftovers.",
+    "Inventory Essentials leftover empty config directories were removed on 2026-12-17; they were untracked empty directories and did not change any tracked mod or gameplay configuration. Release packaging and documentation do not change the version number or gameplay."
   ]
 }

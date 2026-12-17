@@ -55,7 +55,7 @@
 - 本地仓库在 `D:\Project\Talyra42\aurelune`，分支 `main`；远程 `origin` 为 `git@github.com:Talyra42/aurelune.git`，对应 GitHub 仓库 **<https://github.com/Talyra42/aurelune>（Public）**。基线和完整公开内容已推送。
 - 日常维护直接 `git add` → `git commit` → `git push origin main`。不要修改已经推送的历史；远程地址可用 `git remote set-url origin git@github.com:Talyra42/aurelune.git` 确认。
 - Git **跟踪全部当前工作区文件**：`AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、整合包 README、`Aurelune\cover.jpg`、`Aurelune\social-preview.jpg`、版本说明/metadata、`icon.jpg`、`config\`（不含 YSM 生成缓存）、`tlm_custom_pack\`、**`0.11.0\mods\*.jar`（80 个，约 303 MB）和 `0.11.0\shaderpacks\*.zip`** 等，共约 1,504 个文件、342 MB。
-- Git **只忽略**：YSM 的 `config\yes_steve_model\builtin\` 与 `cache\`（运行生成/缓存）、运行日志/临时/缓存/世界残留，以及 `Aurelune\releases\` 发布包目录。不要把 `*.jar` 或 `*.zip` 重新加回 `.gitignore` 的忽略范围（发布包目录 `releases\` 除外）。
+- Git **只忽略**：YSM 的 `config\yes_steve_model\builtin\` 与 `cache\`（运行生成/缓存）、运行日志/临时/缓存/世界残留，以及 `Aurelune\releases\`、`dist\`、Python 打包缓存等本地发布产物。不要把 `*.jar` 或 `*.zip` 重新加回 `.gitignore` 的忽略范围（发布产物目录 `releases\`、`dist\` 除外）。
 - **公开与第三方内容政策（用户 2026-12-16 明确选择）**：仓库为 **Public**，并把当前 0.11.0 的完整内容（包括模组 jar、光影 zip、女仆模型包）纳入 Git；不再以“保持 Private”或“jar 只在本地”为前提。
   - 必须在 `README.md` 和 `NOTICE.md` 保留第三方权利声明：第三方文件归原作者所有、适用各自许可证（含 All Rights Reserved 的项目）；本仓库不主张拥有或再授权它们；是非官方整合包，与 Mojang/Microsoft、Forge、模组作者无隶属关系；商业使用或再次公开分发前需查上游授权；权利人可通过 GitHub Issues 或 @Talyra42 联系更正/移除。
   - 不添加会把第三方内容误标为开源的全仓库 LICENSE（例如 MIT/CC0）；不声称已经获得作者授权；不删除或弱化 `NOTICE.md`。新增第三方内容时同步更新 `MODLIST.txt` / `SHA256SUMS.txt` 与必要的声明；收到权利人请求或 GitHub 通知时先暂停相关分发并处理。
@@ -71,8 +71,8 @@
 
 ### 4.1 工作区只放什么
 
-- **根目录只允许** `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.git\`（仓库元数据）和整合包目录 `Aurelune\`。不得再有 `.hmcl\`、`config\`、`logs\`、`backups\`、`patchouli_books\`、`tlm_custom_pack\`（根目录级）、`patchouli_data.json`、安装日志、压缩包或临时文件。
-- **整合包目录只放** `README.md`、`cover.jpg`、`social-preview.jpg` 和**最新一个版本目录**。旧版快照不再保留，旧 `backups\`、`releases\` 旧包已删除；将来如需生成发布包临时放 `releases\`（该目录被 Git 忽略），发布时用 GitHub Releases 或单独附件，不要长期积压旧包。
+- **根目录只允许** `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.git\`（仓库元数据）、仅用于 CI 发布的 `.github\`（`workflows\`、`scripts\` 与 Release 说明模板）和整合包目录 `Aurelune\`。不得再有 `.hmcl\`、`config\`、`logs\`、`backups\`、`patchouli_books\`、`tlm_custom_pack\`（根目录级）、`patchouli_data.json`、安装日志、压缩包或临时文件。
+- **整合包目录只放** `README.md`、`cover.jpg`、`social-preview.jpg` 和**最新一个版本目录**。旧版快照不再保留，旧 `backups\`、`releases\` 旧包已删除；正式发布走 GitHub Releases，由 CI 生成 zip。`releases\` 与 `dist\` 都被 Git 忽略，只放临时产物，不要长期积压旧包。
 - **版本快照只放整合包本体**：`mods\`、`config\`、`defaultconfigs\`、`resourcepacks\`、`shaderpacks\`、`tlm_custom_pack\`、`options.txt`、`icon.jpg`、`README.md`、`manifest.json`、`CHANGELOG.md`、`EMC定价说明.md`、`MODLIST.txt`、`SHA256SUMS.txt`。结构要求的空目录可保留（Git 不跟踪空目录）。
 
 ### 4.2 不得混进工作区或快照的运行残留
@@ -86,6 +86,7 @@
 
 - **统一调试目录**：`%TEMP%\aurelune-mc-debug\<YYYY-MM-DD>-<主题>\`（PowerShell 用 `$env:TEMP`；本机即 `C:\Users\Talyra42\AppData\Local\Temp\`）。空间不足用库外同级临时目录，并记录位置，完成后删除。
 - 调试/验证实例放在调试目录内的独立 `instance\`，从 `0.11.0` 快照复制再启动；**不得直接以 `Aurelune\0.11.0` 或工作区根目录作为 gameDir**。不要在工作区内创建临时实例或世界。
+- 本地测试打包也使用库外临时目录（例如 `python .github\scripts\build_release.py --output-dir %TEMP%\aurelune-mc-debug\<日期>-<主题>\dist`）；不要留下 `dist\`、解压目录或 HMCL 测试实例。导入测试使用库外临时 HMCL 数据目录，且不得触碰玩家现有实例或世界。
 - **不要从工作区根目录启动 HMCL / Java**。HMCL 当前目录、本地用户目录 `.hmcl`、gameDir、assets/libraries 都必须在库外；否则 `.hmcl\`、`logs\` 会再次落进整合包库（2026-12-16 清理出的 `.hmcl` 就是这样产生的）。
 - 测试只用新建的一次性世界；禁止为了自动验证打开玩家正式世界。测试日志、崩溃报告、截图、备份、spark 临时文件等只留在库外临时目录。
 - **调试结束（成功或失败）必须收尾**：停止进程 → 只把必要结论或关键日志片段写入正式文档/回复 → 删除本次 `%TEMP%\aurelune-mc-debug\<日期>-<主题>\` 整个目录。需要长期留存的证据放库外，不要留在工作区或提交 Git。
@@ -104,6 +105,7 @@
 
 - 名称：**Aurelune — Endless Odyssey**（Aure = 金，Lune = 月；2026-12-16 启用英文名与全新封面）
 - 版本：**0.11.0**（工作区唯一版本快照）
+- 发布：GitHub Release `v0.11.0`；CI 生成并附加 `Aurelune-0.11.0.zip` 与 `Aurelune-0.11.0.zip.sha256`。zip 采用自包含 CurseForge 格式（根目录 `manifest.json` + `overrides/`），可拖入 HMCL 3.17.3 直接安装。
 - Minecraft：**1.20.1**
 - 加载器：**Forge 47.4.29**
 - Java：21
@@ -113,6 +115,7 @@
 - 世界：不预置；当前 Windows 工作区不含世界或活动实例（玩家原有世界不在本 Windows 工作区里）
 - 2026-12-16 仓库由 `D:\Data\MC Modpacks` 迁至 `D:\Project\Talyra42\aurelune`，旧路径停用；只更新路径与本机环境说明，版本内容未变
 - 2026-12-16 做了 Windows 文件整理、旧版本精简、更名换封面与 Git 初始化：未改模组、玩法配置或版本号；删除了 0.1.0–0.10.0、旧好友包、旧维护备份、YSM 运行缓存与旧归档。Paxi 默认数据包同步改名为 `aurelune_defaults`（命名空间 `aurelune`），游戏规则内容不变。
+- 2026-12-17 发布打包验证：`.github/scripts/build_release.py` 生成的自包含 zip 在库外隔离的 HMCL 3.17.3 中通过本地导入入口安装成功，默认实例名 `Aurelune 0.11.0`；HMCL 下载并装好 Minecraft 1.20.1、Forge 1.20.1-47.4.29，安装的 80 个模组、147 个配置文件、光影包、女仆模型和 `options.txt` 等均与快照逐字节一致。此次只验证了**安装**，没有启动游戏，也没有触碰用户原 HMCL 目录或任何存档；临时测试目录（含启动器配置、下载缓存和测试实例）已清理。
 
 设计原则：
 
@@ -241,8 +244,10 @@
   - `MODLIST.txt`、`SHA256SUMS.txt`（按实际 `mods\` 重新生成，不能沿用旧版）
   - 版本目录名（以及以后存在的库外实例名）
 - 只做文件整理、不改发布内容的维护不升版本号，用一次明确的 Git 提交记录即可；不要保留多余说明文件或归档。
-- 发布包放 `Aurelune\releases\`（如有需要再创建），不要替代版本目录；该目录被 Git 忽略，发布时用 GitHub Releases 或单独附件，不重复提交大型发布包。
-- 旧 0.1.0 好友包已随旧版本删除，不再保留。以后如需好友包，从当前版本快照重新生成。
+- 正式发布统一走 GitHub Releases：先把最终发布提交推送到 `main`，再推送版本标签 `vX.Y.Z`（必须与 `manifest.json` 的 `version` 完全一致）。`.github/workflows/release.yml` 会执行 `.github/scripts/build_release.py`，校验快照版本、模组数量、`MODLIST.txt`、`SHA256SUMS.txt` 和产物内容后，生成 `Aurelune-X.Y.Z.zip` 与 `Aurelune-X.Y.Z.zip.sha256` 并自动发布。在 Actions 页面手动运行（`workflow_dispatch`）只上传试用的 workflow artifact，不创建 Release。
+- 整合包 zip 使用 CurseForge 清单格式：根目录 `manifest.json` 指定 Minecraft 版本、`forge-<版本>` 加载器和 `overrides/`，`files` 为空，所有模组、光影、女仆模型、配置与键位都在 `overrides/` 内，不依赖启动器联网下载模组。**不要把仓库快照的 `manifest.json`、`SHA256SUMS.txt` 或运行残留放进 `overrides/`**：HMCL 会在实例根目录写入自己的 CurseForge `manifest.json`。玩家侧的安装说明要以实际 Release 验证为准；目前只实测了 HMCL 3.17.3，其他启动器和系统未验证。
+- 发布后从 Releases 页面核对附件名称、大小和 SHA-256；必要时用库外临时 HMCL 导入验证，结束清理。已发布版本的 zip 与 tag 不原地替换：内容或打包格式有变就升版本并推送新 tag。`Aurelune\releases\` 与 `dist\` 只放临时产物，不提交进 Git，不长期保留旧包。
+- 旧 0.1.0 好友包已随旧版本删除，不再保留；单独好友包流程停用，新的安装包统一通过 GitHub Release 获取。
 - 仓库已 Public；每次更新前确认 `README.md` / [NOTICE.md](NOTICE.md) 的第三方权利声明仍准确并同步更新 `MODLIST.txt`、`SHA256SUMS.txt`。不要添加会把第三方内容误标为开源的全仓库 LICENSE。
 - 如收到版权方/模组作者要求更正署名或移除文件，先暂停相关分发并处理该请求；保留处理记录。
 
@@ -271,4 +276,4 @@
 5. 同步更新相关文档和元数据：版本号变化时更新 `manifest.json`、`CHANGELOG.md`、版本 README、`MODLIST.txt`、`SHA256SUMS.txt` 等；只做整理则无需升版本。
 6. 验证：重新计算并比对 `mods\` 的 SHA-256、MODLIST、`manifest.json`；检查没有任何运行残留/缓存；清理临时调试目录。
 7. `git diff --stat` / `git status --short --untracked-files=all` 复核；`git add` 只暂存应改文件，提交清晰说明。若升级版本，确保旧版本目录已从工作区移除。
-8. 提交后推送到 GitHub（`origin main`，仓库 `aurelune` 为 Public）；发布包走 GitHub Releases 或单独附件，不提交 `Aurelune/releases/`。
+8. 提交后推送到 GitHub（`origin main`，仓库 `aurelune` 为 Public）。需要发布时推送 `vX.Y.Z` 标签，等待 Actions 成功并核对 GitHub Release 附件；不提交 `Aurelune/releases/`、`dist/` 或本地测试 zip。

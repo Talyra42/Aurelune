@@ -13,6 +13,13 @@
 - 当前工作区约 1,500 个文件、342 MB：其中 80 个模组 jar 占约 303 MB，光影包约 0.5 MB，女仆模型包 `tlm_custom_pack` 约 37 MB，其余是配置、文档与封面
 - 本机已安装 HMCL 3.17.3（`D:\Game\HMCL`，库外），但本仓库只是整合包库，不含 HMCL 实例和玩家世界；0.11.0 的历史验证来自旧 Linux 环境，**没有在 Windows 上实测启动**
 
+## 下载与安装
+
+- 正式安装包在 [GitHub Releases](https://github.com/Talyra42/aurelune/releases)：下载最新版本的 `Aurelune-0.11.0.zip`（可选同时下载 `.zip.sha256`）。**不要**下载仓库页面的 Source code 压缩包，那个不是可安装的整合包。
+- **不用解压**。把 zip 直接拖入 HMCL 窗口，或使用「安装整合包 → 导入本地整合包文件」。HMCL 会按包内清单准备 Minecraft 1.20.1、Forge 47.4.29 和一个隔离的新实例，模组、光影、女仆模型、配置与键位全部随包安装。首次安装需要联网准备游戏与加载器；游戏使用 Java 21。
+- 这是自包含的 CurseForge 格式整合包（`manifest.json` + `overrides/`），已在 HMCL 3.17.3 实际导入验证；其他支持该格式的启动器未逐一验证。已有手动实例和存档不会被改动，继续玩原来的存档就不用重新导入。
+- zip 由 `.github/workflows/release.yml` 在推送 `v*` 标签时自动打包、校验并发布；在 Actions 页面手动运行只构建试用的 workflow artifact，不会发 Release。
+
 2026-12-16 已按用户要求精简：**0.1.0–0.10.0 历史版本、旧 0.1.0 好友包、旧维护备份、YSM 运行缓存、上一轮的旧归档全部删除**。以后只保留最新版本，不再积压旧版本目录；每次改动交给 Git 记录。同日仓库由 `D:\Data\MC Modpacks` 迁至 `D:\Project\Talyra42\aurelune`，旧路径停用；版本内容未变。
 
 ## Git 仓库
@@ -36,12 +43,13 @@ git push
 | 内容 | 是否进 Git | 说明 |
 |---|---|---|
 | `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes` | 跟踪 | 规范、第三方声明与仓库配置 |
+| `.github\` | 跟踪 | CI 发布工作流、打包脚本与 Release 说明模板（不进入整合包快照） |
 | `Aurelune\cover.jpg`、`Aurelune\social-preview.jpg` | 跟踪 | 1600×900 封面与 1280×640 GitHub 社交预览 |
 | `0.11.0\README.md`、`manifest.json`、`CHANGELOG.md`、`EMC定价说明.md`、`MODLIST.txt`、`SHA256SUMS.txt`、`options.txt`、`icon.jpg` | 跟踪 | 版本说明、机器信息、模组清单与校验、1024×1024 HMCL 图标 |
 | `0.11.0\config\`（不含 YSM 运行缓存）、`defaultconfigs\` 的实际文件 | 跟踪 | 配置；空目录 Git 不跟踪 |
 | `0.11.0\tlm_custom_pack\` | 跟踪 | 37 MB 女仆模型包（资源本体） |
 | `0.11.0\mods\*.jar`（80 个，约 303 MB）、`0.11.0\shaderpacks\*.zip`（1 个） | **跟踪** | 公开仓库完整收录，版权与许可见 [NOTICE.md](NOTICE.md) |
-| `Aurelune\releases\` | 忽略 | 发布时通过 GitHub Releases 或单独附件发布，不重复放进 Git |
+| `Aurelune\releases\`、`dist\` | 忽略 | 本地临时包与 CI 工作目录；正式发布走 GitHub Releases，不提交进 Git |
 | YSM 的 `config\yes_steve_model\builtin\`、`cache\` | 忽略 | 启动时生成/清空的运行缓存，已从快照删除 |
 | `.hmcl\`、`.minecraft\`、`logs\`、`saves\`、`screenshots\`、`*.log`、`*.tmp`、`*.bak`、`config\spark\tmp\` 等 | 忽略 | 运行/调试残留，不能留在工作区，更不能提交 |
 
@@ -68,6 +76,10 @@ git push
 ```text
 D:\Project\Talyra42\aurelune\
 ├── .git\                     # 本地 Git 仓库元数据（不上传为文件）
+├── .github\
+│   ├── release-notes.md       # Release 页面说明模板
+│   ├── scripts\build_release.py  # 从快照生成并校验可拖入 HMCL 的 zip
+│   └── workflows\release.yml  # 推送 v* 标签时打包并发布 Release
 ├── .gitattributes
 ├── .gitignore
 ├── AGENTS.md
@@ -98,7 +110,7 @@ D:\Project\Talyra42\aurelune\
 
 完整规则见 [AGENTS.md](AGENTS.md) 第 4 节：
 
-- 工作区根目录只允许 `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.git\` 和整合包目录；整合包目录只留 `README.md`、`cover.jpg` 和最新版本目录。
+- 工作区根目录只允许 `AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.git\`、仅用于 CI 的 `.github\` 和整合包目录；整合包目录只留 `README.md`、`cover.jpg`、`social-preview.jpg` 和最新版本目录。
 - 运行日志、`.hmcl\`、`.minecraft\`、`saves\`、`logs\`、`crash-reports\`、`screenshots\`、`config\spark\tmp\`、YSM 的 `builtin\`/`cache\` 等都不属于整合包，不得留在工作区或提交。
 - 需要调试时：把 `0.11.0` 复制到库外临时目录 `%TEMP%\aurelune-mc-debug\<日期>-<主题>\instance\`，用**新建的一次性世界**测试；不要从工作区根目录启动 HMCL / Java，不要把版本快照目录当 gameDir；结束必须删除临时目录。
 - 当前没有正式玩家世界；世界、存档、HMCL 实例始终放库外，导入/删除世界前必须让用户确认。
@@ -120,7 +132,7 @@ D:\Project\Talyra42\aurelune\
 
 - 版本号使用 `MAJOR.MINOR.PATCH`：`MINOR` 加模组/改玩法，`PATCH` 修 bug/配置/键位，`MAJOR` 不兼容大改。
 - 每次版本变更同步更新 `manifest.json`、`CHANGELOG.md`、版本目录 `README.md`、`MODLIST.txt`、`SHA256SUMS.txt` 和版本目录名；只整理文件不升版本号。
-- 发布包放 `Aurelune\releases\`（需要时再创建），不要替代版本目录；该目录被 Git 忽略，发布时用 GitHub Releases 或单独附件。每次公开更新前确认 [NOTICE.md](NOTICE.md) 和第三方署名仍准确。
+- 正式发布由 CI 生成：更新并推送 `main` 后，推送与 `manifest.json` 中 `version` 一致的标签 `vX.Y.Z`（当前为 `v0.11.0`）。工作流会重新校验模组清单与哈希、生成 `Aurelune-X.Y.Z.zip` 和 `.zip.sha256`，并发布到 GitHub Releases。`Aurelune\releases\` 和 `dist\` 被 Git 忽略，只放临时产物，不再作为正式发布渠道。每次公开更新前确认 [NOTICE.md](NOTICE.md) 和第三方署名仍准确。
 
 ---
 

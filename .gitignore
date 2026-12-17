@@ -8,6 +8,11 @@
 
 # 发布包不进 Git（避免重复的大压缩包，需要时用 GitHub Releases 或单独附件）
 /Aurelune/releases/
+/dist/
+
+# CI 打包脚本的本地缓存
+__pycache__/
+*.pyc
 
 # ===== 运行/调试残留（永远不进仓库；工作区也不应留存）=====
 .hmcl/

@@ -15,6 +15,19 @@
 
 本版本目录不包含 `saves/`。0.11.0 原地接替 0.10.0 实例，玩家已有的世界继续留在 HMCL 实例中。
 
+## 下载与安装（推荐）
+
+正式安装包由 GitHub Actions 自动打包，发布在 [GitHub Releases](https://github.com/Talyra42/aurelune/releases)。
+
+1. 在最新 Release 的 **Assets** 中下载 `Aurelune-0.11.0.zip`；不要下载 GitHub 自动生成的 Source code 压缩包。需要校验时可同时下载 `Aurelune-0.11.0.zip.sha256`。
+2. **不用解压**。打开 HMCL，把 zip 直接拖进启动器窗口；也可以在「安装整合包 → 导入本地整合包文件」中选择它。
+3. 按提示确认安装。HMCL 会按包内清单准备 Minecraft 1.20.1、Forge 47.4.29 和一个隔离的新实例（默认名为 `Aurelune 0.11.0`），并把全部模组、光影、女仆模型、默认配置与键位解压到实例目录。首次安装需要联网准备游戏与加载器；游戏使用 Java 21，可在 HMCL 的实例设置中安装。
+4. 安装完成后启动新实例即可。不需要手动搬运 jar，也不要把模组放进 `.minecraft/mods`。
+
+这个 zip 是**自包含的 CurseForge 格式整合包**（`manifest.json` + `overrides/`），不依赖启动器再去 CurseForge 下载模组，已在 HMCL 3.17.3 实际导入验证。已有手动同步的实例和存档不会被改动；继续玩原来的实例就不必重新导入。其他启动器与 Mac/Linux 未逐一验证。
+
+想手动检查文件时，解压 zip 后查看 `overrides/` 即可；真正安装时直接把原 zip 拖进 HMCL，不要先解压再拖文件夹。
+
 ## 收藏物品与中键整理
 
 改用 **Client Sort 3.82.2+1.20.1** 负责鼠标中键整理。
@@ -40,7 +53,7 @@ Favorite Items 4.0.0 的发布清单会实际加载 Client Sort 兼容层。整�
 - 默认阻止 Q 丢弃、拖到界面外、Shift 快速移到其他容器、拖拽分散和双击集合
 - 游戏内设置还提供默认关闭的 **Additional Protection** 和工具保护，可以按动作分别限制放置、食用、使用物品或使用工具
 - 它是纯客户端模组，不需要在服务端额外安装
-- 许可为 All Rights Reserved；本整合包仅作私人使用，公开分发时应让玩家从官方项目下载
+- 许可为 All Rights Reserved；第三方文件的版权与许可仍归原作者，详见仓库根目录 [NOTICE.md](https://github.com/Talyra42/aurelune/blob/main/NOTICE.md)。本整合包与 Favorite Items 作者无隶属关系，也不代表作者认可本整合包
 
 Favorite Items 主要用于防止误丢、误快速转移和误使用。它公开说明的保护范围**不等于**对熔炉燃料、村民交易、工作台/机器配方消耗、ProjectE 转化和所有模组设备都生效。不要把收藏当作“绝对不可能被任何方式消耗”的保证；涉及这些操作时仍要先确认模组的实际拦截结果。
 
@@ -204,12 +217,14 @@ gamerule allowNBTDataCopy true
 
 ProjectE 只按物品类型识别魂符，不能判断里面是否存有女仆。不要出售已经存入女仆的魂符。
 
-## HMCL 安装与升级
+## HMCL 手动同步（备用）
+
+一般玩家直接按上面的「下载与安装」使用 Release zip 即可；下面仅用于维护者把快照手动同步到库外实例，或离线环境手工安装。
 
 1. 使用 Minecraft 1.20.1、Forge 47.4.29、Java 21。
 2. HMCL 实例名应为 `Aurelune 0.11.0`。
 3. 开启版本隔离，运行目录必须指向实例文件夹，不能指向 `.minecraft` 根目录。
-4. 把本目录中的 `mods/`、`config/`、`defaultconfigs/`、`options.txt`、`resourcepacks/`、`shaderpacks/`、`tlm_custom_pack/` 和 `icon.jpg` 同步到实例。
+4. 把本目录中的 `mods/`、`config/`、`defaultconfigs/`、`options.txt`、`resourcepacks/`、`shaderpacks/`、`tlm_custom_pack/` 和 `icon.jpg` 同步到实例；`README.md`、`CHANGELOG.md`、`EMC定价说明.md`、`MODLIST.txt` 等说明文档可一并复制。不要把快照里的 `manifest.json` 当作 HMCL 实例清单文件使用。
 5. 启动后确认加载 Favorite Items、Client Sort、Mouse Tweaks 和 Pretty Pipes；整合包有 80 个独立模组 jar。
 6. 现有 0.10.0 世界可以继续使用；只有仍在用旧 Pipez 方块或蓝图的世界才需要重新开始。
 
