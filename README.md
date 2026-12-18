@@ -127,7 +127,7 @@ D:\Project\Talyra42\aurelune\
 ## 当前整合包摘要
 
 - 类型：ProjectE + Avaritia 长期生存 / 自由探索；无任务书、无 Create、无 AE2、无魔法模组
-- EMC：以 ProjectE 配方自动推算为主，2026-12-18 清理后手工基础价 259 条、实际注册 3,159 条；村民统一 2,048 EMC；鞘翅 131,072 EMC；精妙存储铜箱子 1,093 EMC、铁箱子 2,117 EMC（普通玻璃板等不足 1 EMC 的物品不再强行标价）
+- EMC：以 ProjectE 配方自动推算为主，2026-12-18 清理并补齐有限木桶后手工基础价 263 条、实际注册 3,183 条；村民统一 2,048 EMC；鞘翅 131,072 EMC；精妙存储铜箱子 1,093 EMC、铜有限木桶 I 1,089 EMC（普通玻璃板等不足 1 EMC 的物品不再强行标价）
 - 物品保护：Favorite Items 收藏（`左 Alt + 左键`）；Client Sort 中键整理会保留收藏位
 - 鼠标批量：Mouse Tweaks 负责滚轮转移、同类批量和拖拽分配
 - 存储 / 自动化：精妙存储、汤姆的简易存储、Crafting Automat、Pretty Pipes

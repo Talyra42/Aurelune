@@ -357,6 +357,22 @@
       "emc": 69
     },
     {
+      "item": "sophisticatedstorage:limited_barrel_1",
+      "emc": 65
+    },
+    {
+      "item": "sophisticatedstorage:limited_barrel_2",
+      "emc": 61
+    },
+    {
+      "item": "sophisticatedstorage:limited_barrel_3",
+      "emc": 57
+    },
+    {
+      "item": "sophisticatedstorage:limited_barrel_4",
+      "emc": 53
+    },
+    {
       "item": "touhou_little_maid:smart_slab",
       "emc": 8192
     },
