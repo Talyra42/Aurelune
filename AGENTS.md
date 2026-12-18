@@ -31,7 +31,7 @@
 | 管理规范 | `D:\Project\Talyra42\aurelune\README.md`、本文件 |
 | 当前整合包 | `D:\Project\Talyra42\aurelune\Aurelune` |
 | **唯一保留的版本快照** | `D:\Project\Talyra42\aurelune\Aurelune\0.11.0` |
-| 随仓库分发的第三方大文件 | `0.11.0\mods\*.jar`（81 个）、`0.11.0\shaderpacks\*.zip`（1 个）、`0.11.0\tlm_custom_pack\`；已全部纳入 Git |
+| 随仓库分发的第三方大文件 | `0.11.0\mods\*.jar`（80 个）、`0.11.0\shaderpacks\*.zip`（1 个）、`0.11.0\tlm_custom_pack\`；已全部纳入 Git |
 | 库外临时调试目录 | `%TEMP%\aurelune-mc-debug\<YYYY-MM-DD>-<主题>\` |
 | HMCL 与库外实例 | HMCL 3.17.3 安装在 `D:\Game\HMCL`（库外）；2026-12-18 确认玩家活动实例为 `D:\Game\HMCL\.minecraft\versions\Aurelune 0.11.0`（世界 `My World From 1217`），是游玩事实源；实例与世界不进入工作区或 Git。早先 zip 导入验证只在库外隔离的临时 HMCL 中进行并已清理 |
 | 旧历史版本 / 旧归档 | 已按用户要求删除（0.1.0–0.10.0、旧好友包、旧维护备份、YSM 运行缓存、上一轮库外归档）；**不要再留存或恢复** |
@@ -56,7 +56,7 @@
 
 - 本地仓库在 `D:\Project\Talyra42\aurelune`，分支 `main`；远程 `origin` 为 `git@github.com:Talyra42/aurelune.git`，对应 GitHub 仓库 **<https://github.com/Talyra42/aurelune>（Public）**。基线和完整公开内容已推送。
 - 日常维护直接 `git add` → `git commit` → `git push origin main`。不要修改已经推送的历史；远程地址可用 `git remote set-url origin git@github.com:Talyra42/aurelune.git` 确认。
-- Git **跟踪全部当前工作区文件**：`AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.github\`、`.dsh\skills\aurelune-release\SKILL.md`、整合包 README、`Aurelune\cover.jpg`、`Aurelune\social-preview.jpg`、版本说明/metadata、`icon.jpg`、`config\`（不含 YSM 生成缓存）、`tlm_custom_pack\`、**`0.11.0\mods\*.jar`（81 个，约 303 MB）和 `0.11.0\shaderpacks\*.zip`** 等，共约 342 MB。
+- Git **跟踪全部当前工作区文件**：`AGENTS.md`、`README.md`、`NOTICE.md`、`.gitignore`、`.gitattributes`、`.github\`、`.dsh\skills\aurelune-release\SKILL.md`、整合包 README、`Aurelune\cover.jpg`、`Aurelune\social-preview.jpg`、版本说明/metadata、`icon.jpg`、`config\`（不含 YSM 生成缓存）、`tlm_custom_pack\`、**`0.11.0\mods\*.jar`（80 个，约 301 MB）和 `0.11.0\shaderpacks\*.zip`** 等，共约 341 MB。
 - Git **只忽略**：YSM 的 `config\yes_steve_model\builtin\` 与 `cache\`（运行生成/缓存）、运行日志/临时/缓存/世界残留，以及 `Aurelune\releases\`、`dist\`、Python 打包缓存等本地发布产物。不要把 `*.jar` 或 `*.zip` 重新加回 `.gitignore` 的忽略范围（发布产物目录 `releases\`、`dist\` 除外）。
 - **公开与第三方内容政策（用户 2026-12-16 明确选择）**：仓库为 **Public**，并把当前 0.11.0 的完整内容（包括模组 jar、光影 zip、女仆模型包）纳入 Git；不再以“保持 Private”或“jar 只在本地”为前提。
   - 必须在 `README.md` 和 `NOTICE.md` 保留第三方权利声明：第三方文件归原作者所有、适用各自许可证（含 All Rights Reserved 的项目）；本仓库不主张拥有或再授权它们；是非官方整合包，与 Mojang/Microsoft、Forge、模组作者无隶属关系；商业使用或再次公开分发前需查上游授权；权利人可通过 GitHub Issues 或 @Talyra42 联系更正/移除。
@@ -112,28 +112,29 @@
 - Minecraft：**1.20.1**
 - 加载器：**Forge 47.4.29**
 - Java：21
-- 模组数：**81 个独立 jar**（2026-12-18 新增 AutoEMC 2.0.1）
+- 模组数：**80 个独立 jar**（2026-12-18 新增 AutoEMC 2.0.1、移除 Sophisticated Storage）
 - 光影：**Oculus + Embeddium + Complementary Reimagined r5.10.1**
 - 封面：`Aurelune\cover.jpg`（1600×900）；HMCL 图标：`Aurelune\0.11.0\icon.jpg`（1024×1024）
-- 世界：不预置；2026-12-18 确认玩家在库外活动实例 `D:\Game\HMCL\.minecraft\versions\Aurelune 0.11.0` 游玩（世界 `My World From 1217`）。活动和存档始终在库外，不进入工作区或 Git
+- 世界：不预置；2026-12-18 确认玩家在库外活动实例 `D:\Game\HMCL\.minecraft\versions\Aurelune 0.11.0` 游玩（世界 `My World From 1217`）。同日晚玩家表示旧世界无所谓、计划开新世界。活动和存档始终在库外，不进入工作区或 Git
 - 2026-12-16 仓库由 `D:\Data\MC Modpacks` 迁至 `D:\Project\Talyra42\aurelune`，旧路径停用；只更新路径与本机环境说明，版本内容未变
 - 2026-12-16 做了 Windows 文件整理、旧版本精简、更名换封面与 Git 初始化：未改模组、玩法配置或版本号；删除了 0.1.0–0.10.0、旧好友包、旧维护备份、YSM 运行缓存与旧归档。Paxi 默认数据包同步改名为 `aurelune_defaults`（命名空间 `aurelune`），游戏规则内容不变。
 - 2026-12-17 发布打包验证：`.github/scripts/build_release.py` 生成的自包含 zip 在库外隔离的 HMCL 3.17.3 中通过本地导入入口安装成功，默认实例名 `Aurelune 0.11.0`；HMCL 下载并装好 Minecraft 1.20.1、Forge 1.20.1-47.4.29，安装的 80 个模组、147 个配置文件、光影包、女仆模型和 `options.txt` 等均与快照逐字节一致。此次只验证了**安装**，没有启动游戏，也没有触碰用户原 HMCL 目录或任何存档；临时测试目录（含启动器配置、下载缓存和测试实例）已清理。
-- 2026-12-18 EMC 改为全自动定价（未改版本号；新增 AutoEMC 2.0.1，独立模组 jar 80 → 81）：按玩家明确要求，全部手工 EMC 价格表已移除，由 AutoEMC 2.0.1 的默认配方推算 + 回退接管。库外临时 Forge 服务器从空 `custom_emc.json` 实测：ProjectE 自身注册 2,531 条；AutoEMC 扫描 3,478 个物品，2,259 已有价、1,219 缺价并全部写入；重启后实际注册 3,801 条，覆盖全部 3,478 个物品与全部方块物品，日志有 122 条 `EMC Exploit` 警告（玩家接受默认回退的已知副作用）。自动生成的价格写在 `config/ProjectE/custom_emc.json`（1,219 条，自动生成、不是手工表），归属状态在 `config/autoemc/generated_entries.json`，扫描状态 `recipe_solve_state.json`，默认设置 `config/autoemc-common.toml`；**不要手工编辑 `custom_emc.json`**。同日早些时候的手工箱/桶/鞘翅/村民价已被自动结果取代（如村民 32、鞘翅 580、铜箱子 8 EMC）。当天的旧清理与手工补价记录已被本次全自动方案取代。
+- 2026-12-18 EMC 改为全自动定价（未改版本号）：按玩家明确要求，全部手工 EMC 价格表已移除，由 AutoEMC 2.0.1 的默认配方推算 + 回退接管。最初在 81 模组环境从空 `custom_emc.json` 实测：扫描 3,478 个物品，生成 1,219 条，重启注册 3,801 条，122 条 `EMC Exploit` 警告；该轮数字已被下面移除精妙存储后的重算取代。
+- 2026-12-18 移除精妙存储（未改版本号；独立模组 jar 81 → 80）：按玩家要求移除 Sophisticated Storage 1.5.29.2277，保留 Sophisticated Backpacks 与必需前置 Sophisticated Core；删除精妙存储专属配置并精简核心 `enabledItems`。清空 AutoEMC 生成状态与 `custom_emc.json` 后在 80 模组环境重算：AutoEMC 扫描 3,333 个物品，2,154 已有 ProjectE EMC、1,179 缺价并全部补齐（`unresolvedNormalItems = 0`）；重启后 ProjectE 实际注册 3,574 条 EMC，日志有 128 条 `EMC Exploit` 警告（玩家接受默认回退的已知副作用）。自动生成的价格写在 `config/ProjectE/custom_emc.json`（1,179 条，自动生成、不是手工表），归属状态在 `config/autoemc/generated_entries.json`，扫描状态 `recipe_solve_state.json`，默认设置 `config/autoemc-common.toml`；**不要手工编辑 `custom_emc.json`**。旧手工箱/桶/鞘翅/村民价已被自动结果取代（如村民 32、鞘翅 580 EMC）。当天的旧清理与手工补价记录已被全自动方案取代。
 
 设计原则：
 
 - ProjectE + Avaritia 长期成长
 - 村民 EMC：由 AutoEMC 自动定价（服务器实测 32 EMC）；所有职业、等级和交易同价，可买入或出售
-- 物品 EMC：全部由 AutoEMC 2.0.1 自动定价，不保留手工价格表；清空 `custom_emc.json` 后实测 1,219 条自动生成、ProjectE 注册 3,801 条，覆盖全部 3,478 个物品与全部方块。矿石方块、Boss 奖励、创造/调试物品、刷怪蛋、低 EMC 的台阶/玻璃板等都由默认自动回退定价（玩家明确接受）
-- EMC 自动结果的副作用：`EMC Exploit` 日志警告 122 条；玩家接受“全部自动定价”优先于消除套利和保留探索奖励例外。如需调整请改 AutoEMC 配置或 `/autoemc rescan`，不要手工改 `custom_emc.json`
+- 物品 EMC：全部由 AutoEMC 2.0.1 自动定价，不保留手工价格表；清空 AutoEMC 状态与 `custom_emc.json` 后实测 1,179 条自动生成、ProjectE 注册 3,574 条，覆盖全部 3,333 个物品与全部方块。矿石方块、Boss 奖励、创造/调试物品、刷怪蛋、低 EMC 的台阶/玻璃板等都由默认自动回退定价（玩家明确接受）
+- EMC 自动结果的副作用：`EMC Exploit` 日志警告 128 条；玩家接受“全部自动定价”优先于消除套利和保留探索奖励例外。如需调整请改 AutoEMC 配置或 `/autoemc rescan`，不要手工改 `custom_emc.json`
 - 自由探索，无任务书
 - 物品收藏：Favorite Items 的标记跟随物品移动，减少误丢、误快速转移和误使用
 - 中键整理：Client Sort 使用 Favorite Items 的已加载兼容层，收藏物品在整理时保持原位
 - 鼠标批量操作：Mouse Tweaks 负责滚轮转移、同类物品批量和拖拽分配；不再保留 Inventory Essentials
 - 鞘翅 EMC：`minecraft:elytra` 由 AutoEMC 自动定价（服务器实测 580 EMC），可购买和出售
 - 无 Create、无 AE2、无魔法模组
-- 存储：精妙存储 + 汤姆的简易存储
+- 存储：汤姆的简易存储；随身携带：精妙背包（必需前置精妙核心；不再安装精妙存储）
 - 自动合成：Crafting Automat
 - 物品物流：Pretty Pipes（模块化物品管道，适合随蓝图保存）
 - 建筑蓝图：Portable Blueprints（跨存档导出/导入，按材料消耗）
@@ -163,7 +164,7 @@
 ### 已确认的替代选择
 
 - **Zoomify 没有 Forge 1.20.1**；用 **Just Zoom**，缩放键 `C`。
-- **AE2 不喜欢**；用 **精妙存储 + 汤姆的简易存储 + Crafting Automat**。
+- **AE2 不喜欢**；用 **汤姆的简易存储 + Crafting Automat + 精妙背包**；精妙存储已按玩家要求移除，不要自动加回。
 - **Create 不喜欢**；不要重新加入，除非用户明确要求。
 
 ---
@@ -270,7 +271,7 @@
 - Traveler's Titles 声音注册 ID 顺序
 - Complementary 对 Terralith 新群系的未知 uniform
 - Open Parties 可选 party/permission 系统未注册
-- AutoEMC 2.0.1 默认回退导致的 122 条 `EMC Exploit` 日志警告（玩家明确接受“全部自动定价”的取值）
+- AutoEMC 2.0.1 默认回退导致的 128 条 `EMC Exploit` 日志警告（玩家明确接受“全部自动定价”的取值）
 
 ---
 

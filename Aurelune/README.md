@@ -13,7 +13,7 @@
 - Minecraft：**1.20.1**
 - 加载器：**Forge 47.4.29**
 - Java：**21**
-- 模组：**81 个独立 jar**
+- 模组：**80 个独立 jar**
 - 光影：**Oculus + Embeddium + Complementary Reimagined r5.10.1**
 
 > **Windows 工作区状态（2026-12-18）**：工作区只保存整合包库；玩家在库外活动实例 `D:\Game\HMCL\.minecraft\versions\Aurelune 0.11.0` 游玩，实例和存档不进入仓库。2026-12-17 已在库外隔离的 HMCL 3.17.3 中验证导入发布脚本生成的 zip；2026-12-18 的 EMC 全自动定价在库外临时 Forge 服务器验证，未打开玩家世界。旧 `/mnt/...` 路径已失效。目录整洁与库外调试规则见 [AGENTS.md](../AGENTS.md)。
@@ -32,9 +32,9 @@
 
 - **自由探索**：不做主线任务，不强制进度。
 - **长期成长**：ProjectE EMC + Avaritia 终局。
-- **EMC 完全自动定价**：2026-12-18 起移除全部手工价格表，由 AutoEMC 2.0.1 扫描全部物品并自动补全 ProjectE 缺少的价格。库外临时服务器实测注册 3,801 条 EMC、覆盖全部 3,478 个注册物品与全部方块。默认回退会为矿石、Boss 奖励、创造/调试物品、刷怪蛋及低值方块自动定价；规则与接受的副作用见 `0.11.0/EMC定价说明.md`。
+- **EMC 完全自动定价**：2026-12-18 起移除全部手工价格表，由 AutoEMC 2.0.1 扫描全部物品并自动补全 ProjectE 缺少的价格。移除精妙存储后在 80 模组环境清空状态重算，库外临时服务器实测注册 3,574 条 EMC、覆盖 3,333 个注册物品与全部方块。默认回退会为矿石、Boss 奖励、创造/调试物品、刷怪蛋及低值方块自动定价；规则与接受的副作用见 `0.11.0/EMC定价说明.md`。
 - **村民也可换成成长资源**：村民物品也由 AutoEMC 自动定价（测试值 32 EMC）；所有职业、等级和交易同价，可购买或出售。
-- **低摩擦自动化**：Crafting Automat 自动合成；精妙存储 + 汤姆的简易存储。
+- **低摩擦自动化**：Crafting Automat 自动合成；汤姆的简易存储。随身携带使用精妙背包，精妙存储已按玩家要求移除。
 - **贵重物品可收藏**：Favorite Items 的标记会跟随物品移动，减少误丢和误快速转移；Client Sort 中键整理会保留收藏物品的位置。
 - **鼠标批量操作集中在 Mouse Tweaks**：滚轮转移、同类物品批量和拖拽分配由它负责，不再保留重复的 Inventory Essentials。
 - **鞘翅可以兑换**：鞘翅由 AutoEMC 自动定价（测试值 580 EMC），可用 EMC 购买或出售。
@@ -58,8 +58,7 @@
 
 ### 存储与自动化
 
-- Sophisticated Storage
-- Sophisticated Backpacks
+- Sophisticated Backpacks（精妙背包；必需前置 Sophisticated Core 精妙核心保留）
 - Tom's Simple Storage
 - Crafting Automat
 - Pretty Pipes
@@ -183,7 +182,7 @@
 
 本仓库是公开的非官方整合包库，与 Mojang/Microsoft、Forge 或任何模组作者无隶属关系；Minecraft 及相关商标归各自所有者。
 
-- 仓库包含的 `mods/*.jar`、光影 zip、`tlm_custom_pack` 模型包以及模组配置等第三方内容，版权归各原作者所有，适用各自许可证。YSM、Favorite Items、AvaritiaNeo、Blue Skies、精妙存储系列等为 All Rights Reserved。
+- 仓库包含的 `mods/*.jar`、光影 zip、`tlm_custom_pack` 模型包以及模组配置等第三方内容，版权归各原作者所有，适用各自许可证。YSM、Favorite Items、AvaritiaNeo、Blue Skies、精妙背包 / 精妙核心等为 All Rights Reserved。
 - 文件出现在本仓库不代表它已转为开源，也不代表作者认可或赞助本整合包；本仓库不主张拥有这些文件，也不对其授予超出原许可证的权利。
 - 用于商业用途、再次分发或公开分支前，请向对应作者/项目确认授权。权利人如对收录或署名有异议，请通过 [Issues](https://github.com/Talyra42/aurelune/issues) 或 [@Talyra42](https://github.com/Talyra42) 联系，我们会更正或移除相关文件。
 

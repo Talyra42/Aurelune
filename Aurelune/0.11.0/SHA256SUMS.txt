@@ -56,7 +56,6 @@ f51f387e56307e7cda26915ca0c789760d85e97a8b40b8bfa0988be66371d018  mods/ProjectE-
 14649fd7be67f037227251b72cffa2b2e2c09f8a87b27e090615d7fa5f12c790  mods/skinlayers3d-forge-1.12.0-mc1.20.1.jar
 fd19ca401964a94ba0e8091fb41d12794349f4d58bdcbe0330a49cc5085298d5  mods/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar
 2b4515cedc5295f3458f67d037a0fbd06e7684e0e68f2c5749596b1cb8dca6ef  mods/sophisticatedcore-1.20.1-1.5.47.2523.jar
-84637bafeb387f7ce0feccf5d5f2e13dfd8c31e1dc7fe6d929b76539e2bf084e  mods/sophisticatedstorage-1.20.1-1.5.29.2277.jar
 1d7a0d4cdbdee61532dd23ddbc2833292e945d8ec2d20f3271af86b02b0fc108  mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar
 eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed  mods/spark-1.10.53-forge.jar
 f13e9f54fa5b7cdf09c3110bda9b79f8f60bd5bb0476fc5626c5e590dd46e6e1  mods/Structory_1.20.x_v1.3.5.jar

@@ -153,12 +153,12 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:fire_beetle_spawn_egg",
-      "emc": 8
-    },
-    {
       "item": "undergarden:masticator_scales",
       "emc": 64
+    },
+    {
+      "item": "twilightforest:fire_beetle_spawn_egg",
+      "emc": 8
     },
     {
       "item": "undergarden:regalium_crystal",
@@ -189,27 +189,11 @@
       "emc": 256
     },
     {
-      "item": "sophisticatedstorage:limited_gold_barrel_3",
-      "emc": 8
-    },
-    {
       "item": "twilightforest:snow_queen_banner_pattern",
       "emc": 40
     },
     {
-      "item": "sophisticatedstorage:limited_gold_barrel_2",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:limited_gold_barrel_1",
-      "emc": 8
-    },
-    {
       "item": "undergarden:forgotten_spawn_egg",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:limited_gold_barrel_4",
       "emc": 8
     },
     {
@@ -222,7 +206,7 @@
     },
     {
       "item": "blue_skies:comet_berry_pie",
-      "emc": 864
+      "emc": 852
     },
     {
       "item": "blue_skies:everdawn_diopside_ore",
@@ -247,10 +231,6 @@
     {
       "item": "touhou_little_maid:kappa_compass",
       "emc": 32
-    },
-    {
-      "item": "sophisticatedstorage:copper_chest",
-      "emc": 8
     },
     {
       "item": "twilightforest:knightmetal_ring",
@@ -307,10 +287,6 @@
     {
       "item": "blue_skies:turquoise_dirt",
       "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:barrel",
-      "emc": 61
     },
     {
       "item": "blue_skies:crogre_spawn_egg",
@@ -374,7 +350,7 @@
     },
     {
       "item": "twilightforest:mossy_castle_brick_stairs",
-      "emc": 12
+      "emc": 16
     },
     {
       "item": "blue_skies:brumble",
@@ -437,18 +413,6 @@
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:diamond_barrel",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:limited_barrel_2",
-      "emc": 61
-    },
-    {
-      "item": "sophisticatedstorage:limited_barrel_1",
-      "emc": 65
-    },
-    {
       "item": "undergarden:polished_depthrock_stairs",
       "emc": 8
     },
@@ -470,7 +434,7 @@
     },
     {
       "item": "mob_grinding_utils:gm_chicken_feed",
-      "emc": 80
+      "emc": 66
     },
     {
       "item": "twilightforest:carminite_broodling_spawn_egg",
@@ -529,20 +493,8 @@
       "emc": 32
     },
     {
-      "item": "sophisticatedstorage:limited_barrel_4",
-      "emc": 53
-    },
-    {
-      "item": "sophisticatedstorage:debug_tool",
-      "emc": 32
-    },
-    {
-      "item": "sophisticatedstorage:limited_barrel_3",
-      "emc": 57
-    },
-    {
       "item": "blue_skies:smooth_midnight_sandstone_stairs",
-      "emc": 32
+      "emc": 48
     },
     {
       "item": "blue_skies:shadow_chestplate",
@@ -557,12 +509,12 @@
       "emc": 56
     },
     {
-      "item": "twilightforest:mushgloom",
-      "emc": 8
-    },
-    {
       "item": "touhou_little_maid:maid_backpack_middle",
       "emc": 32
+    },
+    {
+      "item": "twilightforest:mushgloom",
+      "emc": 8
     },
     {
       "item": "blue_skies:lunar_farmland",
@@ -622,11 +574,15 @@
     },
     {
       "item": "blue_skies:mossy_lunar_stonebrick_stairs",
-      "emc": 13
+      "emc": 9
     },
     {
       "item": "twilightforest:minoshroom_boss_spawner",
       "emc": 8
+    },
+    {
+      "item": "undergarden:shiverstone_regalium_ore",
+      "emc": 64
     },
     {
       "item": "twilightforest:huge_mushgloom_stem",
@@ -635,10 +591,6 @@
     {
       "item": "twilightforest:adherent_spawn_egg",
       "emc": 8
-    },
-    {
-      "item": "undergarden:shiverstone_regalium_ore",
-      "emc": 64
     },
     {
       "item": "twilightforest:minoshroom_banner_pattern",
@@ -786,7 +738,7 @@
     },
     {
       "item": "blue_skies:smooth_crystal_sandstone_stairs",
-      "emc": 32
+      "emc": 48
     },
     {
       "item": "touhou_little_maid:scarecrow",
@@ -805,16 +757,8 @@
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:chest",
-      "emc": 69
-    },
-    {
       "item": "blue_skies:sea_moss_carpet",
       "emc": 5
-    },
-    {
-      "item": "sophisticatedstorage:gold_barrel",
-      "emc": 8
     },
     {
       "item": "blue_skies:rimestone_stairs",
@@ -841,12 +785,12 @@
       "emc": 425
     },
     {
-      "item": "undergarden:cloggrum_helmet",
-      "emc": 40
-    },
-    {
       "item": "blue_skies:crystal_sandstone",
       "emc": 32
+    },
+    {
+      "item": "undergarden:cloggrum_helmet",
+      "emc": 40
     },
     {
       "item": "blue_skies:moonstone_shield",
@@ -894,7 +838,7 @@
     },
     {
       "item": "blue_skies:turquoise_stone_stairs",
-      "emc": 8
+      "emc": 12
     },
     {
       "item": "twilightforest:vanishing_block",
@@ -957,12 +901,12 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:armor_shard_cluster",
-      "emc": 72
-    },
-    {
       "item": "blue_skies:crystal_sandstone_wall",
       "emc": 32
+    },
+    {
+      "item": "twilightforest:armor_shard_cluster",
+      "emc": 72
     },
     {
       "item": "blue_skies:cracked_lunar_stonebrick_slab",
@@ -970,7 +914,7 @@
     },
     {
       "item": "undergarden:sediment_glass_pane",
-      "emc": 1
+      "emc": 3
     },
     {
       "item": "blue_skies:everdawn_pyrope_ore",
@@ -981,28 +925,12 @@
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:limited_netherite_barrel_3",
-      "emc": 8
-    },
-    {
       "item": "blue_skies:turquoise_stone_button",
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:limited_netherite_barrel_2",
-      "emc": 8
-    },
-    {
       "item": "blue_skies:polished_umber_stairs",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:limited_netherite_barrel_4",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:limited_netherite_barrel_1",
-      "emc": 8
+      "emc": 12
     },
     {
       "item": "blue_skies:umber_wall",
@@ -1122,7 +1050,7 @@
     },
     {
       "item": "twilightforest:fiery_pickaxe",
-      "emc": 4032
+      "emc": 4043
     },
     {
       "item": "blue_skies:starlit_vine",
@@ -1138,7 +1066,7 @@
     },
     {
       "item": "undergarden:cloggrum_lantern",
-      "emc": 137
+      "emc": 169
     },
     {
       "item": "twilightforest:blockchain_goblin_spawn_egg",
@@ -1281,12 +1209,12 @@
       "emc": 130
     },
     {
-      "item": "twilightforest:raven_feather",
-      "emc": 8
-    },
-    {
       "item": "undergarden:ancient_chestplate",
       "emc": 476
+    },
+    {
+      "item": "twilightforest:raven_feather",
+      "emc": 8
     },
     {
       "item": "twilightforest:ironwood_boots",
@@ -1394,7 +1322,7 @@
     },
     {
       "item": "twilightforest:cracked_castle_brick_stairs",
-      "emc": 6
+      "emc": 8
     },
     {
       "item": "touhou_little_maid:change_maid_model",
@@ -1413,12 +1341,12 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:naga_leggings",
-      "emc": 448
-    },
-    {
       "item": "blue_skies:nature_stone_pillar",
       "emc": 8
+    },
+    {
+      "item": "twilightforest:naga_leggings",
+      "emc": 448
     },
     {
       "item": "minecraft:skeleton_spawn_egg",
@@ -1489,12 +1417,12 @@
       "emc": 32
     },
     {
-      "item": "twilightforest:alpha_yeti_fur",
-      "emc": 64
-    },
-    {
       "item": "touhou_little_maid:broom",
       "emc": 32
+    },
+    {
+      "item": "twilightforest:alpha_yeti_fur",
+      "emc": 64
     },
     {
       "item": "blue_skies:aquatic_wall",
@@ -1526,7 +1454,7 @@
     },
     {
       "item": "blue_skies:taratite_stairs",
-      "emc": 12
+      "emc": 8
     },
     {
       "item": "minecraft:brown_mushroom_block",
@@ -1559,10 +1487,6 @@
     {
       "item": "undergarden:blisterbomb",
       "emc": 52
-    },
-    {
-      "item": "sophisticatedstorage:netherite_chest",
-      "emc": 8
     },
     {
       "item": "blue_skies:taratite_wall",
@@ -1617,16 +1541,16 @@
       "emc": 64
     },
     {
+      "item": "undergarden:gwibling_bucket",
+      "emc": 32
+    },
+    {
       "item": "twilightforest:wither_skeleton_skull_candle",
       "emc": 64
     },
     {
       "item": "twilightforest:aurora_block",
       "emc": 8
-    },
-    {
-      "item": "undergarden:gwibling_bucket",
-      "emc": 32
     },
     {
       "item": "blue_skies:everdawn_aquite_ore",
@@ -1865,12 +1789,12 @@
       "emc": 32
     },
     {
-      "item": "twilightforest:charm_of_life_2",
-      "emc": 256
-    },
-    {
       "item": "blue_skies:mossy_lunar_cobblestone_slab",
       "emc": 4
+    },
+    {
+      "item": "twilightforest:charm_of_life_2",
+      "emc": 256
     },
     {
       "item": "twilightforest:giant_log",
@@ -1917,11 +1841,11 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:lich_spawn_egg",
+      "item": "undergarden:gloomgourd",
       "emc": 8
     },
     {
-      "item": "undergarden:gloomgourd",
+      "item": "twilightforest:lich_spawn_egg",
       "emc": 8
     },
     {
@@ -2017,12 +1941,12 @@
       "emc": 1
     },
     {
-      "item": "mob_grinding_utils:dreadful_dirt",
-      "emc": 8
-    },
-    {
       "item": "undergarden:shiverstone_iron_ore",
       "emc": 256
+    },
+    {
+      "item": "mob_grinding_utils:dreadful_dirt",
+      "emc": 8
     },
     {
       "item": "twilightforest:mazestone_mosaic",
@@ -2073,12 +1997,12 @@
       "emc": 8
     },
     {
-      "item": "undergarden:cloggrum_shield",
-      "emc": 56
-    },
-    {
       "item": "blue_skies:turquoise_stonebrick_wall",
       "emc": 8
+    },
+    {
+      "item": "undergarden:cloggrum_shield",
+      "emc": 56
     },
     {
       "item": "minecraft:gold_ore",
@@ -2153,12 +2077,12 @@
       "emc": 152
     },
     {
-      "item": "twilightforest:mist_wolf_spawn_egg",
-      "emc": 8
-    },
-    {
       "item": "touhou_little_maid:kill_wither",
       "emc": 32
+    },
+    {
+      "item": "twilightforest:mist_wolf_spawn_egg",
+      "emc": 8
     },
     {
       "item": "structure_gel:green_gel",
@@ -2190,18 +2114,18 @@
     },
     {
       "item": "blue_skies:midnight_sandstone_stairs",
-      "emc": 32
+      "emc": 48
     },
     {
       "item": "minecraft:zombie_horse_spawn_egg",
       "emc": 8
     },
     {
-      "item": "twilightforest:tiny_bird_spawn_egg",
+      "item": "touhou_little_maid:bookshelf",
       "emc": 8
     },
     {
-      "item": "touhou_little_maid:bookshelf",
+      "item": "twilightforest:tiny_bird_spawn_egg",
       "emc": 8
     },
     {
@@ -2217,12 +2141,12 @@
       "emc": 8
     },
     {
-      "item": "undergarden:shard_torch",
-      "emc": 12
-    },
-    {
       "item": "undergarden:froststeel_axe",
       "emc": 32
+    },
+    {
+      "item": "undergarden:shard_torch",
+      "emc": 12
     },
     {
       "item": "blue_skies:ventium_horizofin_tunid_bucket",
@@ -2269,23 +2193,7 @@
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:limited_copper_barrel_3",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:limited_copper_barrel_4",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:limited_copper_barrel_1",
-      "emc": 8
-    },
-    {
       "item": "blue_skies:regrowth_armor_trim_smithing_template",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:limited_copper_barrel_2",
       "emc": 8
     },
     {
@@ -2301,12 +2209,12 @@
       "emc": 8
     },
     {
-      "item": "structure_gel:orange_gel",
-      "emc": 4096
-    },
-    {
       "item": "undergarden:ashen_deepturf_block",
       "emc": 8
+    },
+    {
+      "item": "structure_gel:orange_gel",
+      "emc": 4096
     },
     {
       "item": "minecraft:piglin_brute_spawn_egg",
@@ -2317,12 +2225,12 @@
       "emc": 128
     },
     {
-      "item": "blue_skies:cut_midnight_sandstone",
-      "emc": 32
-    },
-    {
       "item": "blue_skies:cut_crystal_sandstone_slab",
       "emc": 16
+    },
+    {
+      "item": "blue_skies:cut_midnight_sandstone",
+      "emc": 32
     },
     {
       "item": "undergarden:rotwalker_spawn_egg",
@@ -2367,10 +2275,6 @@
     {
       "item": "twilightforest:squirrel_spawn_egg",
       "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:infinity_upgrade",
-      "emc": 2541469325745755
     },
     {
       "item": "undergarden:utherium_hoe",
@@ -2425,10 +2329,6 @@
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:inaccessible_slot",
-      "emc": 32
-    },
-    {
       "item": "blue_skies:polished_brumble_brick_wall",
       "emc": 72
     },
@@ -2450,7 +2350,7 @@
     },
     {
       "item": "blue_skies:cracked_turquoise_stonebrick_stairs",
-      "emc": 12
+      "emc": 8
     },
     {
       "item": "touhou_little_maid:favorability_tool_reduce",
@@ -2505,12 +2405,12 @@
       "emc": 2880
     },
     {
-      "item": "twilightforest:castle_roof_tile",
-      "emc": 8
-    },
-    {
       "item": "undergarden:ditchbulb",
       "emc": 32
+    },
+    {
+      "item": "twilightforest:castle_roof_tile",
+      "emc": 8
     },
     {
       "item": "touhou_little_maid:ultramarine_orb_elixir",
@@ -2530,7 +2430,7 @@
     },
     {
       "item": "twilightforest:fiery_leggings",
-      "emc": 2240
+      "emc": 2247
     },
     {
       "item": "minecraft:redstone_ore",
@@ -2565,12 +2465,12 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:zombie_scepter",
-      "emc": 263
-    },
-    {
       "item": "undergarden:forgotten_upgrade_smithing_template",
       "emc": 8
+    },
+    {
+      "item": "twilightforest:zombie_scepter",
+      "emc": 263
     },
     {
       "item": "blue_skies:cut_crystal_sandstone",
@@ -2634,7 +2534,7 @@
     },
     {
       "item": "blue_skies:umber_stairs",
-      "emc": 12
+      "emc": 8
     },
     {
       "item": "blue_skies:cinderstone_slab",
@@ -2690,7 +2590,7 @@
     },
     {
       "item": "twilightforest:mossy_nagastone_stairs_left",
-      "emc": 12
+      "emc": 16
     },
     {
       "item": "blue_skies:summoning_table",
@@ -2714,7 +2614,7 @@
     },
     {
       "item": "twilightforest:castle_brick_stairs",
-      "emc": 8
+      "emc": 6
     },
     {
       "item": "twilightforest:twilight_scepter",
@@ -2773,10 +2673,6 @@
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:diamond_chest",
-      "emc": 8
-    },
-    {
       "item": "undergarden:shiverstone_diamond_ore",
       "emc": 8192
     },
@@ -2823,10 +2719,6 @@
     {
       "item": "minecraft:knowledge_book",
       "emc": 16384
-    },
-    {
-      "item": "sophisticatedstorage:xp_pump_upgrade",
-      "emc": 8
     },
     {
       "item": "undergarden:brute_tusk",
@@ -2889,12 +2781,12 @@
       "emc": 1
     },
     {
-      "item": "twilightforest:carminite_reactor",
-      "emc": 18593
-    },
-    {
       "item": "twilightforest:yeti_helmet",
       "emc": 320
+    },
+    {
+      "item": "twilightforest:carminite_reactor",
+      "emc": 18593
     },
     {
       "item": "undergarden:rotbeast_spawn_egg",
@@ -2902,10 +2794,6 @@
     },
     {
       "item": "twilightforest:bold_castle_brick_tile",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:gold_chest",
       "emc": 8
     },
     {
@@ -2981,10 +2869,6 @@
       "emc": 912
     },
     {
-      "item": "sophisticatedstorage:survival_infinity_upgrade",
-      "emc": 3656399178056800
-    },
-    {
       "item": "blue_skies:horizofin_tunid_spawn_egg",
       "emc": 8
     },
@@ -2998,7 +2882,7 @@
     },
     {
       "item": "twilightforest:nagastone_stairs_left",
-      "emc": 6
+      "emc": 8
     },
     {
       "item": "minecraft:cave_spider_spawn_egg",
@@ -3058,7 +2942,7 @@
     },
     {
       "item": "blue_skies:mossy_turquoise_stonebrick_stairs",
-      "emc": 24
+      "emc": 16
     },
     {
       "item": "undergarden:cloggrum_hoe",
@@ -3109,6 +2993,10 @@
       "emc": 8
     },
     {
+      "item": "undergarden:sediment_glass",
+      "emc": 8
+    },
+    {
       "item": "minecraft:bat_spawn_egg",
       "emc": 8
     },
@@ -3121,12 +3009,12 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:lich_boss_spawner",
-      "emc": 8
-    },
-    {
       "item": "touhou_little_maid:projectile_protect_bauble",
       "emc": 80
+    },
+    {
+      "item": "twilightforest:lich_boss_spawner",
+      "emc": 8
     },
     {
       "item": "blue_skies:infested_swarmer_spawn_egg",
@@ -3141,20 +3029,16 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:mangrove_root",
-      "emc": 8
-    },
-    {
       "item": "undergarden:droopvine_item",
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:iron_chest",
+      "item": "twilightforest:mangrove_root",
       "emc": 8
     },
     {
       "item": "twilightforest:nagastone_stairs_right",
-      "emc": 6
+      "emc": 8
     },
     {
       "item": "blue_skies:spike_shield",
@@ -3213,15 +3097,7 @@
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:limited_iron_barrel_2",
-      "emc": 8
-    },
-    {
       "item": "blue_skies:dusk_vine",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:limited_iron_barrel_3",
       "emc": 8
     },
     {
@@ -3233,20 +3109,12 @@
       "emc": 416
     },
     {
-      "item": "sophisticatedstorage:limited_iron_barrel_1",
-      "emc": 8
-    },
-    {
       "item": "undergarden:utherium_leggings",
       "emc": 56
     },
     {
       "item": "twilightforest:fiery_helmet",
       "emc": 1607
-    },
-    {
-      "item": "sophisticatedstorage:limited_iron_barrel_4",
-      "emc": 8
     },
     {
       "item": "twilightforest:aurora_slab",
@@ -3262,10 +3130,6 @@
     },
     {
       "item": "twilightforest:ice_crystal_spawn_egg",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:netherite_barrel",
       "emc": 8
     },
     {
@@ -3333,19 +3197,11 @@
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:iron_barrel",
-      "emc": 8
-    },
-    {
       "item": "minecraft:infested_cobblestone",
       "emc": 8
     },
     {
       "item": "blue_skies:toxic_armor_trim_smithing_template",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:copper_barrel",
       "emc": 8
     },
     {
@@ -3557,15 +3413,15 @@
       "emc": 32
     },
     {
+      "item": "undergarden:sploogie_spawn_egg",
+      "emc": 8
+    },
+    {
       "item": "twilightforest:lich_trophy",
       "emc": 8
     },
     {
       "item": "twilightforest:burnt_thorns",
-      "emc": 8
-    },
-    {
-      "item": "undergarden:sploogie_spawn_egg",
       "emc": 8
     },
     {
@@ -3590,7 +3446,7 @@
     },
     {
       "item": "twilightforest:cracked_nagastone_stairs_right",
-      "emc": 6
+      "emc": 8
     },
     {
       "item": "minecraft:raw_iron_block",
@@ -3621,16 +3477,16 @@
       "emc": 3
     },
     {
+      "item": "touhou_little_maid:film",
+      "emc": 32
+    },
+    {
       "item": "twilightforest:maze_wafer",
       "emc": 8
     },
     {
       "item": "twilightforest:cinder_furnace",
       "emc": 8
-    },
-    {
-      "item": "touhou_little_maid:film",
-      "emc": 32
     },
     {
       "item": "blue_skies:mossy_lunar_cobblestone_stairs",
@@ -3642,7 +3498,7 @@
     },
     {
       "item": "blue_skies:glowing_nature_stonebrick_stairs",
-      "emc": 588
+      "emc": 392
     },
     {
       "item": "undergarden:goo_block",
@@ -3737,12 +3593,12 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:castle_brick",
-      "emc": 8
-    },
-    {
       "item": "undergarden:depthrock_coal_ore",
       "emc": 128
+    },
+    {
+      "item": "twilightforest:castle_brick",
+      "emc": 8
     },
     {
       "item": "blue_skies:loot_bag",
@@ -3777,11 +3633,11 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:filled_magic_map",
+      "item": "undergarden:brute_spawn_egg",
       "emc": 8
     },
     {
-      "item": "undergarden:brute_spawn_egg",
+      "item": "twilightforest:filled_magic_map",
       "emc": 8
     },
     {
@@ -3930,7 +3786,7 @@
     },
     {
       "item": "undergarden:shiverstone_stairs",
-      "emc": 12
+      "emc": 8
     },
     {
       "item": "touhou_little_maid:monster_list",
@@ -3990,7 +3846,7 @@
     },
     {
       "item": "blue_skies:turquoise_cobblestone_stairs",
-      "emc": 12
+      "emc": 8
     },
     {
       "item": "twilightforest:nagastone",
@@ -4042,7 +3898,7 @@
     },
     {
       "item": "blue_skies:turquoise_stonebrick_stairs",
-      "emc": 8
+      "emc": 12
     },
     {
       "item": "twilightforest:root_strand",
@@ -4157,20 +4013,20 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:naga_chestplate",
-      "emc": 512
-    },
-    {
       "item": "blue_skies:winter_leaf_seeds",
       "emc": 16
     },
     {
-      "item": "twilightforest:arctic_fur",
-      "emc": 8
+      "item": "twilightforest:naga_chestplate",
+      "emc": 512
     },
     {
       "item": "undergarden:forgotten_axe",
       "emc": 1439
+    },
+    {
+      "item": "twilightforest:arctic_fur",
+      "emc": 8
     },
     {
       "item": "minecraft:chicken_spawn_egg",
@@ -4281,10 +4137,6 @@
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:limited_diamond_barrel_4",
-      "emc": 8
-    },
-    {
       "item": "minecraft:stone_brick_slab",
       "emc": 1
     },
@@ -4301,10 +4153,6 @@
       "emc": 32
     },
     {
-      "item": "sophisticatedstorage:limited_diamond_barrel_1",
-      "emc": 8
-    },
-    {
       "item": "twilightforest:violet_force_field",
       "emc": 8
     },
@@ -4313,15 +4161,7 @@
       "emc": 8
     },
     {
-      "item": "sophisticatedstorage:limited_diamond_barrel_2",
-      "emc": 8
-    },
-    {
       "item": "undergarden:deepturf",
-      "emc": 8
-    },
-    {
-      "item": "sophisticatedstorage:limited_diamond_barrel_3",
       "emc": 8
     },
     {
@@ -4582,7 +4422,7 @@
     },
     {
       "item": "undergarden:cloggrum_nugget",
-      "emc": 16
+      "emc": 20
     },
     {
       "item": "minecraft:lingering_potion",
@@ -4677,11 +4517,11 @@
       "emc": 2336
     },
     {
-      "item": "twilightforest:final_boss_boss_spawner",
+      "item": "touhou_little_maid:cchess",
       "emc": 8
     },
     {
-      "item": "touhou_little_maid:cchess",
+      "item": "twilightforest:final_boss_boss_spawner",
       "emc": 8
     },
     {
@@ -4777,11 +4617,11 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:naga_boss_spawner",
+      "item": "undergarden:depthrock_utherium_ore",
       "emc": 8
     },
     {
-      "item": "undergarden:depthrock_utherium_ore",
+      "item": "twilightforest:naga_boss_spawner",
       "emc": 8
     },
     {

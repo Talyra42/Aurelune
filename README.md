@@ -7,16 +7,16 @@
 
 - **本地 Git 仓库 / 整合包库**：`D:\Project\Talyra42\aurelune`，分支 `main`
 - **GitHub 仓库（Public）**：[Talyra42/aurelune](https://github.com/Talyra42/aurelune) · SSH `git@github.com:Talyra42/aurelune.git`
-- 当前整合包：**Aurelune 0.11.0 — Endless Odyssey** — Minecraft 1.20.1 / Forge 47.4.29 / Java 21 / 81 个模组
+- 当前整合包：**Aurelune 0.11.0 — Endless Odyssey** — Minecraft 1.20.1 / Forge 47.4.29 / Java 21 / 80 个模组
 - 工作区只保留最新版本快照：`Aurelune\0.11.0\`
 - 封面：`Aurelune\cover.jpg`（1600×900）；GitHub 社交预览：`Aurelune\social-preview.jpg`（1280×640）；HMCL 图标：`Aurelune\0.11.0\icon.jpg`（1024×1024）
-- 当前工作区约 342 MB：其中 81 个模组 jar 占约 303 MB，光影包约 0.5 MB，女仆模型包 `tlm_custom_pack` 约 37 MB，其余是配置、脚本、文档与封面
+- 当前工作区约 341 MB：其中 80 个模组 jar 占约 301 MB，光影包约 0.5 MB，女仆模型包 `tlm_custom_pack` 约 37 MB，其余是配置、脚本、文档与封面
 - 本机已安装 HMCL 3.17.3（`D:\Game\HMCL`，库外）；玩家在库外活动实例 `Aurelune 0.11.0` 游玩，本仓库只是整合包库，不含实例和玩家世界。2026-12-18 的 EMC 全自动定价在库外临时 Forge 服务器验证，未打开玩家世界
 
 ## 下载与安装
 
 - 正式安装包在 [GitHub Releases](https://github.com/Talyra42/aurelune/releases)：下载最新版本的 `Aurelune-0.11.0.zip`（可选同时下载 `.zip.sha256`）。**不要**下载仓库页面的 Source code 压缩包，那个不是可安装的整合包。
-- 注意：当前 GitHub Release `v0.11.0` 仍是 2026-12-17 的构建（80 个模组），**尚未包含 2026-12-18 的 EMC 全自动修复与 AutoEMC**；这些改动目前只在本地 `main` 和活动实例里。需要发版时请明确告知。
+- 注意：当前 GitHub Release `v0.11.0` 仍是 2026-12-17 的构建（80 个模组；仍含精妙存储、不含 AutoEMC），**尚未包含 2026-12-18 的 AutoEMC 全自动定价与移除精妙存储等改动**；这些改动目前只在本地 `main` 和活动实例里。需要发版时请明确告知。
 - **不用解压**。把 zip 直接拖入 HMCL 窗口，或使用「安装整合包 → 导入本地整合包文件」。HMCL 会按包内清单准备 Minecraft 1.20.1、Forge 47.4.29 和一个隔离的新实例，模组、光影、女仆模型、配置与键位全部随包安装。首次安装需要联网准备游戏与加载器；游戏使用 Java 21。
 - 这是自包含的 CurseForge 格式整合包（`manifest.json` + `overrides/`），已在 HMCL 3.17.3 实际导入验证；其他支持该格式的启动器未逐一验证。已有手动实例和存档不会被改动，继续玩原来的存档就不用重新导入。
 - zip 由 `.github/workflows/release.yml` 在推送 `v*` 标签时自动打包、校验并发布；在 Actions 页面手动运行只构建试用的 workflow artifact，不会发 Release。
@@ -57,19 +57,19 @@ git push
 | `0.11.0\README.md`、`manifest.json`、`CHANGELOG.md`、`EMC定价说明.md`、`MODLIST.txt`、`SHA256SUMS.txt`、`options.txt`、`icon.jpg` | 跟踪 | 版本说明、机器信息、模组清单与校验、1024×1024 HMCL 图标 |
 | `0.11.0\config\`（不含 YSM 运行缓存）、`defaultconfigs\` 的实际文件 | 跟踪 | 配置；空目录 Git 不跟踪 |
 | `0.11.0\tlm_custom_pack\` | 跟踪 | 37 MB 女仆模型包（资源本体） |
-| `0.11.0\mods\*.jar`（81 个，约 303 MB）、`0.11.0\shaderpacks\*.zip`（1 个） | **跟踪** | 公开仓库完整收录，版权与许可见 [NOTICE.md](NOTICE.md) |
+| `0.11.0\mods\*.jar`（80 个，约 301 MB）、`0.11.0\shaderpacks\*.zip`（1 个） | **跟踪** | 公开仓库完整收录，版权与许可见 [NOTICE.md](NOTICE.md) |
 | `Aurelune\releases\`、`dist\` | 忽略 | 本地临时包与 CI 工作目录；正式发布走 GitHub Releases，不提交进 Git |
 | YSM 的 `config\yes_steve_model\builtin\`、`cache\` | 忽略 | 启动时生成/清空的运行缓存，已从快照删除 |
 | `.hmcl\`、`.minecraft\`、`logs\`、`saves\`、`screenshots\`、`*.log`、`*.tmp`、`*.bak`、`config\spark\tmp\` 等 | 忽略 | 运行/调试残留，不能留在工作区，更不能提交 |
 
-- Git 跟踪全部当前工作区文件（约 342 MB，含 81 个模组 jar、光影包、女仆模型包、配置、脚本、文档及封面/图标）；只忽略运行残留、打包临时产物和缓存。
+- Git 跟踪全部当前工作区文件（约 341 MB，含 80 个模组 jar、光影包、女仆模型包、配置、脚本、文档及封面/图标）；只忽略运行残留、打包临时产物和缓存。
 - `.gitattributes` 使用 `* -text`，避免 Windows/Linux 之间自动改行尾。
 - 仓库为 Public。第三方模组、光影和模型资源归原作者所有，适用各自许可证；本仓库不主张拥有或再授权它们。详见 [NOTICE.md](NOTICE.md) 与下方声明。
 
 ### 使用与第三方内容声明（摘要）
 
 - 本仓库是非官方玩家整合包库，与 Mojang/Microsoft、Forge 或任何模组作者无隶属关系；Minecraft 及相关商标归各自所有者。
-- 为便于直接获取与复现，仓库收录了当前 `0.11.0` 的完整内容，包括 `mods\*.jar`、`shaderpacks\*.zip`、`tlm_custom_pack\` 和配置。这些第三方文件的版权属于各自作者，并受各自许可证约束；其中 YSM、Favorite Items、AvaritiaNeo、Blue Skies、精妙存储系列等为 All Rights Reserved。文件在仓库中不代表已转为开源，也不代表作者认可本整合包。
+- 为便于直接获取与复现，仓库收录了当前 `0.11.0` 的完整内容，包括 `mods\*.jar`、`shaderpacks\*.zip`、`tlm_custom_pack\` 和配置。这些第三方文件的版权属于各自作者，并受各自许可证约束；其中 YSM、Favorite Items、AvaritiaNeo、Blue Skies、精妙背包 / 精妙核心等为 All Rights Reserved。文件在仓库中不代表已转为开源，也不代表作者认可本整合包。
 - 本仓库不声称拥有第三方文件，也不对其授予超出原许可证的权利。用于商业用途、再次分发或公开分支前，请向对应作者/项目确认授权。
 - 权利人如对收录或署名有异议，请通过 [GitHub Issues](https://github.com/Talyra42/aurelune/issues) 或 [@Talyra42](https://github.com/Talyra42) 联系，写明文件路径和诉求；我们会更正或移除相关文件。完整中英文声明见 [NOTICE.md](NOTICE.md)。
 
@@ -102,7 +102,7 @@ D:\Project\Talyra42\aurelune\
     └── 0.11.0\               # 唯一保留的版本快照
         ├── config\
         ├── defaultconfigs\
-        ├── mods\             # 81 个模组 jar（已纳入 Git，第三方许可见 NOTICE）
+        ├── mods\             # 80 个模组 jar（已纳入 Git，第三方许可见 NOTICE）
         ├── resourcepacks\
         ├── shaderpacks\      # 光影 zip（已纳入 Git）
         ├── tlm_custom_pack\  # 女仆模型包（Git 跟踪）
@@ -128,10 +128,10 @@ D:\Project\Talyra42\aurelune\
 ## 当前整合包摘要
 
 - 类型：ProjectE + Avaritia 长期生存 / 自由探索；无任务书、无 Create、无 AE2、无魔法模组
-- EMC：2026-12-18 起**完全自动定价**（AutoEMC 2.0.1，移除全部手工价格表）；服务器实测注册 3,801 条，覆盖全部 3,478 个物品与全部方块。自动结果包括村民 32 EMC、鞘翅 580 EMC、铜箱子 8 EMC；默认回退的其他影响见 [EMC定价说明](Aurelune/0.11.0/EMC定价说明.md)
+- EMC：2026-12-18 起**完全自动定价**（AutoEMC 2.0.1，移除全部手工价格表）；移除精妙存储后在 80 模组环境清空状态重算，服务器实测注册 3,574 条，覆盖 3,333 个物品与全部方块。自动结果包括村民 32 EMC、鞘翅 580 EMC、远古残骸 1,000,000,000,000 EMC；默认回退的其他影响见 [EMC定价说明](Aurelune/0.11.0/EMC定价说明.md)
 - 物品保护：Favorite Items 收藏（`左 Alt + 左键`）；Client Sort 中键整理会保留收藏位
 - 鼠标批量：Mouse Tweaks 负责滚轮转移、同类批量和拖拽分配
-- 存储 / 自动化：精妙存储、汤姆的简易存储、Crafting Automat、Pretty Pipes
+- 存储 / 自动化：汤姆的简易存储、Crafting Automat、Pretty Pipes；随身携带：精妙背包（必需前置精妙核心）
 - 蓝图：Portable Blueprints 本地 NBT 修补版，跨存档导入导出，随蓝图保存机器/容器配置
 - 世界与维度：Terralith、Incendium、Nullscape、Blue Skies、暮色森林、地下花园等
 - 视觉：Oculus + Embeddium + Complementary Reimagined、YSM、3D Skin Layers、女仆

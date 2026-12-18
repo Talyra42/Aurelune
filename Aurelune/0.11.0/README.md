@@ -2,7 +2,9 @@
 
 ![Aurelune — Endless Odyssey 封面](../cover.jpg)
 
-> 2026-12-18：按玩家要求把 EMC 改为**完全自动定价**——安装 AutoEMC 2.0.1，移除全部手工价格表。所有物品（包括全部方块物品）都会自动得到 EMC。旧版的村民 2,048、鞘翅 131,072、铜箱子 1,093 等手工/配方链价格已被 AutoEMC 的自动结果取代（见下方）。
+> 2026-12-18（最新）：按玩家要求移除 **Sophisticated Storage（精妙存储）**，模组 **81 → 80**；**Sophisticated Backpacks（精妙背包）** 及其必需前置 **Sophisticated Core（精妙核心）** 保留。EMC 自动定价随之在 80 模组环境从空白生成状态完整重算，结果见下方。
+>
+> 2026-12-18：按玩家要求把 EMC 改为**完全自动定价**——安装 AutoEMC 2.0.1，移除全部手工价格表。所有物品（包括全部方块物品）都会自动得到 EMC。旧版的村民 2,048、鞘翅 131,072 等手工/配方链价格已被 AutoEMC 的自动结果取代；最初的 81 模组数据已被移除精妙存储后的重算结果取代（见下方）。
 >
 > 2026-12-16：整合包更名为 **Aurelune — Endless Odyssey** 并重做封面与 HMCL 图标。旧版本目录（0.1.0–0.10.0）已按要求删除，历史由 Git 记录。
 
@@ -11,7 +13,7 @@
 - Minecraft：1.20.1
 - 加载器：Forge 47.4.29
 - Java：21
-- 模组：**81 个独立 jar**（较 0.11.0 原版新增 AutoEMC 2.0.1）
+- 模组：**80 个独立 jar**（含 2026-12-18 新增的 AutoEMC 2.0.1；已移除 Sophisticated Storage）
 - 光影：Complementary Reimagined r5.10.1
 - 实例名：`Aurelune 0.11.0`
 
@@ -30,27 +32,26 @@
 
 本包**不再手工维护 EMC 价格表**。`mods/autoemc-2.0.1.jar` 在服务器启动时检查所有注册物品：先让 ProjectE 自己按配方推算，再由 AutoEMC 补齐缺失项，算不出来的使用默认回退值。
 
-在库外临时 Forge 服务器中从**空的 `custom_emc.json`** 开始实测：
+移除精妙存储后，在库外临时 Forge 服务器中从**空的 `custom_emc.json`** 和清空的 AutoEMC 生成状态开始完整实测：
 
-- ProjectE 自己注册 2,531 条 EMC
-- AutoEMC 扫描 3,478 个注册物品：2,259 个已有 EMC、**1,219 个缺价**，全部由 AutoEMC 自动补齐
-- 重启后 ProjectE 实际注册 **3,801 条** EMC；所有 3,478 个物品（包括全部方块物品）都有 EMC
-- 自动生成的 1,219 条写在 `config/ProjectE/custom_emc.json`（这是 ProjectE 要求的位置，不是手工价格表）；AutoEMC 的归属与扫描状态在 `config/autoemc/generated_entries.json`、`config/autoemc/recipe_solve_state.json`
+- AutoEMC 扫描到 **3,333 个注册物品**：其中 2,154 个已有 ProjectE EMC，**1,179 个缺价**；AutoEMC 把这 1,179 个全部补齐（`unresolvedNormalItems = 0`）
+- 重启后 ProjectE 实际注册 **3,574 条** EMC；3,333 个物品（包括全部方块物品）都有 EMC；注册表未变时 AutoEMC 跳过重复扫描
+- 自动生成的 1,179 条写在 `config/ProjectE/custom_emc.json`（这是 ProjectE 要求的位置，不是手工价格表）；AutoEMC 的归属与扫描状态在 `config/autoemc/generated_entries.json`、`config/autoemc/recipe_solve_state.json`
 
 自动结果的例子（服务器实测；由 AutoEMC 默认设置决定，不保证经济平衡）：
 
-- 村民 32 EMC、鞘翅 580 EMC、铜箱子 8 EMC、普通玻璃板 1 EMC、普通石台阶 1 EMC
+- 村民 32 EMC、鞘翅 580 EMC、普通玻璃板 1 EMC、普通石台阶 1 EMC
 - 钻石矿 16,384、深层绿宝石矿 32,768、远古残骸 1,000,000,000,000 EMC
 - `theoneprobe:creativeprobe` 约 8.66×10¹⁵、`sophisticatedbackpacks:infinity_upgrade` 约 8.61×10¹⁵ EMC
 - 刷怪蛋、Boss 生成器/奖杯、随机奖励袋等也会被自动定价
 
-因此矿石方块现在可以购买/出售，创造与调试物品也有价格，日志会出现 **122 条 `EMC Exploit` 警告**。这些是玩家明确接受的默认自动回退结果；如果想改价，请改 AutoEMC 配置或用 `/autoemc rescan` 重算，不要手动编辑 `custom_emc.json`。详见 [EMC定价说明](EMC定价说明.md)。
+因此矿石方块现在可以购买/出售，创造与调试物品也有价格，重启日志会出现 **128 条 `EMC Exploit` 警告**。这些是玩家明确接受的默认自动回退结果；如果想改价，请改 AutoEMC 配置或用 `/autoemc rescan` 重算，不要手动编辑 `custom_emc.json`。详见 [EMC定价说明](EMC定价说明.md)。
 
 ## 物品收藏与中键整理
 
 **Client Sort 3.82.2+1.20.1** 负责鼠标中键整理。Favorite Items 4.0.0 的发布清单会加载它的兼容层：整理时收藏物品保留原位置，其余格子正常排序，收藏标记留在对应物品上。
 
-批量鼠标操作由 **Mouse Tweaks 2.25.1** 负责：滚轮转移、同类物品批量、左右键拖拽分配保持开启；精妙存储或精妙背包界面仍使用各自的整理功能。
+批量鼠标操作由 **Mouse Tweaks 2.25.1** 负责：滚轮转移、同类物品批量、左右键拖拽分配保持开启；精妙背包界面仍使用自己的整理功能。
 
 ## 物品收藏与误操作保护
 
@@ -117,7 +118,7 @@ gamerule allowNBTDataCopy true
 1. 使用 Minecraft 1.20.1、Forge 47.4.29、Java 21。
 2. HMCL 实例名应为 `Aurelune 0.11.0`，开启版本隔离。
 3. 同步本目录的 `mods/`、`config/`、`defaultconfigs/`、`options.txt`、`resourcepacks/`、`shaderpacks/`、`tlm_custom_pack/`、`icon.jpg` 到实例；不要把快照里的 `manifest.json` 当作 HMCL 实例清单文件。
-4. 启动后确认加载 Favorite Items、Client Sort、Mouse Tweaks、Pretty Pipes 和 AutoEMC；整合包有 **81 个独立模组 jar**。
+4. 启动后确认加载 Favorite Items、Client Sort、Mouse Tweaks、Pretty Pipes、Sophisticated Backpacks 和 AutoEMC；整合包有 **80 个独立模组 jar**（不含 Sophisticated Storage）。
 
 ## 当前配置摘要
 
@@ -130,11 +131,12 @@ gamerule allowNBTDataCopy true
 
 ## 2026-12-18 验证记录
 
-- 在库外临时 Forge 服务器加载 0.11.0 服务端模组（纯客户端模组不影响 EMC 映射），清空 `custom_emc.json` 后启动：
-  - 首启：ProjectE 注册 2,531 条；AutoEMC 扫描 3,478 个物品，2,259 已定价、1,219 缺价，自动写入 1,219 条
-  - 重启：ProjectE 注册 3,801 条；日志 122 条 `EMC Exploit` 警告（默认自动回退的已接受副作用）
-- 自动化测试使用的是临时服务器的**新建世界**，没有打开玩家世界；没有启动 Windows 客户端验证。
-- 旧版发布验证（0.11.0 原版）：主菜单/收藏整理/Windows HMCL 导入等历史记录见 Git 历史与 [CHANGELOG.md](CHANGELOG.md)。
+- 移除 Sophisticated Storage 后，在库外临时 Forge 服务器加载 31 个服务端模组（涵盖全部会登记物品的模组及必需前置；纯客户端模组不影响 EMC 映射），清空 `custom_emc.json` 和 AutoEMC 生成状态后启动：
+  - 首启：AutoEMC 扫描 3,333 个物品，2,154 已有 ProjectE EMC、1,179 缺价，全部自动补齐并写入 1,179 条（`unresolvedNormalItems = 0`）
+  - 重启：ProjectE 注册 3,574 条 EMC；日志 128 条 `EMC Exploit` 警告（默认自动回退的已接受副作用）；AutoEMC 跳过重复扫描
+- 自动化测试使用的是临时服务器的**新建超平坦世界**，没有打开玩家世界；没有启动 Windows 客户端实测。
+- 移除前（81 模组）的首轮 AutoEMC 数据（3,478 个物品 / 1,219 条 / 3,801 条 / 122 条警告）已被本轮 80 模组重算结果取代。
+- 更早的发布验证（0.11.0 原版）：主菜单、收藏整理、Windows HMCL 导入等历史记录见 Git 历史与 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 已知无害警告
 
@@ -145,4 +147,4 @@ gamerule allowNBTDataCopy true
 - Traveler's Titles 声音注册顺序
 - Complementary 对 Terralith 新群系的未知 uniform
 - Open Parties 可选 party/permission 系统未注册
-- AutoEMC 默认回退导致的 122 条 `EMC Exploit` 警告（玩家接受）
+- AutoEMC 默认回退导致的 128 条 `EMC Exploit` 警告（玩家接受）

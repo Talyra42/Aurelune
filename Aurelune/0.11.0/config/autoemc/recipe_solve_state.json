@@ -1,12 +1,12 @@
 {
-  "registryHash": "ec5f343b",
-  "scanSignature": "812499cb",
+  "registryHash": "7a79cbf0",
+  "scanSignature": "ac01d602",
   "solverVersion": 28,
   "completed": true,
-  "knownProjectEValues": 2259,
-  "missingNormalItems": 1219,
-  "recipeCount": 4913,
-  "recipeSolvedEntries": 1219,
+  "knownProjectEValues": 2154,
+  "missingNormalItems": 1179,
+  "recipeCount": 4677,
+  "recipeSolvedEntries": 1179,
   "unresolvedNormalItems": 0,
-  "writtenEntries": 1219
+  "writtenEntries": 1179
 }
