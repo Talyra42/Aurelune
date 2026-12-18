@@ -25,14 +25,6 @@
       "emc": 128
     },
     {
-      "item": "blue_skies:blinding_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:blinding_stone",
-      "emc": 1
-    },
-    {
       "item": "blue_skies:bluebright_vine",
       "emc": 16
     },
@@ -73,36 +65,12 @@
       "emc": 16
     },
     {
-      "item": "blue_skies:cinderstone_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:coarse_turquoise_dirt",
-      "emc": 1
-    },
-    {
       "item": "blue_skies:comet_berries",
       "emc": 32
     },
     {
-      "item": "blue_skies:comet_berry_pie",
-      "emc": 128
-    },
-    {
-      "item": "blue_skies:cracked_lunar_stonebrick_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:cracked_turquoise_stonebrick_slab",
-      "emc": 1
-    },
-    {
       "item": "blue_skies:cryo_root",
       "emc": 32
-    },
-    {
-      "item": "blue_skies:crystal_glass_pane",
-      "emc": 1
     },
     {
       "item": "blue_skies:crystal_sand",
@@ -118,10 +86,6 @@
     },
     {
       "item": "blue_skies:dusk_vine",
-      "emc": 16
-    },
-    {
-      "item": "blue_skies:fiery_bean_seeds",
       "emc": 16
     },
     {
@@ -193,10 +157,6 @@
       "emc": 1
     },
     {
-      "item": "blue_skies:lunar_cobblestone_slab",
-      "emc": 1
-    },
-    {
       "item": "blue_skies:lunar_dirt",
       "emc": 1
     },
@@ -205,24 +165,8 @@
       "emc": 1
     },
     {
-      "item": "blue_skies:lunar_mud",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:lunar_stone_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:lunar_stonebrick_slab",
-      "emc": 1
-    },
-    {
       "item": "blue_skies:lunar_vine",
       "emc": 16
-    },
-    {
-      "item": "blue_skies:midnight_glass_pane",
-      "emc": 1
     },
     {
       "item": "blue_skies:midnight_sand",
@@ -237,72 +181,12 @@
       "emc": 768
     },
     {
-      "item": "blue_skies:moonstone_shield",
-      "emc": 2570
-    },
-    {
-      "item": "blue_skies:mossy_turquoise_cobblestone",
-      "emc": 8
-    },
-    {
-      "item": "blue_skies:mossy_turquoise_cobblestone_slab",
-      "emc": 8
-    },
-    {
-      "item": "blue_skies:mossy_turquoise_cobblestone_stairs",
-      "emc": 8
-    },
-    {
-      "item": "blue_skies:mossy_turquoise_cobblestone_wall",
-      "emc": 8
-    },
-    {
       "item": "blue_skies:muckweed",
       "emc": 16
     },
     {
-      "item": "blue_skies:nature_stone",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:nature_stone_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:nature_stonebrick_slab",
-      "emc": 1
-    },
-    {
       "item": "blue_skies:pine_fruit",
       "emc": 16
-    },
-    {
-      "item": "blue_skies:pine_fruit_seeds",
-      "emc": 16
-    },
-    {
-      "item": "blue_skies:poison_stone_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:poison_stonebrick_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:polished_cinderstone_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:polished_rimestone_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:polished_taratite_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:polished_umber_slab",
-      "emc": 1
     },
     {
       "item": "blue_skies:prepared_food",
@@ -333,19 +217,7 @@
       "emc": 1
     },
     {
-      "item": "blue_skies:rimestone_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:rough_poison_stonebrick_slab",
-      "emc": 1
-    },
-    {
       "item": "blue_skies:scalefruit",
-      "emc": 16
-    },
-    {
-      "item": "blue_skies:scalefruit_seeds",
       "emc": 16
     },
     {
@@ -357,24 +229,12 @@
       "emc": 32
     },
     {
-      "item": "blue_skies:sea_moss_carpet",
-      "emc": 2
-    },
-    {
       "item": "blue_skies:snowcap_mushroom_stem",
-      "emc": 32
-    },
-    {
-      "item": "blue_skies:snowcap_oven",
       "emc": 32
     },
     {
       "item": "blue_skies:solnut",
       "emc": 16
-    },
-    {
-      "item": "blue_skies:star_emitter",
-      "emc": 64
     },
     {
       "item": "blue_skies:star_flare",
@@ -387,10 +247,6 @@
     {
       "item": "blue_skies:summoning_table",
       "emc": 16384
-    },
-    {
-      "item": "blue_skies:sunstone_crystal",
-      "emc": 1024
     },
     {
       "item": "blue_skies:tall_lunar_grass",
@@ -409,18 +265,6 @@
       "emc": 1
     },
     {
-      "item": "blue_skies:turquoise_cobblestone_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:turquoise_cobblestone_stairs",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:turquoise_cobblestone_wall",
-      "emc": 1
-    },
-    {
       "item": "blue_skies:turquoise_comet_grass_block",
       "emc": 1
     },
@@ -429,51 +273,11 @@
       "emc": 1
     },
     {
-      "item": "blue_skies:turquoise_dripstone",
-      "emc": 1
-    },
-    {
       "item": "blue_skies:turquoise_grass",
       "emc": 1
     },
     {
-      "item": "blue_skies:turquoise_stone",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:turquoise_stone_axe",
-      "emc": 5
-    },
-    {
-      "item": "blue_skies:turquoise_stone_hoe",
-      "emc": 8
-    },
-    {
-      "item": "blue_skies:turquoise_stone_pickaxe",
-      "emc": 5
-    },
-    {
-      "item": "blue_skies:turquoise_stone_shovel",
-      "emc": 5
-    },
-    {
-      "item": "blue_skies:turquoise_stone_slab",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:turquoise_stone_sword",
-      "emc": 5
-    },
-    {
-      "item": "blue_skies:turquoise_stonebrick_slab",
-      "emc": 1
-    },
-    {
       "item": "blue_skies:umber",
-      "emc": 1
-    },
-    {
-      "item": "blue_skies:umber_slab",
       "emc": 1
     },
     {
@@ -517,10 +321,6 @@
       "emc": 512
     },
     {
-      "item": "blue_skies:winter_leaf_seeds",
-      "emc": 16
-    },
-    {
       "item": "blue_skies:winter_leaves",
       "emc": 1
     },
@@ -531,10 +331,6 @@
     {
       "item": "minecraft:elytra",
       "emc": 131072
-    },
-    {
-      "item": "minecraft:glass_pane",
-      "emc": 1
     },
     {
       "item": "minecraft:raw_copper",
@@ -551,6 +347,14 @@
     {
       "item": "minecraft:wither_skeleton_skull",
       "emc": 16384
+    },
+    {
+      "item": "sophisticatedstorage:barrel",
+      "emc": 61
+    },
+    {
+      "item": "sophisticatedstorage:chest",
+      "emc": 69
     },
     {
       "item": "touhou_little_maid:smart_slab",
@@ -577,14 +381,6 @@
       "emc": 8192
     },
     {
-      "item": "twilightforest:aurora_pillar",
-      "emc": 8192
-    },
-    {
-      "item": "twilightforest:aurora_slab",
-      "emc": 4096
-    },
-    {
       "item": "twilightforest:auroralized_glass",
       "emc": 8192
     },
@@ -597,18 +393,6 @@
       "emc": 64
     },
     {
-      "item": "twilightforest:bold_castle_brick_pillar",
-      "emc": 16
-    },
-    {
-      "item": "twilightforest:bold_castle_brick_stairs",
-      "emc": 16
-    },
-    {
-      "item": "twilightforest:bold_castle_brick_tile",
-      "emc": 16
-    },
-    {
       "item": "twilightforest:borer_essence",
       "emc": 512
     },
@@ -617,15 +401,7 @@
       "emc": 64
     },
     {
-      "item": "twilightforest:carminite",
-      "emc": 8192
-    },
-    {
       "item": "twilightforest:castle_brick",
-      "emc": 8
-    },
-    {
-      "item": "twilightforest:castle_brick_stairs",
       "emc": 8
     },
     {
@@ -635,10 +411,6 @@
     {
       "item": "twilightforest:cicada",
       "emc": 32
-    },
-    {
-      "item": "twilightforest:cicada_jar",
-      "emc": 128
     },
     {
       "item": "twilightforest:cinder_furnace",
@@ -657,60 +429,12 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:cooked_meef",
-      "emc": 64
-    },
-    {
-      "item": "twilightforest:cooked_venison",
-      "emc": 64
-    },
-    {
-      "item": "twilightforest:cracked_castle_brick",
-      "emc": 8
-    },
-    {
-      "item": "twilightforest:cracked_castle_brick_stairs",
-      "emc": 8
-    },
-    {
       "item": "twilightforest:cracked_deadrock",
       "emc": 1
     },
     {
-      "item": "twilightforest:cracked_etched_nagastone",
-      "emc": 16
-    },
-    {
-      "item": "twilightforest:cracked_nagastone_pillar",
-      "emc": 8
-    },
-    {
-      "item": "twilightforest:cracked_nagastone_stairs_left",
-      "emc": 8
-    },
-    {
-      "item": "twilightforest:cracked_nagastone_stairs_right",
-      "emc": 8
-    },
-    {
-      "item": "twilightforest:cracked_underbrick",
-      "emc": 4
-    },
-    {
       "item": "twilightforest:deadrock",
       "emc": 1
-    },
-    {
-      "item": "twilightforest:encased_castle_brick_pillar",
-      "emc": 32
-    },
-    {
-      "item": "twilightforest:encased_castle_brick_stairs",
-      "emc": 32
-    },
-    {
-      "item": "twilightforest:encased_castle_brick_tile",
-      "emc": 32
     },
     {
       "item": "twilightforest:etched_nagastone",
@@ -729,10 +453,6 @@
       "emc": 256
     },
     {
-      "item": "twilightforest:fiery_ingot",
-      "emc": 4096
-    },
-    {
       "item": "twilightforest:fiery_tears",
       "emc": 1024
     },
@@ -741,24 +461,20 @@
       "emc": 16
     },
     {
-      "item": "twilightforest:firefly_jar",
-      "emc": 64
-    },
-    {
       "item": "twilightforest:fluffy_cloud",
       "emc": 64
     },
     {
       "item": "twilightforest:giant_cobblestone",
-      "emc": 1
+      "emc": 64
     },
     {
       "item": "twilightforest:giant_leaves",
-      "emc": 1
+      "emc": 64
     },
     {
       "item": "twilightforest:giant_log",
-      "emc": 32
+      "emc": 512
     },
     {
       "item": "twilightforest:giant_obsidian",
@@ -909,34 +625,6 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:mossy_castle_brick",
-      "emc": 16
-    },
-    {
-      "item": "twilightforest:mossy_castle_brick_stairs",
-      "emc": 16
-    },
-    {
-      "item": "twilightforest:mossy_etched_nagastone",
-      "emc": 24
-    },
-    {
-      "item": "twilightforest:mossy_nagastone_pillar",
-      "emc": 16
-    },
-    {
-      "item": "twilightforest:mossy_nagastone_stairs_left",
-      "emc": 16
-    },
-    {
-      "item": "twilightforest:mossy_nagastone_stairs_right",
-      "emc": 16
-    },
-    {
-      "item": "twilightforest:mossy_underbrick",
-      "emc": 8
-    },
-    {
       "item": "twilightforest:mushgloom",
       "emc": 32
     },
@@ -965,23 +653,11 @@
       "emc": 8
     },
     {
-      "item": "twilightforest:nagastone_stairs_left",
-      "emc": 8
-    },
-    {
-      "item": "twilightforest:nagastone_stairs_right",
-      "emc": 8
-    },
-    {
       "item": "twilightforest:pink_castle_door",
       "emc": 16
     },
     {
       "item": "twilightforest:pink_castle_rune_brick",
-      "emc": 64
-    },
-    {
-      "item": "twilightforest:rainy_cloud",
       "emc": 64
     },
     {
@@ -1015,14 +691,6 @@
     {
       "item": "twilightforest:smoker",
       "emc": 8
-    },
-    {
-      "item": "twilightforest:snowy_cloud",
-      "emc": 64
-    },
-    {
-      "item": "twilightforest:spiral_bricks",
-      "emc": 32
     },
     {
       "item": "twilightforest:steeleaf_axe",
@@ -1063,10 +731,6 @@
     {
       "item": "twilightforest:steeleaf_sword",
       "emc": 516
-    },
-    {
-      "item": "twilightforest:thick_castle_brick",
-      "emc": 16
     },
     {
       "item": "twilightforest:torchberries",
@@ -1125,14 +789,6 @@
       "emc": 64
     },
     {
-      "item": "twilightforest:worn_castle_brick",
-      "emc": 8
-    },
-    {
-      "item": "twilightforest:worn_castle_brick_stairs",
-      "emc": 8
-    },
-    {
       "item": "twilightforest:wrought_iron_fence",
       "emc": 8
     },
@@ -1173,10 +829,6 @@
       "emc": 16
     },
     {
-      "item": "undergarden:blisterbomb",
-      "emc": 64
-    },
-    {
       "item": "undergarden:blood_globule",
       "emc": 16
     },
@@ -1193,10 +845,6 @@
       "emc": 8
     },
     {
-      "item": "undergarden:boomgourd",
-      "emc": 32
-    },
-    {
       "item": "undergarden:brute_tusk",
       "emc": 256
     },
@@ -1207,14 +855,6 @@
     {
       "item": "undergarden:cloggrum_battleaxe",
       "emc": 1020
-    },
-    {
-      "item": "undergarden:coarse_deepsoil",
-      "emc": 1
-    },
-    {
-      "item": "undergarden:cooked_gwibling",
-      "emc": 64
     },
     {
       "item": "undergarden:deepsoil",
@@ -1237,23 +877,7 @@
       "emc": 1
     },
     {
-      "item": "undergarden:depthrock_brick_slab",
-      "emc": 1
-    },
-    {
-      "item": "undergarden:depthrock_pebble",
-      "emc": 1
-    },
-    {
       "item": "undergarden:depthrock_pebbles",
-      "emc": 1
-    },
-    {
-      "item": "undergarden:depthrock_slab",
-      "emc": 1
-    },
-    {
-      "item": "undergarden:depthrock_tile_slab",
       "emc": 1
     },
     {
@@ -1269,16 +893,12 @@
       "emc": 16
     },
     {
-      "item": "undergarden:dweller_steak",
-      "emc": 64
-    },
-    {
       "item": "undergarden:forgotten_battleaxe",
       "emc": 8192
     },
     {
       "item": "undergarden:forgotten_ingot",
-      "emc": 4096
+      "emc": 4095
     },
     {
       "item": "undergarden:frozen_deepturf",
@@ -1293,20 +913,8 @@
       "emc": 16
     },
     {
-      "item": "undergarden:gloom_o_lantern",
-      "emc": 64
-    },
-    {
       "item": "undergarden:gloomgourd",
       "emc": 32
-    },
-    {
-      "item": "undergarden:gloomgourd_seeds",
-      "emc": 16
-    },
-    {
-      "item": "undergarden:gloomper_leg",
-      "emc": 16
     },
     {
       "item": "undergarden:goo",
@@ -1357,10 +965,6 @@
       "emc": 16
     },
     {
-      "item": "undergarden:polished_depthrock_slab",
-      "emc": 1
-    },
-    {
       "item": "undergarden:raw_cloggrum",
       "emc": 256
     },
@@ -1393,27 +997,11 @@
       "emc": 1
     },
     {
-      "item": "undergarden:sediment_glass_pane",
-      "emc": 1
-    },
-    {
       "item": "undergarden:seeping_ink",
       "emc": 16
     },
     {
-      "item": "undergarden:shard_o_lantern",
-      "emc": 128
-    },
-    {
       "item": "undergarden:shiverstone",
-      "emc": 1
-    },
-    {
-      "item": "undergarden:shiverstone_brick_slab",
-      "emc": 1
-    },
-    {
-      "item": "undergarden:shiverstone_slab",
       "emc": 1
     },
     {
@@ -1426,14 +1014,6 @@
     },
     {
       "item": "undergarden:tremblecrust",
-      "emc": 1
-    },
-    {
-      "item": "undergarden:tremblecrust_brick_slab",
-      "emc": 1
-    },
-    {
-      "item": "undergarden:tremblecrust_slab",
       "emc": 1
     },
     {
@@ -1456,6 +1036,5 @@
       "item": "undergarden:virulent_mix_bucket",
       "emc": 128
     }
-  ],
-  "__comment": "Use the in-game commands to edit this file"
+  ]
 }
