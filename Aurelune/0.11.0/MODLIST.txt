@@ -3,6 +3,7 @@
 AdvancedBackups-forge-1.20-3.7.1.jar
 appleskin-forge-mc1.20.1-2.5.1.jar
 AvaritiaNeo-1.20.1-1.1.6.jar
+autoemc-2.0.1.jar
 balm-forge-1.20.1-7.3.44.jar
 BetterF3-7.0.2-Forge-1.20.1.jar
 blue_skies-1.20.1-1.3.31.jar
